@@ -1,0 +1,160 @@
+{
+ "gas": "NO2",
+ "period": "2019-2025",
+ "provenance": {
+  "gas": "NO2",
+  "years": [
+   2019,
+   2025
+  ],
+  "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+  "config_id": "v3-default",
+  "algorithm_version": "3.5.0",
+  "mode": "yearly",
+  "min_years": 2,
+  "layers_version": "3.5.0",
+  "control": {
+   "combos": [
+    "2.8/4/-"
+   ],
+   "check": true,
+   "min_dist_km": 30.0,
+   "h_depth": 1.0,
+   "false_max": 0.05,
+   "size_classes": [
+    [
+     "4-7",
+     4,
+     8
+    ],
+    [
+     "8-15",
+     8,
+     16
+    ],
+    [
+     "16-50",
+     16,
+     51
+    ],
+    [
+     ">50",
+     51,
+     1000000000
+    ]
+   ],
+   "region": "zapsib_boundary.geojson",
+   "region_sha256": "7c020c1f3d7d96afcaff25bbd6a6391be374aefd4a1fdfd03c39dba72fee25f2"
+  },
+  "control_sha8": "206c0c50",
+  "run_id": "v3-default_NO2_2019-2025_a1adbc83_null206c0c50",
+  "rasters": {
+   "pers_NO2_2019-2025.tif": {
+    "sha256": "327dcf5d11f4c7ffe7a1e23f67dfe6f95317b3a336ccd60403c44b6f7b639237",
+    "manifest": {
+     "layers_version": "3.5.0",
+     "gas": "NO2",
+     "years": [
+      2019,
+      2025
+     ],
+     "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+     "config_id": "v3-default",
+     "algorithm_version": "3.5.0",
+     "negate": false,
+     "mode": "yearly",
+     "min_years": 2,
+     "build_date": "2026-10-06"
+    }
+   },
+   "pers_NO2_2019-2025_neg.tif": {
+    "sha256": "0428ea76dc982297e3b11ca80c46125f736217d0d7b38b8a7d7e454755181928",
+    "manifest": {
+     "layers_version": "3.5.0",
+     "gas": "NO2",
+     "years": [
+      2019,
+      2025
+     ],
+     "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+     "config_id": "v3-default",
+     "algorithm_version": "3.5.0",
+     "negate": true,
+     "mode": "yearly",
+     "min_years": 2,
+     "build_date": "2026-10-06"
+    }
+   }
+  }
+ },
+ "false_max": 0.05,
+ "size_classes": [
+  [
+   "4-7",
+   4,
+   8
+  ],
+  [
+   "8-15",
+   8,
+   16
+  ],
+  [
+   "16-50",
+   16,
+   51
+  ],
+  [
+   ">50",
+   51,
+   1000000000
+  ]
+ ],
+ "check": true,
+ "verdict": "ok",
+ "rows": [
+  {
+   "threshold": {
+    "z_min": 2.8,
+    "min_cells": 4,
+    "zmed_min": null
+   },
+   "positive": {
+    "inside_region": 137,
+    "buffer": 103,
+    "external_reference": 3,
+    "total": 243,
+    "inside_by_size": {
+     "4-7": 53,
+     "8-15": 32,
+     "16-50": 19,
+     ">50": 33
+    }
+   },
+   "negative": {
+    "inside_region": 4,
+    "buffer": 29,
+    "external_reference": 0,
+    "total": 33,
+    "inside_by_size": {
+     "4-7": 1,
+     "8-15": 2,
+     "16-50": 1,
+     ">50": 0
+    }
+   },
+   "false_share_inside_exact": 0.029197080291970802,
+   "false_share_inside": 0.029,
+   "false_share_inside_ci95": [
+    0.008,
+    0.0748
+   ],
+   "false_share_buffer": 0.282,
+   "false_share_total": 0.136,
+   "false_share_buffer_exact": 0.2815533980582524,
+   "false_share_total_exact": 0.13580246913580246,
+   "seconds": 69
+  }
+ ],
+ "build_date": "2026-10-06"
+}

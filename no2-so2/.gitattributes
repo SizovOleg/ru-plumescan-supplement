@@ -1,0 +1,15 @@
+# Окончания строк части NO2/SO2 закреплены, чтобы sha256 файлов совпадали на любой платформе.
+# Код, документы и созданные таблицы хранятся с LF.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.geojson text eol=lf
+# Данные каталога 3.5.0 скопированы побайтно: их sha256 записаны в реестре чисел статьи
+# (ряды и GeoJSON эпизодов записаны с CRLF), поэтому git их не преобразует.
+data/catalog/sources_*.geojson -text
+data/series/monthly_*.csv -text
+data/episodes/episodes_*.csv -text
+data/episodes/episodes_*.geojson -text
+# Проверочные отчёты (JSON) тоже побайтно: их sha256 записаны в реестре и в шапке каталога
+data/checks/*.json -text

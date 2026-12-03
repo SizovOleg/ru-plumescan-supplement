@@ -1,0 +1,16 @@
+# Зависимости кода части NO2/SO2 (code/py/v3). Версии те, на которых собран каталог 3.5.0 (Python 3.12).
+# Скрипты пакета code/py/supplement (проверка, развёртка CSV, таблицы) используют только стандартную библиотеку.
+earthengine-api==1.7.22
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.3.3
+xlrd==2.0.2
+shapely==2.1.2
+pyproj==3.7.2
+rasterio==1.5.0
+scikit-image==0.26.0
+geopandas==1.1.3
+matplotlib==3.10.8
+pvlib==0.16.1
+numba==0.64.0
+requests==2.34.2

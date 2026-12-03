@@ -1,0 +1,130 @@
+{
+ "script": "src/py/v3/reference_chance_v350.py",
+ "script_version": "1.0",
+ "run_date": "2026-12-03",
+ "baseline": "vs reference, не vs ground truth",
+ "radius_km": 25.0,
+ "buffer_km": 300.0,
+ "shift_km": [
+  150.0,
+  400.0
+ ],
+ "n_shifts": 1000,
+ "seed": 20261203,
+ "domain_km2": 5693841.150379865,
+ "plain_km2": 2917824.3189966627,
+ "inputs": {
+  "reference_comparison.json": "6da8711f12d0bce1dad16597c46c5397f62aaa536ce79e1e39a50d99ab436d48",
+  "zapsib_boundary.geojson": "7c020c1f3d7d96afcaff25bbd6a6391be374aefd4a1fdfd03c39dba72fee25f2",
+  "sources_NO2_2019-2025.geojson": "9910884bed1376a8e34e293ab27895fd487256ff9dbeda8c585fae1a18edc9b2",
+  "sources_SO2_2019-2025.geojson": "1a60ced28af4607e720d3a13e70ab183f43a70b3ce957857951f07aa764bf743"
+ },
+ "gases": {
+  "NO2": {
+   "reference": "Beirle et al., 2023 (NOx)",
+   "reference_sha256": "20108712782951d9859c8d1ec9becbc27d64a92038bf8e29778105a514594069",
+   "n_refs_domain": 38,
+   "n_fields": 243,
+   "observed": {
+    "polygon": 38,
+    "near25": 25,
+    "found": 38
+   },
+   "shifted": {
+    "n_shifts": 1000,
+    "points_in_domain_median": 34.0,
+    "points_in_domain_min": 24,
+    "polygon": {
+     "mean": 0.09666933692621166,
+     "median": 0.09090909090909091,
+     "p05": 0.0,
+     "p95": 0.1891891891891892,
+     "max": 0.2972972972972973,
+     "share_shifts_ge_observed": 0.0
+    },
+    "near25": {
+     "mean": 0.109934894491856,
+     "median": 0.10526315789473684,
+     "p05": 0.02857142857142857,
+     "p95": 0.21621621621621623,
+     "max": 0.34285714285714286,
+     "share_shifts_ge_observed": 0.0
+    },
+    "found": {
+     "mean": 0.1669024998749645,
+     "median": 0.15789473684210525,
+     "p05": 0.05714285714285714,
+     "p95": 0.2857142857142857,
+     "max": 0.40625,
+     "share_shifts_ge_observed": 0.0
+    }
+   },
+   "area": {
+    "polygons_km2": 286414.45030533697,
+    "zone_km2": 617950.5412773623
+   },
+   "area_share_domain": {
+    "polygons_km2": 0.05030250102538052,
+    "zone_km2": 0.1085296419335716
+   },
+   "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+   "catalog_hash": "90a1152d35409dc51e4b82818834471c362472a3df970e34d51c39ece8abd7b9",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "run_id": "v3-default_NO2_2019-2025_a1adbc83_90a115"
+  },
+  "SO2": {
+   "reference": "Fioletov et al., 2023 (SO2)",
+   "reference_sha256": "b266d6cd1c26bd4dfc74eea13823a027f75558c706c8c51cf975541a7c510555",
+   "n_refs_domain": 24,
+   "n_fields": 297,
+   "observed": {
+    "polygon": 12,
+    "near25": 16,
+    "found": 16
+   },
+   "shifted": {
+    "n_shifts": 1000,
+    "points_in_domain_median": 20.0,
+    "points_in_domain_min": 9,
+    "polygon": {
+     "mean": 0.006714722945500978,
+     "median": 0.0,
+     "p05": 0.0,
+     "p95": 0.04773809523809513,
+     "max": 0.14285714285714285,
+     "share_shifts_ge_observed": 0.0
+    },
+    "near25": {
+     "mean": 0.08853138536823252,
+     "median": 0.08333333333333333,
+     "p05": 0.0,
+     "p95": 0.21739130434782608,
+     "max": 0.35,
+     "share_shifts_ge_observed": 0.0
+    },
+    "found": {
+     "mean": 0.08853138536823252,
+     "median": 0.08333333333333333,
+     "p05": 0.0,
+     "p95": 0.21739130434782608,
+     "max": 0.35,
+     "share_shifts_ge_observed": 0.0
+    }
+   },
+   "area": {
+    "polygons_km2": 62775.53353401851,
+    "zone_km2": 368687.1458685255
+   },
+   "area_share_domain": {
+    "polygons_km2": 0.011025164186364846,
+    "zone_km2": 0.06475191986062492
+   },
+   "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+   "catalog_hash": "4ae308804df6a7e8db47db4c53ff875d37897ada51444a621ebd309f95446abe",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "run_id": "v3-default_SO2_2019-2025_572a18fa_4ae308"
+  }
+ }
+}

@@ -1,0 +1,84 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Oleg Sizov / Институт проблем нефти и газа РАН (IPNG RAS)
+
+The catalogue of persistent NO2 and SO2 sources, the monthly series, the
+episode files, the tables and the check reports in the `no2-so2/data/`
+directory of this repository are licensed under the Creative Commons
+Attribution 4.0 International License, except for the third-party material
+listed below.
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format
+  - Adapt: remix, transform, and build upon the material for any purpose,
+    including commercially
+
+Under the following terms:
+  - Attribution: You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any reasonable
+    manner, but not in any way that suggests the licensor endorses you or your
+    use.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+--------------------------------------------------------------------------------
+THIRD-PARTY MATERIAL
+--------------------------------------------------------------------------------
+
+The licence above does NOT extend to the following material, which retains the
+terms of its holders (checked at the holders' pages on 2 December 2026; this is
+a summary, not legal advice):
+
+  - Terrain covariates. The catalogue properties `elev_mean_m`,
+    `terrain_std_m` and `terrain_std_ring_m` are derived from MERIT DEM v1.0.3
+    (Yamazaki Lab, University of Tokyo), which licenses derived data under
+    CC BY-NC 4.0 or ODbL 1.0 at the user's choice. These three properties are
+    distributed under the MERIT DEM terms, not under CC BY 4.0.
+
+  - Extract of Beirle et al. (2023). Source names, coordinates and emissions in
+    `data/tables/tableS1_external_catalogues.csv` and
+    `data/checks/reference_comparison.json`: Beirle, S., Borger, C., Jost, A.,
+    Wagner, T. (2023): Catalog of NOx point source emissions (version 2).
+    World Data Center for Climate (WDCC) at DKRZ.
+    https://doi.org/10.26050/WDCC/No_xPointEmissionsV2. Licensed under
+    CC BY 4.0. Changes: subset to the study area, selected columns, emissions
+    converted from kg/s to kt/yr, combined with RU-PlumeScan matching results.
+    See also Beirle et al. (2023), Earth Syst. Sci. Data 15, 3051-3073,
+    https://doi.org/10.5194/essd-15-3051-2023.
+
+  - Extract of Fioletov et al. (2023). Source names, coordinates and annual
+    emissions in the same files: Multi-Satellite Air Quality Sulfur Dioxide
+    (SO2) Database Long-Term L4 Global V2 (MSAQSO2L4), NASA Goddard Earth
+    Sciences Data and Information Services Center (GES DISC),
+    https://doi.org/10.5067/MEASURES/SO2/DATA406, file Catalogue_SO2_2025.xls.
+    Used under the NASA Earth science data use policy (no use restrictions,
+    citation required); the dataset record states no explicit licence. Changes:
+    subset to the study area, selected columns, annual emissions averaged over
+    2019-2025. CC BY 4.0 applies to the matching results only. See also
+    Fioletov et al. (2023), Earth Syst. Sci. Data 15, 75-93,
+    https://doi.org/10.5194/essd-15-75-2023.
+
+The data derive from the following inputs, which keep their own terms:
+
+  - Copernicus Sentinel-5P TROPOMI L3 OFFL NO2, SO2 and UV aerosol index:
+    Legal Notice on the use of Copernicus Sentinel Data and Service
+    Information. Contains modified Copernicus Sentinel data [2019-2025].
+  - ERA5-Land (ECMWF, Copernicus Climate Change Service): CC BY 4.0.
+    Contains modified Copernicus Climate Change Service information [2019-2025];
+    neither the European Commission nor ECMWF is responsible for any use that
+    may be made of the Copernicus information or data it contains.
+  - GHSL SMOD R2023A (European Commission, JRC): CC BY 4.0.
+  - Global Power Plant Database (World Resources Institute): CC BY 4.0.
+  - VIIRS DNB monthly composites, stray-light corrected (Earth Observation
+    Group, Colorado School of Mines): CC BY 4.0 per the holder.
+  - JRC Global Surface Water v1.4 (European Commission, JRC; Google): free of
+    charge, without restriction of use, citation required.
+  - FIRMS MODIS active fires (NASA LANCE): NASA open data, no restrictions.
+  - Global Coal Mine Tracker (Global Energy Monitor): CC BY 4.0.
+  - OpenStreetMap: ODbL 1.0, (c) OpenStreetMap contributors. Coordinates of a
+    few manually checked registry objects are recorded in
+    `code/py/v3/build_registry.py`; the catalogue carries object names and
+    types only.
+
+Source code in `no2-so2/code/` is licensed separately under the MIT License;
+see the LICENSE file at the repository root.

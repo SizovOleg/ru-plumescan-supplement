@@ -1,0 +1,3388 @@
+{
+ "provenance": {
+  "run_id": "synthetic-v2_SO2_2021-2022_572a18fa_fb15e9a4",
+  "run_date": "2026-10-11",
+  "config_id": "synthetic-v2",
+  "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+  "algorithm_version": "3.5.0",
+  "config_sha256": "fb15e9a43632c17780a6abb62a3af8d72c490893818c982066ee7075e3f4e406",
+  "start": "2026-10-11T07:17:08"
+ },
+ "config": {
+  "method": "synthetic-v2",
+  "method_date": "2026-10-11",
+  "gas": "SO2",
+  "years": [
+   2021,
+   2022
+  ],
+  "months": [
+   "2021-01",
+   "2021-02",
+   "2021-03",
+   "2021-04",
+   "2021-05",
+   "2021-06",
+   "2021-07",
+   "2021-08",
+   "2021-09",
+   "2021-10",
+   "2021-11",
+   "2021-12",
+   "2022-01",
+   "2022-02",
+   "2022-03",
+   "2022-04",
+   "2022-05",
+   "2022-06",
+   "2022-07",
+   "2022-08",
+   "2022-09",
+   "2022-10",
+   "2022-11",
+   "2022-12"
+  ],
+  "layers": {
+   "version": "3.5.0",
+   "collection": "projects/nodal-thunder-481307-u1/assets/RuPlumeScan/v3/monthly_SO2_v350",
+   "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "images": 84,
+   "code_params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754"
+  },
+  "clean_mask": "projects/nodal-thunder-481307-u1/assets/RuPlumeScan/industrial/clean_mask_v35",
+  "signal": {
+   "model": "gaussian",
+   "sigma_km": 4.0,
+   "amplitudes_umol_m2": [
+    0.0,
+    80.0,
+    160.0,
+    320.0,
+    640.0,
+    1280.0
+   ],
+   "injection": "each gated overpass before the monthly median (v3lib.gated_collection)",
+   "dtype": "float32 as monthly layer assets"
+  },
+  "persistence": {
+   "K": 3,
+   "min_years": 2,
+   "mode": "yearly",
+   "zmins_counts": [
+    2.0,
+    3.0,
+    4.0
+   ]
+  },
+  "segmentation": {
+   "thresholds_layers": "3.5.0",
+   "z_min": 1.8,
+   "min_cells": 4,
+   "zmed_min": null,
+   "connectivity": 8,
+   "min_dist_km": 30.0,
+   "h_depth": 1.0,
+   "confidence": {
+    "z": 1.9,
+    "min_cells": 4,
+    "rule": "core",
+    "rule_version": "core-2026-10-06"
+   }
+  },
+  "recovery": {
+   "near_cells": 1,
+   "control_amplitude": 0.0,
+   "rule": "field (segment.segment) containing the site cell or within near_cells of it at A, absent at A=0"
+  },
+  "grid": {
+   "crs": "EPSG:6931",
+   "cell_m": 2750,
+   "window_cells": 21,
+   "origin": "projection zero",
+   "fetch": "sampleRectangle, 1 m inset",
+   "bands": [
+    "z",
+    "exc",
+    "mad",
+    "observed",
+    "n"
+   ]
+  },
+  "sites": [
+   {
+    "name": "Бараба",
+    "lon": 79.5,
+    "lat": 55.3,
+    "col": 1363,
+    "row_y": -253
+   },
+   {
+    "name": "Ишимская степь",
+    "lon": 69.5,
+    "lat": 55.8,
+    "col": 1280,
+    "row_y": -479
+   },
+   {
+    "name": "Тобол",
+    "lon": 64.5,
+    "lat": 57.2,
+    "col": 1184,
+    "row_y": -566
+   },
+   {
+    "name": "Васюганье",
+    "lon": 77,
+    "lat": 58,
+    "col": 1248,
+    "row_y": -289
+   },
+   {
+    "name": "Юганский",
+    "lon": 74.64,
+    "lat": 59.74,
+    "col": 1170,
+    "row_y": -322
+   },
+   {
+    "name": "Конда",
+    "lon": 66,
+    "lat": 60,
+    "col": 1099,
+    "row_y": -490
+   },
+   {
+    "name": "Кеть",
+    "lon": 84.5,
+    "lat": 59.5,
+    "col": 1217,
+    "row_y": -118
+   },
+   {
+    "name": "Сибирские Увалы",
+    "lon": 78.5,
+    "lat": 62,
+    "col": 1102,
+    "row_y": -225
+   },
+   {
+    "name": "Верхне-Тазовский",
+    "lon": 84.07,
+    "lat": 62.82,
+    "col": 1086,
+    "row_y": -113
+   },
+   {
+    "name": "Ямал восток",
+    "lon": 72,
+    "lat": 69.5,
+    "col": 787,
+    "row_y": -256
+   },
+   {
+    "name": "Гыдан",
+    "lon": 78,
+    "lat": 70.5,
+    "col": 770,
+    "row_y": -164
+   }
+  ],
+  "sites_checked": [
+   {
+    "name": "Кулунда",
+    "lon": 79.0,
+    "lat": 52.6
+   },
+   {
+    "name": "Бараба",
+    "lon": 79.5,
+    "lat": 55.3
+   },
+   {
+    "name": "Ишимская степь",
+    "lon": 69.5,
+    "lat": 55.8
+   },
+   {
+    "name": "Тобол",
+    "lon": 64.5,
+    "lat": 57.2
+   },
+   {
+    "name": "Васюганье",
+    "lon": 77.0,
+    "lat": 58.0
+   },
+   {
+    "name": "Юганский",
+    "lon": 74.64,
+    "lat": 59.74
+   },
+   {
+    "name": "Конда",
+    "lon": 66.0,
+    "lat": 60.0
+   },
+   {
+    "name": "Кеть",
+    "lon": 84.5,
+    "lat": 59.5
+   },
+   {
+    "name": "Сибирские Увалы",
+    "lon": 78.5,
+    "lat": 62.0
+   },
+   {
+    "name": "Верхне-Тазовский",
+    "lon": 84.07,
+    "lat": 62.82
+   },
+   {
+    "name": "Надым",
+    "lon": 72.5,
+    "lat": 65.5
+   },
+   {
+    "name": "Пур",
+    "lon": 79.0,
+    "lat": 66.0
+   },
+   {
+    "name": "Таз",
+    "lon": 80.5,
+    "lat": 68.0
+   },
+   {
+    "name": "Ямал восток",
+    "lon": 72.0,
+    "lat": 69.5
+   },
+   {
+    "name": "Гыдан",
+    "lon": 78.0,
+    "lat": 70.5
+   }
+  ],
+  "summer_months": [
+   6,
+   7,
+   8
+  ],
+  "retries": 3
+ },
+ "cache": {
+  "dir": "data\\cache\\synthetic_v2\\SO2_350",
+  "entries": 169,
+  "sha256": "2e521d93362afb3a6e71244d48bb674ea1812d9f00620689e3370518f83778b3",
+  "sha256_rule": "sha256 over records sorted by key: canonical signature JSON, then float32 bytes per site and band"
+ },
+ "orbit_counts": {
+  "2021-01": 435,
+  "2021-02": 397,
+  "2021-03": 439,
+  "2021-04": 424,
+  "2021-05": 438,
+  "2021-06": 425,
+  "2021-07": 440,
+  "2021-08": 440,
+  "2021-09": 426,
+  "2021-10": 439,
+  "2021-11": 426,
+  "2021-12": 437,
+  "2022-01": 431,
+  "2022-02": 393,
+  "2022-03": 440,
+  "2022-04": 424,
+  "2022-05": 438,
+  "2022-06": 426,
+  "2022-07": 439,
+  "2022-08": 440,
+  "2022-09": 426,
+  "2022-10": 440,
+  "2022-11": 424,
+  "2022-12": 439
+ },
+ "analysis": {
+  "summary": [
+   {
+    "amplitude": 0.0,
+    "sites": 11,
+    "field_near_site": 0,
+    "recovered": 0,
+    "share": 0.0,
+    "legacy_recovered_on_v2_windows": 0
+   },
+   {
+    "amplitude": 80.0,
+    "sites": 11,
+    "field_near_site": 0,
+    "recovered": 0,
+    "share": 0.0,
+    "legacy_recovered_on_v2_windows": 0
+   },
+   {
+    "amplitude": 160.0,
+    "sites": 11,
+    "field_near_site": 3,
+    "recovered": 3,
+    "share": 0.273,
+    "legacy_recovered_on_v2_windows": 0
+   },
+   {
+    "amplitude": 320.0,
+    "sites": 11,
+    "field_near_site": 11,
+    "recovered": 11,
+    "share": 1.0,
+    "legacy_recovered_on_v2_windows": 9
+   },
+   {
+    "amplitude": 640.0,
+    "sites": 11,
+    "field_near_site": 11,
+    "recovered": 11,
+    "share": 1.0,
+    "legacy_recovered_on_v2_windows": 11
+   },
+   {
+    "amplitude": 1280.0,
+    "sites": 11,
+    "field_near_site": 11,
+    "recovered": 11,
+    "share": 1.0,
+    "legacy_recovered_on_v2_windows": 11
+   }
+  ],
+  "by_site": {
+   "Бараба": {
+    "lon": 79.5,
+    "lat": 55.3,
+    "grid": {
+     "col": 1363,
+     "row_y": -253,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 160.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.657,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.657,
+       "2022": 0.936
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 0.024,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.516,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.516,
+       "2022": 1.826
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 0.867,
+      "recovered": false
+     },
+     "160": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 2.376,
+      "field_cells": 4,
+      "field_wmax_max": 2.376,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 4,
+      "field_peak_offset_cells": [
+       0,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 2.376,
+       "2022": 2.717
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 1.621,
+      "recovered": true
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 4.095,
+      "field_cells": 12,
+      "field_wmax_max": 4.138,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 10,
+      "field_peak_offset_cells": [
+       1,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 4.095,
+       "2022": 4.496
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 3.36,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 7.58,
+      "field_cells": 22,
+      "field_wmax_max": 8.211,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 21,
+      "field_peak_offset_cells": [
+       1,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 7.58,
+       "2022": 8.045
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 6.183,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 15.198,
+      "field_cells": 29,
+      "field_wmax_max": 15.804,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 26,
+      "field_peak_offset_cells": [
+       1,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 15.489,
+       "2022": 15.198
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 12.39,
+      "recovered": true
+     }
+    }
+   },
+   "Ишимская степь": {
+    "lon": 69.5,
+    "lat": 55.8,
+    "grid": {
+     "col": 1280,
+     "row_y": -479,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 160.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.292,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.292,
+       "2022": 0.488
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 0.191,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.029,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.049,
+       "2022": 1.029
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 0.652,
+      "recovered": false
+     },
+     "160": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 1.57,
+      "field_cells": 4,
+      "field_wmax_max": 2.598,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": 4,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 1.862,
+       "2022": 1.57
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 1.211,
+      "recovered": true
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 2.652,
+      "field_cells": 14,
+      "field_wmax_max": 3.899,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 10,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 3.487,
+       "2022": 2.652
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 2.553,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 5.199,
+      "field_cells": 22,
+      "field_wmax_max": 6.889,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 22,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 6.734,
+       "2022": 5.199
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 5.333,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 10.398,
+      "field_cells": 33,
+      "field_wmax_max": 12.568,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 31,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 13.588,
+       "2022": 10.398
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 10.359,
+      "recovered": true
+     }
+    }
+   },
+   "Тобол": {
+    "lon": 64.5,
+    "lat": 57.2,
+    "grid": {
+     "col": 1184,
+     "row_y": -566,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 320.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.204,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.034,
+       "2022": 0.204
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": -0.187,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.955,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.756,
+       "2022": 0.955
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 0.575,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.372,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 2.478,
+       "2022": 1.372
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 1.171,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 2.704,
+      "field_cells": 13,
+      "field_wmax_max": 3.038,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 10,
+      "field_peak_offset_cells": [
+       1,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 3.925,
+       "2022": 2.704
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 2.43,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 6.209,
+      "field_cells": 19,
+      "field_wmax_max": 6.261,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 18,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 6.814,
+       "2022": 6.209
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 4.938,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 12.165,
+      "field_cells": 27,
+      "field_wmax_max": 13.469,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 26,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 12.616,
+       "2022": 12.165
+      },
+      "status_counts": {
+       "observed": 12,
+       "unobserved": 12,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 12
+      },
+      "z_centre_median_observed": 10.058,
+      "recovered": true
+     }
+    }
+   },
+   "Васюганье": {
+    "lon": 77,
+    "lat": 58,
+    "grid": {
+     "col": 1248,
+     "row_y": -289,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 320.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": -0.452,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": -0.452,
+       "2022": 0.154
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": -0.469,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.546,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.546,
+       "2022": 1.001
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 0.462,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.544,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.544,
+       "2022": 1.85
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 1.307,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 3.539,
+      "field_cells": 9,
+      "field_wmax_max": 3.8,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 9,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 3.539,
+       "2022": 3.546
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021
+       ],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 2.924,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 6.93,
+      "field_cells": 22,
+      "field_wmax_max": 7.226,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 20,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 7.528,
+       "2022": 6.93
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 6.323,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 13.313,
+      "field_cells": 30,
+      "field_wmax_max": 15.219,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 29,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 13.313,
+       "2022": 14.11
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 13.105,
+      "recovered": true
+     }
+    }
+   },
+   "Юганский": {
+    "lon": 74.64,
+    "lat": 59.74,
+    "grid": {
+     "col": 1170,
+     "row_y": -322,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 320.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.058,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.058,
+       "2022": 0.541
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": -0.084,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.492,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.492,
+       "2022": 1.388
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 0.679,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.269,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.269,
+       "2022": 2.218
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 1.651,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 2.828,
+      "field_cells": 10,
+      "field_wmax_max": 3.549,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 9,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 2.828,
+       "2022": 3.895
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 3.592,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 5.943,
+      "field_cells": 22,
+      "field_wmax_max": 6.975,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 20,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 5.943,
+       "2022": 8.162
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 6.994,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 13.463,
+      "field_cells": 32,
+      "field_wmax_max": 14.225,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 31,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 13.463,
+       "2022": 16.643
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 13.795,
+      "recovered": true
+     }
+    }
+   },
+   "Конда": {
+    "lon": 66,
+    "lat": 60,
+    "grid": {
+     "col": 1099,
+     "row_y": -490,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 320.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": -0.245,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": -0.245,
+       "2022": 0.783
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": -0.308,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.642,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.642,
+       "2022": 1.403
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 0.58,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.528,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.528,
+       "2022": 1.938
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 1.472,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 3.303,
+      "field_cells": 11,
+      "field_wmax_max": 4.097,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 11,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 3.303,
+       "2022": 3.764
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 3.198,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 6.853,
+      "field_cells": 20,
+      "field_wmax_max": 7.807,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 20,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 6.853,
+       "2022": 7.382
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 6.785,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 13.933,
+      "field_cells": 30,
+      "field_wmax_max": 15.236,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 30,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 13.933,
+       "2022": 14.436
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 13.878,
+      "recovered": true
+     }
+    }
+   },
+   "Кеть": {
+    "lon": 84.5,
+    "lat": 59.5,
+    "grid": {
+     "col": 1217,
+     "row_y": -118,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 320.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": -0.1,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.582,
+       "2022": -0.1
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": -0.149,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.025,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.131,
+       "2022": 1.025
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 0.913,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 2.138,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 2.138,
+       "2022": 2.15
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021
+       ],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 1.699,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 4.4,
+      "field_cells": 10,
+      "field_wmax_max": 4.4,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 9,
+      "field_peak_offset_cells": [
+       0,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 4.467,
+       "2022": 4.4
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 3.502,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 8.897,
+      "field_cells": 20,
+      "field_wmax_max": 8.897,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 18,
+      "field_peak_offset_cells": [
+       0,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 9.124,
+       "2022": 8.897
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 7.361,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 17.738,
+      "field_cells": 33,
+      "field_wmax_max": 17.833,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 32,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 18.497,
+       "2022": 17.738
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 15.063,
+      "recovered": true
+     }
+    }
+   },
+   "Сибирские Увалы": {
+    "lon": 78.5,
+    "lat": 62,
+    "grid": {
+     "col": 1102,
+     "row_y": -225,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 160.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.634,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.904,
+       "2022": 0.634
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 0.619,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.336,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.336,
+       "2022": 1.682
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 1.287,
+      "recovered": false
+     },
+     "160": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 2.07,
+      "field_cells": 4,
+      "field_wmax_max": 2.095,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 2,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 2.07,
+       "2022": 2.733
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 2.003,
+      "recovered": true
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 3.739,
+      "field_cells": 9,
+      "field_wmax_max": 3.809,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 8,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 3.739,
+       "2022": 4.839
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 4.038,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 8.115,
+      "field_cells": 21,
+      "field_wmax_max": 8.253,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 19,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 8.115,
+       "2022": 9.152
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 8.579,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 16.856,
+      "field_cells": 30,
+      "field_wmax_max": 17.135,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 28,
+      "field_peak_offset_cells": [
+       0,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 16.856,
+       "2022": 18.031
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 16.524,
+      "recovered": true
+     }
+    }
+   },
+   "Верхне-Тазовский": {
+    "lon": 84.07,
+    "lat": 62.82,
+    "grid": {
+     "col": 1086,
+     "row_y": -113,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 320.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": -0.56,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": -0.56,
+       "2022": 0.756
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": -0.182,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.293,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.293,
+       "2022": 1.578
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 0.432,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.146,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.146,
+       "2022": 2.386
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2022
+       ],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 1.197,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 2.848,
+      "field_cells": 12,
+      "field_wmax_max": 5.042,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 11,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 2.848,
+       "2022": 4.018
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2022
+       ],
+       "recovered": false,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 2.944,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 6.264,
+      "field_cells": 22,
+      "field_wmax_max": 10.304,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 22,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 6.264,
+       "2022": 7.375
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 5.953,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 13.072,
+      "field_cells": 31,
+      "field_wmax_max": 20.777,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 28,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 13.072,
+       "2022": 14.362
+      },
+      "status_counts": {
+       "observed": 10,
+       "unobserved": 14,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 10
+      },
+      "z_centre_median_observed": 11.819,
+      "recovered": true
+     }
+    }
+   },
+   "Ямал восток": {
+    "lon": 72,
+    "lat": 69.5,
+    "grid": {
+     "col": 787,
+     "row_y": -256,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 320.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": -0.049,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": -0.049,
+       "2022": 0.065
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 0.008,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.74,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.74,
+       "2022": 1.328
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 1.034,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.529,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.529,
+       "2022": 2.585
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 2.057,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 3.102,
+      "field_cells": 10,
+      "field_wmax_max": 3.517,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 10,
+      "field_peak_offset_cells": [
+       1,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 3.102,
+       "2022": 5.099
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 3.814,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 6.252,
+      "field_cells": 19,
+      "field_wmax_max": 6.661,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 19,
+      "field_peak_offset_cells": [
+       1,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 6.252,
+       "2022": 10.172
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 6.996,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 12.534,
+      "field_cells": 30,
+      "field_wmax_max": 13.41,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 30,
+      "field_peak_offset_cells": [
+       1,
+       0
+      ],
+      "year_wmax_centre": {
+       "2021": 12.534,
+       "2022": 20.362
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 13.341,
+      "recovered": true
+     }
+    }
+   },
+   "Гыдан": {
+    "lon": 78,
+    "lat": 70.5,
+    "grid": {
+     "col": 770,
+     "row_y": -164,
+     "half": 10
+    },
+    "control_field": false,
+    "min_amplitude_recovered": 320.0,
+    "monotonic": true,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": -0.211,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.068,
+       "2022": -0.211
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": -0.072,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 0.876,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 0.876,
+       "2022": 1.022
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 0.901,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "n_fields_window": 0,
+      "n_fields_near": 0,
+      "wmax_centre": 1.669,
+      "field_cells": 0,
+      "field_wmax_max": null,
+      "field_touches_edge": false,
+      "field_contains_site": false,
+      "field_core_above_confidence_z": null,
+      "field_peak_offset_cells": null,
+      "year_wmax_centre": {
+       "2021": 1.669,
+       "2022": 2.256
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [],
+       "recovered": false,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 1.677,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 3.147,
+      "field_cells": 11,
+      "field_wmax_max": 4.394,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 10,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 3.147,
+       "2022": 4.725
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 3.226,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 6.123,
+      "field_cells": 21,
+      "field_wmax_max": 8.229,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 19,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 6.123,
+       "2022": 9.66
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 6.332,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "n_fields_window": 1,
+      "n_fields_near": 1,
+      "wmax_centre": 12.011,
+      "field_cells": 26,
+      "field_wmax_max": 15.433,
+      "field_touches_edge": false,
+      "field_contains_site": true,
+      "field_core_above_confidence_z": 24,
+      "field_peak_offset_cells": [
+       1,
+       1
+      ],
+      "year_wmax_centre": {
+       "2021": 12.011,
+       "2022": 18.729
+      },
+      "status_counts": {
+       "observed": 6,
+       "unobserved": 18,
+       "ring_invalid": 0,
+       "no_orbits": 0
+      },
+      "legacy": {
+       "years_active": [
+        2021,
+        2022
+       ],
+       "recovered": true,
+       "months_observed": 6
+      },
+      "z_centre_median_observed": 12.462,
+      "recovered": true
+     }
+    }
+   }
+  },
+  "full_recovery_from": 320.0,
+  "full_recovery_amplitudes": [
+   320.0,
+   640.0,
+   1280.0
+  ],
+  "matrix": {
+   "elements": 1584,
+   "status_counts": {
+    "observed": 648,
+    "unobserved": 936,
+    "ring_invalid": 0,
+    "no_orbits": 0
+   },
+   "expected": 1584,
+   "complete": true
+  }
+ },
+ "layers_seam": {
+  "cells_compared": 47722,
+  "mask_mismatch_cells": 0,
+  "differing_cells": 10708,
+  "max_abs_dz": 3.262662708759308,
+  "worst": "Васюганье 2022-07",
+  "tolerance": 1e-05,
+  "identical": false,
+  "by_site": {
+   "Бараба": {
+    "cells_compared": 5087,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 0,
+    "identical_share": 1.0,
+    "median_abs_dz_differing": 0.0,
+    "max_abs_dz": 0.0
+   },
+   "Ишимская степь": {
+    "cells_compared": 5292,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 5040,
+    "identical_share": 0.0476,
+    "median_abs_dz_differing": 0.407,
+    "max_abs_dz": 3.213
+   },
+   "Тобол": {
+    "cells_compared": 5292,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 1260,
+    "identical_share": 0.7619,
+    "median_abs_dz_differing": 0.417,
+    "max_abs_dz": 2.545
+   },
+   "Васюганье": {
+    "cells_compared": 4410,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 4408,
+    "identical_share": 0.0005,
+    "median_abs_dz_differing": 0.402,
+    "max_abs_dz": 3.263
+   },
+   "Юганский": {
+    "cells_compared": 4405,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 0,
+    "identical_share": 1.0,
+    "median_abs_dz_differing": 0.0,
+    "max_abs_dz": 0.0
+   },
+   "Конда": {
+    "cells_compared": 4839,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 0,
+    "identical_share": 1.0,
+    "median_abs_dz_differing": 0.0,
+    "max_abs_dz": 0.0
+   },
+   "Кеть": {
+    "cells_compared": 4410,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 0,
+    "identical_share": 1.0,
+    "median_abs_dz_differing": 0.0,
+    "max_abs_dz": 0.0
+   },
+   "Сибирские Увалы": {
+    "cells_compared": 4410,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 0,
+    "identical_share": 1.0,
+    "median_abs_dz_differing": 0.0,
+    "max_abs_dz": 0.0
+   },
+   "Верхне-Тазовский": {
+    "cells_compared": 4280,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 0,
+    "identical_share": 1.0,
+    "median_abs_dz_differing": 0.0,
+    "max_abs_dz": 0.0
+   },
+   "Ямал восток": {
+    "cells_compared": 2657,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 0,
+    "identical_share": 1.0,
+    "median_abs_dz_differing": 0.0,
+    "max_abs_dz": 0.0
+   },
+   "Гыдан": {
+    "cells_compared": 2640,
+    "mask_mismatch_cells": 0,
+    "differing_cells": 0,
+    "identical_share": 1.0,
+    "median_abs_dz_differing": 0.0,
+    "max_abs_dz": 0.0
+   }
+  },
+  "sites_differing": [
+   "Ишимская степь",
+   "Тобол",
+   "Васюганье"
+  ]
+ },
+ "layer_noise": {
+  "summary_recovered": {
+   "0": 0,
+   "80": 0,
+   "160": 3,
+   "320": 11,
+   "640": 11,
+   "1280": 11
+  },
+  "by_site": {
+   "Бараба": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.657,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.516,
+      "recovered": false
+     },
+     "160": {
+      "field": true,
+      "field_cells": 4,
+      "wmax_centre": 2.376,
+      "recovered": true
+     },
+     "320": {
+      "field": true,
+      "field_cells": 12,
+      "wmax_centre": 4.095,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 22,
+      "wmax_centre": 7.58,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 29,
+      "wmax_centre": 15.198,
+      "recovered": true
+     }
+    }
+   },
+   "Ишимская степь": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.626,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.198,
+      "recovered": false
+     },
+     "160": {
+      "field": true,
+      "field_cells": 6,
+      "wmax_centre": 1.739,
+      "recovered": true
+     },
+     "320": {
+      "field": true,
+      "field_cells": 14,
+      "wmax_centre": 2.68,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 25,
+      "wmax_centre": 4.98,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 31,
+      "wmax_centre": 10.251,
+      "recovered": true
+     }
+    }
+   },
+   "Тобол": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.204,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.955,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.372,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "field_cells": 13,
+      "wmax_centre": 2.704,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 19,
+      "wmax_centre": 6.209,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 27,
+      "wmax_centre": 12.165,
+      "recovered": true
+     }
+    }
+   },
+   "Васюганье": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": -0.351,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.469,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.207,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "field_cells": 9,
+      "wmax_centre": 2.683,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 20,
+      "wmax_centre": 5.623,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 29,
+      "wmax_centre": 12.206,
+      "recovered": true
+     }
+    }
+   },
+   "Юганский": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.058,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.492,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.269,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "field_cells": 10,
+      "wmax_centre": 2.828,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 22,
+      "wmax_centre": 5.943,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 32,
+      "wmax_centre": 13.463,
+      "recovered": true
+     }
+    }
+   },
+   "Конда": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": -0.245,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.642,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.528,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "field_cells": 11,
+      "wmax_centre": 3.303,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 20,
+      "wmax_centre": 6.853,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 30,
+      "wmax_centre": 13.933,
+      "recovered": true
+     }
+    }
+   },
+   "Кеть": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": -0.1,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.025,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 2.138,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "field_cells": 10,
+      "wmax_centre": 4.4,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 20,
+      "wmax_centre": 8.897,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 33,
+      "wmax_centre": 17.738,
+      "recovered": true
+     }
+    }
+   },
+   "Сибирские Увалы": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.634,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.336,
+      "recovered": false
+     },
+     "160": {
+      "field": true,
+      "field_cells": 4,
+      "wmax_centre": 2.07,
+      "recovered": true
+     },
+     "320": {
+      "field": true,
+      "field_cells": 9,
+      "wmax_centre": 3.739,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 21,
+      "wmax_centre": 8.115,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 30,
+      "wmax_centre": 16.856,
+      "recovered": true
+     }
+    }
+   },
+   "Верхне-Тазовский": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": -0.56,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.293,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.146,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "field_cells": 12,
+      "wmax_centre": 2.848,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 22,
+      "wmax_centre": 6.264,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 31,
+      "wmax_centre": 13.072,
+      "recovered": true
+     }
+    }
+   },
+   "Ямал восток": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": -0.049,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.74,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.529,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "field_cells": 10,
+      "wmax_centre": 3.102,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 19,
+      "wmax_centre": 6.252,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 30,
+      "wmax_centre": 12.534,
+      "recovered": true
+     }
+    }
+   },
+   "Гыдан": {
+    "control_field": false,
+    "by_amplitude": {
+     "0": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": -0.211,
+      "recovered": false
+     },
+     "80": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 0.876,
+      "recovered": false
+     },
+     "160": {
+      "field": false,
+      "field_cells": 0,
+      "wmax_centre": 1.669,
+      "recovered": false
+     },
+     "320": {
+      "field": true,
+      "field_cells": 11,
+      "wmax_centre": 3.147,
+      "recovered": true
+     },
+     "640": {
+      "field": true,
+      "field_cells": 21,
+      "wmax_centre": 6.123,
+      "recovered": true
+     },
+     "1280": {
+      "field": true,
+      "field_cells": 26,
+      "wmax_centre": 12.011,
+      "recovered": true
+     }
+    }
+   }
+  },
+  "rule": "control: layer assets z; amplitude A: layer z + (z_A - z_0) of the on-the-fly path, same cell and month"
+ },
+ "ring_spread": {
+  "Бараба": {
+   "summer_months": 6,
+   "mad_summer_median": 55.891,
+   "S_summer_median": 82.864,
+   "transfer": {
+    "80": 0.9061,
+    "160": 0.9061,
+    "320": 0.9061,
+    "640": 0.9061,
+    "1280": 0.9061
+   }
+  },
+  "Ишимская степь": {
+   "summer_months": 6,
+   "mad_summer_median": 47.573,
+   "S_summer_median": 70.532,
+   "transfer": {
+    "80": 0.8286,
+    "160": 0.8286,
+    "320": 0.8286,
+    "640": 0.8286,
+    "1280": 0.8286
+   }
+  },
+  "Тобол": {
+   "summer_months": 6,
+   "mad_summer_median": 58.013,
+   "S_summer_median": 86.01,
+   "transfer": {
+    "80": 0.8194,
+    "160": 0.8194,
+    "320": 0.8194,
+    "640": 0.8194,
+    "1280": 0.8194
+   }
+  },
+  "Васюганье": {
+   "summer_months": 6,
+   "mad_summer_median": 46.088,
+   "S_summer_median": 68.33,
+   "transfer": {
+    "80": 0.8321,
+    "160": 0.8321,
+    "320": 0.8321,
+    "640": 0.8321,
+    "1280": 0.8321
+   }
+  },
+  "Юганский": {
+   "summer_months": 6,
+   "mad_summer_median": 50.342,
+   "S_summer_median": 74.637,
+   "transfer": {
+    "80": 0.9077,
+    "160": 0.9077,
+    "320": 0.9077,
+    "640": 0.9077,
+    "1280": 0.9077
+   }
+  },
+  "Конда": {
+   "summer_months": 6,
+   "mad_summer_median": 52.211,
+   "S_summer_median": 77.409,
+   "transfer": {
+    "80": 0.871,
+    "160": 0.871,
+    "320": 0.871,
+    "640": 0.871,
+    "1280": 0.871
+   }
+  },
+  "Кеть": {
+   "summer_months": 6,
+   "mad_summer_median": 43.71,
+   "S_summer_median": 64.805,
+   "transfer": {
+    "80": 0.9281,
+    "160": 0.9281,
+    "320": 0.9281,
+    "640": 0.9281,
+    "1280": 0.9281
+   }
+  },
+  "Сибирские Увалы": {
+   "summer_months": 6,
+   "mad_summer_median": 45.914,
+   "S_summer_median": 68.072,
+   "transfer": {
+    "80": 0.9115,
+    "160": 0.9115,
+    "320": 0.9115,
+    "640": 0.9115,
+    "1280": 0.9115
+   }
+  },
+  "Верхне-Тазовский": {
+   "summer_months": 6,
+   "mad_summer_median": 41.92,
+   "S_summer_median": 62.151,
+   "transfer": {
+    "80": 0.6483,
+    "160": 0.6483,
+    "320": 0.6483,
+    "640": 0.6483,
+    "1280": 0.6483
+   }
+  },
+  "Ямал восток": {
+   "summer_months": 6,
+   "mad_summer_median": 56.343,
+   "S_summer_median": 83.534,
+   "transfer": {
+    "80": 0.8321,
+    "160": 0.8321,
+    "320": 0.8321,
+    "640": 0.8321,
+    "1280": 0.8321
+   }
+  },
+  "Гыдан": {
+   "summer_months": 6,
+   "mad_summer_median": 53.369,
+   "S_summer_median": 79.124,
+   "transfer": {
+    "80": 0.7652,
+    "160": 0.7652,
+    "320": 0.7652,
+    "640": 0.7652,
+    "1280": 0.7652
+   }
+  }
+ },
+ "legacy_reported": {
+  "file": "synthetic_SO2_2021-2022.json",
+  "sha256": "c74cd1631984590fe8792a9ad37aefeb7c77f8725eb21bc5078c11a83ce5e418",
+  "run_date": "2026-10-10",
+  "recovered": {
+   "0": 0,
+   "80": 0,
+   "160": 0,
+   "320": 9,
+   "640": 11
+  }
+ },
+ "timing": {
+  "seconds_total": 10.6,
+  "seconds_fetch": 2.0,
+  "requests": 144,
+  "cached": 144,
+  "layer_requests": 264,
+  "workers": 4,
+  "fetch_runs": [
+   {
+    "start": "2026-10-11T06:50:20",
+    "seconds_fetch": 1375.5,
+    "window_requests": 144,
+    "layer_requests": 264,
+    "workers": 4
+   }
+  ],
+  "seconds_fetch_all_runs": 1375.5
+ }
+}

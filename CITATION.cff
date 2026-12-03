@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-title: "RU-PlumeScan: catalogue of methane anomalies over the West Siberian Plain from TROPOMI/Sentinel-5P, 2019-2025"
+title: "RU-PlumeScan: methane anomalies and persistent NO2 and SO2 sources over the West Siberian Plain from TROPOMI/Sentinel-5P, 2019-2025"
 message: "If you use this catalogue or code, please cite both the accompanying paper and this dataset."
 type: dataset
 authors:
   - given-names: "Oleg"
     family-names: "Sizov"
     affiliation: "Oil and Gas Research Institute of the Russian Academy of Sciences (IPNG RAS)"
-version: "1.1.0"
-date-released: "2026-09-24"
+version: "1.2.0"
+date-released: "2026-12-03"
 repository-code: "https://github.com/SizovOleg/ru-plumescan-supplement"
 license: CC-BY-4.0
 license-url: "https://creativecommons.org/licenses/by/4.0/"
@@ -22,13 +22,18 @@ keywords:
   - "Google Earth Engine"
   - "atmospheric composition"
   - "remote sensing"
+  - "nitrogen dioxide"
+  - "NO2"
+  - "sulfur dioxide"
+  - "SO2"
+  - "persistent sources"
 abstract: >-
   A catalogue of 122 methane anomalies detected over the West Siberian Plain in
   TROPOMI/Sentinel-5P L3 XCH4 data for 2019-2025. Detection uses a per-overpass
   local annulus z-score built on robust statistics (median and median absolute
   deviation) on an equal-area 5.5 km grid, rather than compositing or an
   absolute concentration threshold. The area of interest is defined
-  physico-geographically, by the boundary of the West Siberian Plain — the
+  physico-geographically, by the boundary of the West Siberian Plain: the
   authors' own manual delineation, digitised from a digital elevation model with
   reference to the Atlas of Tyumen Oblast (1971) and other cartographic atlases,
   and published with the catalogue. Each event
@@ -40,6 +45,14 @@ abstract: >-
   independent catalogues used for cross-checking are not ground truth: they
   target gas-field super-emitters and systematically omit flaring, which the
   package documents explicitly.
+  Version 1.2.0 adds a second part (directory no2-so2/): a catalogue of
+  persistent nitrogen dioxide and sulfur dioxide sources over the West Siberian
+  Plain from TROPOMI L3 data for 2019-2025 (algorithm version 3.5.0; 243 NO2
+  and 297 SO2 clusters), built from monthly normalized column enhancements over
+  a local annulus background and a persistence criterion of at least two years
+  out of seven, with monthly series, large-emission episodes in tiers, the
+  paper's tables, the code and a verification script. The catalogue contains
+  column enhancements, not emission estimates.
 references:
   - type: article
     authors:
@@ -70,3 +83,52 @@ references:
     title: "ERA5 hourly reanalysis"
     year: 2025
     notes: "Wind fields used for plume-axis consistency checks"
+  - type: article
+    authors:
+      - family-names: "Beirle"
+        given-names: "Steffen"
+      - family-names: "Borger"
+        given-names: "Christian"
+      - family-names: "Jost"
+        given-names: "Adrian"
+      - family-names: "Wagner"
+        given-names: "Thomas"
+    title: "Improved catalog of NOx point source emissions (version 2)"
+    journal: "Earth System Science Data"
+    year: 2023
+    doi: "10.5194/essd-15-3051-2023"
+    notes: "External NOx catalogue used for comparison in part 2 (data: doi:10.26050/WDCC/No_xPointEmissionsV2), CC BY 4.0"
+  - type: article
+    authors:
+      - family-names: "Fioletov"
+        given-names: "Vitali E."
+      - family-names: "McLinden"
+        given-names: "Chris A."
+      - family-names: "Griffin"
+        given-names: "Debora"
+    title: "Version 2 of the global catalogue of large anthropogenic and volcanic SO2 sources and emissions derived from satellite measurements"
+    journal: "Earth System Science Data"
+    year: 2023
+    doi: "10.5194/essd-15-75-2023"
+    notes: "External SO2 catalogue used for comparison in part 2"
+  - type: data
+    authors:
+      - family-names: "Fioletov"
+        given-names: "Vitali"
+      - family-names: "McLinden"
+        given-names: "Chris A."
+      - family-names: "Griffin"
+        given-names: "Debora"
+    title: "Multi-Satellite Air Quality Sulfur Dioxide (SO2) Database Long-Term L4 Global V2"
+    publisher:
+      name: "Goddard Earth Sciences Data and Information Services Center (GES DISC)"
+    year: 2026
+    doi: "10.5067/MEASURES/SO2/DATA406"
+    notes: "Current release of the Fioletov et al. (2023) catalogue with series to 2025, used for comparison in part 2 (NASA data policy)"
+  - type: data
+    authors:
+      - name: "Copernicus / European Space Agency"
+    title: "Sentinel-5P TROPOMI L3 OFFL NO2 and SO2"
+    url: "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_NO2"
+    year: 2025
+    notes: "Source measurements of part 2; contains modified Copernicus Sentinel data [2019-2025]"

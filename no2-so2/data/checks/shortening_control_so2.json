@@ -1,0 +1,572 @@
+{
+ "layers_version": "3.5.0",
+ "periods": [
+  "2019-2024",
+  "2020-2025"
+ ],
+ "variants": [
+  {
+   "period": "2019-2024",
+   "control_year": 2025,
+   "fields": {
+    "total": 253,
+    "inside_region": 76,
+    "buffer": 172,
+    "external_reference": 5,
+    "catalogue": 93,
+    "candidate": 160
+   },
+   "ratio_inside": {
+    "negative": 1,
+    "positive": 76,
+    "ratio": 0.013157894736842105,
+    "ci95": [
+     0.0003,
+     0.0733
+    ]
+   },
+   "threshold_by_rule": 1.8,
+   "mutual": {
+    "total": {
+     "n": 297,
+     "matched": 200,
+     "share": 0.6734006734006734
+    },
+    "inside_region": {
+     "n": 109,
+     "matched": 70,
+     "share": 0.6422018348623854
+    },
+    "buffer": {
+     "n": 184,
+     "matched": 126,
+     "share": 0.6847826086956522
+    },
+    "external_reference": {
+     "n": 4,
+     "matched": 4,
+     "share": 1.0
+    },
+    "catalogue": {
+     "n": 98,
+     "matched": 80,
+     "share": 0.8163265306122449
+    }
+   },
+   "any_overlap": {
+    "total": {
+     "n": 297,
+     "matched": 214,
+     "share": 0.7205387205387206
+    },
+    "inside_region": {
+     "n": 109,
+     "matched": 73,
+     "share": 0.6697247706422018
+    },
+    "buffer": {
+     "n": 184,
+     "matched": 137,
+     "share": 0.7445652173913043
+    },
+    "external_reference": {
+     "n": 4,
+     "matched": 4,
+     "share": 1.0
+    }
+   },
+   "status": {
+    "split": 19,
+    "same": 187,
+    "changed": 8,
+    "disappeared": 83
+   },
+   "disappeared": {
+    "total": 83,
+    "by_position": {
+     "inside_region": 36,
+     "buffer": 47,
+     "external_reference": 0
+    },
+    "by_tier": {
+     "catalogue": 4,
+     "candidate": 79
+    }
+   },
+   "cells_ge_zmin": {
+    "positive": {
+     "new": 11173,
+     "old": 13412,
+     "new_not_in_old": 0,
+     "old_not_in_new": 2239
+    },
+    "negative": {
+     "new": 995,
+     "old": 1538,
+     "new_not_in_old": 0,
+     "old_not_in_new": 543
+    }
+   },
+   "wmax_violations": {
+    "positive": 0,
+    "negative": 0
+   }
+  },
+  {
+   "period": "2020-2025",
+   "control_year": 2019,
+   "fields": {
+    "total": 241,
+    "inside_region": 66,
+    "buffer": 172,
+    "external_reference": 3,
+    "catalogue": 87,
+    "candidate": 154
+   },
+   "ratio_inside": {
+    "negative": 1,
+    "positive": 66,
+    "ratio": 0.015151515151515152,
+    "ci95": [
+     0.0004,
+     0.0844
+    ]
+   },
+   "threshold_by_rule": 1.8,
+   "mutual": {
+    "total": {
+     "n": 297,
+     "matched": 183,
+     "share": 0.6161616161616161
+    },
+    "inside_region": {
+     "n": 109,
+     "matched": 59,
+     "share": 0.5412844036697247
+    },
+    "buffer": {
+     "n": 184,
+     "matched": 121,
+     "share": 0.657608695652174
+    },
+    "external_reference": {
+     "n": 4,
+     "matched": 3,
+     "share": 0.75
+    },
+    "catalogue": {
+     "n": 98,
+     "matched": 77,
+     "share": 0.7857142857142857
+    }
+   },
+   "any_overlap": {
+    "total": {
+     "n": 297,
+     "matched": 194,
+     "share": 0.6531986531986532
+    },
+    "inside_region": {
+     "n": 109,
+     "matched": 63,
+     "share": 0.5779816513761468
+    },
+    "buffer": {
+     "n": 184,
+     "matched": 128,
+     "share": 0.6956521739130435
+    },
+    "external_reference": {
+     "n": 4,
+     "matched": 3,
+     "share": 0.75
+    }
+   },
+   "status": {
+    "split": 16,
+    "same": 173,
+    "changed": 5,
+    "disappeared": 103
+   },
+   "disappeared": {
+    "total": 103,
+    "by_position": {
+     "inside_region": 46,
+     "buffer": 56,
+     "external_reference": 1
+    },
+    "by_tier": {
+     "catalogue": 10,
+     "candidate": 93
+    }
+   },
+   "cells_ge_zmin": {
+    "positive": {
+     "new": 10761,
+     "old": 13412,
+     "new_not_in_old": 0,
+     "old_not_in_new": 2651
+    },
+    "negative": {
+     "new": 1135,
+     "old": 1538,
+     "new_not_in_old": 0,
+     "old_not_in_new": 403
+    }
+   },
+   "wmax_violations": {
+    "positive": 0,
+    "negative": 0
+   }
+  }
+ ],
+ "base_3_5_0": {
+  "total": 297,
+  "inside_region": 109,
+  "buffer": 184,
+  "external_reference": 4,
+  "catalogue": 98,
+  "candidate": 199,
+  "cells_ge_zmin": 13412,
+  "cells_ge_zmin_negative": 1538
+ },
+ "base_ratio_text": "1 / 109 = 0,9 % (0,0 % - 5,1 %)",
+ "disappeared_overlap": {
+  "both": [
+   "SO2-F130",
+   "SO2-F138",
+   "SO2-F146",
+   "SO2-F159",
+   "SO2-F160",
+   "SO2-F179",
+   "SO2-F204",
+   "SO2-F206",
+   "SO2-F208",
+   "SO2-F210",
+   "SO2-F212",
+   "SO2-F213",
+   "SO2-F214",
+   "SO2-F219",
+   "SO2-F223",
+   "SO2-F224",
+   "SO2-F231",
+   "SO2-F232",
+   "SO2-F240",
+   "SO2-F246",
+   "SO2-F247",
+   "SO2-F249",
+   "SO2-F250",
+   "SO2-F257",
+   "SO2-F258",
+   "SO2-F265",
+   "SO2-F266",
+   "SO2-F272",
+   "SO2-F273",
+   "SO2-F279",
+   "SO2-F281",
+   "SO2-F285",
+   "SO2-F292",
+   "SO2-F296"
+  ],
+  "only_first": [
+   "SO2-F076",
+   "SO2-F088",
+   "SO2-F091",
+   "SO2-F092",
+   "SO2-F099",
+   "SO2-F108",
+   "SO2-F111",
+   "SO2-F112",
+   "SO2-F115",
+   "SO2-F122",
+   "SO2-F123",
+   "SO2-F131",
+   "SO2-F137",
+   "SO2-F149",
+   "SO2-F157",
+   "SO2-F158",
+   "SO2-F164",
+   "SO2-F165",
+   "SO2-F166",
+   "SO2-F168",
+   "SO2-F172",
+   "SO2-F174",
+   "SO2-F180",
+   "SO2-F190",
+   "SO2-F199",
+   "SO2-F200",
+   "SO2-F203",
+   "SO2-F205",
+   "SO2-F211",
+   "SO2-F215",
+   "SO2-F225",
+   "SO2-F229",
+   "SO2-F230",
+   "SO2-F233",
+   "SO2-F238",
+   "SO2-F245",
+   "SO2-F248",
+   "SO2-F251",
+   "SO2-F252",
+   "SO2-F255",
+   "SO2-F261",
+   "SO2-F262",
+   "SO2-F267",
+   "SO2-F271",
+   "SO2-F275",
+   "SO2-F276",
+   "SO2-F283",
+   "SO2-F291",
+   "SO2-F295"
+  ],
+  "only_second": [
+   "SO2-F050",
+   "SO2-F057",
+   "SO2-F066",
+   "SO2-F071",
+   "SO2-F073",
+   "SO2-F074",
+   "SO2-F081",
+   "SO2-F083",
+   "SO2-F085",
+   "SO2-F090",
+   "SO2-F100",
+   "SO2-F102",
+   "SO2-F103",
+   "SO2-F106",
+   "SO2-F118",
+   "SO2-F119",
+   "SO2-F128",
+   "SO2-F132",
+   "SO2-F133",
+   "SO2-F134",
+   "SO2-F135",
+   "SO2-F136",
+   "SO2-F139",
+   "SO2-F142",
+   "SO2-F145",
+   "SO2-F150",
+   "SO2-F153",
+   "SO2-F154",
+   "SO2-F162",
+   "SO2-F167",
+   "SO2-F169",
+   "SO2-F170",
+   "SO2-F175",
+   "SO2-F178",
+   "SO2-F181",
+   "SO2-F184",
+   "SO2-F185",
+   "SO2-F187",
+   "SO2-F189",
+   "SO2-F191",
+   "SO2-F192",
+   "SO2-F194",
+   "SO2-F197",
+   "SO2-F201",
+   "SO2-F202",
+   "SO2-F209",
+   "SO2-F216",
+   "SO2-F218",
+   "SO2-F220",
+   "SO2-F221",
+   "SO2-F222",
+   "SO2-F226",
+   "SO2-F227",
+   "SO2-F228",
+   "SO2-F235",
+   "SO2-F237",
+   "SO2-F243",
+   "SO2-F253",
+   "SO2-F254",
+   "SO2-F260",
+   "SO2-F263",
+   "SO2-F264",
+   "SO2-F268",
+   "SO2-F269",
+   "SO2-F274",
+   "SO2-F278",
+   "SO2-F282",
+   "SO2-F287",
+   "SO2-F297"
+  ],
+  "n_both": 34,
+  "n_only_first": 49,
+  "n_only_second": 69,
+  "n_union": 152
+ },
+ "disappeared_overlap_groups": {
+  "both": {
+   "total": 34,
+   "by_position": {
+    "inside_region": 17,
+    "buffer": 17,
+    "external_reference": 0
+   },
+   "by_tier": {
+    "catalogue": 0,
+    "candidate": 34
+   }
+  },
+  "only_first": {
+   "total": 49,
+   "by_position": {
+    "inside_region": 19,
+    "buffer": 30,
+    "external_reference": 0
+   },
+   "by_tier": {
+    "catalogue": 4,
+    "candidate": 45
+   }
+  },
+  "only_second": {
+   "total": 69,
+   "by_position": {
+    "inside_region": 29,
+    "buffer": 39,
+    "external_reference": 1
+   },
+   "by_tier": {
+    "catalogue": 10,
+    "candidate": 59
+   }
+  }
+ },
+ "loss_by_control_year": [
+  {
+   "with": {
+    "n": 222,
+    "disappeared": 82,
+    "disappeared_share": 0.36936936936936937,
+    "no_mutual": 96,
+    "no_mutual_share": 0.43243243243243246
+   },
+   "without": {
+    "n": 75,
+    "disappeared": 1,
+    "disappeared_share": 0.013333333333333334,
+    "no_mutual": 1,
+    "no_mutual_share": 0.013333333333333334
+   },
+   "control_year": 2025
+  },
+  {
+   "with": {
+    "n": 237,
+    "disappeared": 103,
+    "disappeared_share": 0.4345991561181435,
+    "no_mutual": 114,
+    "no_mutual_share": 0.4810126582278481
+   },
+   "without": {
+    "n": 60,
+    "disappeared": 0,
+    "disappeared_share": 0.0,
+    "no_mutual": 0,
+    "no_mutual_share": 0.0
+   },
+   "control_year": 2019
+  }
+ ],
+ "dependent": [
+  [
+   {
+    "id": "SO2-F166",
+    "position": "buffer",
+    "cells": 5,
+    "tier": "candidate",
+    "years_active": [
+     2022,
+     2025
+    ],
+    "status": "disappeared",
+    "mutual": false,
+    "cells_ge_zmin_2019_2025": 5,
+    "cells_ge_zmin_new": 0,
+    "wmax_max": 2.54,
+    "wmax_max_new": 0.9,
+    "object_name": "93.06E 59.53N",
+    "source_type_ru": "неатрибутирован"
+   },
+   {
+    "id": "SO2-F199",
+    "position": "buffer",
+    "cells": 4,
+    "tier": "candidate",
+    "years_active": [
+     2020,
+     2025
+    ],
+    "status": "disappeared",
+    "mutual": false,
+    "cells_ge_zmin_2019_2025": 4,
+    "cells_ge_zmin_new": 0,
+    "wmax_max": 2.28,
+    "wmax_max_new": 1.42,
+    "object_name": "86.46E 70.33N",
+    "source_type_ru": "неатрибутирован"
+   },
+   {
+    "id": "SO2-F283",
+    "position": "buffer",
+    "cells": 4,
+    "tier": "candidate",
+    "years_active": [
+     2022,
+     2025
+    ],
+    "status": "disappeared",
+    "mutual": false,
+    "cells_ge_zmin_2019_2025": 4,
+    "cells_ge_zmin_new": 0,
+    "wmax_max": 2.5,
+    "wmax_max_new": 0.45,
+    "object_name": "87.76E 68.43N",
+    "source_type_ru": "неатрибутирован"
+   }
+  ],
+  [
+   {
+    "id": "SO2-F274",
+    "position": "buffer",
+    "cells": 4,
+    "tier": "candidate",
+    "years_active": [
+     2019,
+     2020
+    ],
+    "status": "disappeared",
+    "mutual": false,
+    "cells_ge_zmin_2019_2025": 4,
+    "cells_ge_zmin_new": 0,
+    "wmax_max": 1.96,
+    "wmax_max_new": 1.3,
+    "object_name": "65.83E 69.84N",
+    "source_type_ru": "неатрибутирован"
+   }
+  ]
+ ],
+ "caveat": "контрольный год один (2019): одно сравнение, а не распределение потерь по выброшенному году",
+ "provenance": {
+  "run_date": "2026-12-01",
+  "script_version": "1.0",
+  "script_sha256": "af7b8a6ae76965e0d8c181e6fa745fcaed43e8a5c047bb41f522a19e7bd2c90f",
+  "source_script_sha256": "b8a388fb0d0fd7abeb5e01850156b05eff381c9ad98ba18c8a4a8fd710399dd9",
+  "source_script_version": "1.1",
+  "command": "python src/py/v3/shortening_control_so2.py ",
+  "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+  "inputs": {
+   "sensitivity_so2_2019-2024.json": {
+    "sha256": "56fc8c87fcc23f1eaf043b97c119a52e5900f4d1194c7653d7fc26f644e4772c",
+    "script_sha256": "b8a388fb0d0fd7abeb5e01850156b05eff381c9ad98ba18c8a4a8fd710399dd9",
+    "run_date": "2026-12-01"
+   },
+   "sensitivity_so2_2020-2025.json": {
+    "sha256": "3b00fa485f752ef2ff3d783c6559096edd64ccc14329eb66ee10424869491bc0",
+    "script_sha256": "b8a388fb0d0fd7abeb5e01850156b05eff381c9ad98ba18c8a4a8fd710399dd9",
+    "run_date": "2026-12-01"
+   }
+  }
+ }
+}

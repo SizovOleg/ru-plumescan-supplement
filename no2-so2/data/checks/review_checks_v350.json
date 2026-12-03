@@ -1,0 +1,686 @@
+{
+ "script": "src/py/v3/review_checks_v350.py",
+ "script_version": "1.1",
+ "run_date": "2026-12-03",
+ "plain_km2": 2917824.3189966627,
+ "domain_km2": 5693841.150379865,
+ "norilsk_distance_to_plain_km": 80.0,
+ "norilsk_box": {
+  "center": [
+   88.2,
+   69.35
+  ],
+  "half_deg": [
+   1.5,
+   0.8
+  ]
+ },
+ "inputs": {
+  "zapsib_boundary.geojson": "7c020c1f3d7d96afcaff25bbd6a6391be374aefd4a1fdfd03c39dba72fee25f2",
+  "sources_NO2_2019-2025.geojson": "9910884bed1376a8e34e293ab27895fd487256ff9dbeda8c585fae1a18edc9b2",
+  "monthly_NO2_2019-2025.csv": "4deb7e52160767112cf894fd778b34d328d924779aeb785e7f5e96a26d72089a",
+  "pers_NO2_2019-2025.tif": "327dcf5d11f4c7ffe7a1e23f67dfe6f95317b3a336ccd60403c44b6f7b639237",
+  "pers_NO2_2019-2025_neg.tif": "0428ea76dc982297e3b11ca80c46125f736217d0d7b38b8a7d7e454755181928",
+  "null_control_NO2_2019-2025_check.json": "689d209ceee153d3aa102fcded37e3f0968a41f2cefe8bf9806559cd97b29ed2",
+  "episodes_NO2_2019-2025.csv": "eb04e721b8412aee614ec09ea4d5e918b7f37a7a98ad31269e6c6f229c1f14be",
+  "sources_SO2_2019-2025.geojson": "1a60ced28af4607e720d3a13e70ab183f43a70b3ce957857951f07aa764bf743",
+  "monthly_SO2_2019-2025.csv": "86437708a6a42ee29ba4ea142c9868d4398276e514c4e22bca010f6a41829b56",
+  "pers_SO2_2019-2025.tif": "2ccd642f8e697bc2d527c6c42495b3160846b334ee64c061e907ab7404db234e",
+  "pers_SO2_2019-2025_neg.tif": "87cbe4bd762874eb60a3cd0aad9485492d00cca708997c7fc5eb58bfeb8c5636",
+  "null_control_SO2_2019-2025_check.json": "617602c1fa60d203c0f00e85736a8348c41598a12fd4f461a0dc7d1953f7117e",
+  "episodes_SO2_2019-2025.csv": "b47bcc838736160532bfa2d7f7307eff80dae096572a338a05e089190bf9930a"
+ },
+ "gases": {
+  "NO2": {
+   "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+   "catalog_hash": "90a1152d35409dc51e4b82818834471c362472a3df970e34d51c39ece8abd7b9",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "run_id": "v3-default_NO2_2019-2025_a1adbc83_90a115",
+   "reference_fields": [
+    {
+     "id": "NO2-F013",
+     "tier": "catalogue",
+     "cells": 1057,
+     "confidence": "confident",
+     "confidence_z_min": 3.5,
+     "core_above_confidence_z": 773,
+     "distance_to_plain_km": 84.6,
+     "artefact_flags": [
+      "terrain"
+     ],
+     "attribution_basis": "inside_polygon"
+    },
+    {
+     "id": "NO2-F151",
+     "tier": "candidate",
+     "cells": 6,
+     "confidence": "probable",
+     "confidence_z_min": 3.5,
+     "core_above_confidence_z": 0,
+     "distance_to_plain_km": 133.2,
+     "artefact_flags": [
+      "water_ice"
+     ],
+     "attribution_basis": "adjacent_field"
+    },
+    {
+     "id": "NO2-F206",
+     "tier": "candidate",
+     "cells": 4,
+     "confidence": "confident",
+     "confidence_z_min": 3.5,
+     "core_above_confidence_z": 0,
+     "distance_to_plain_km": 138.4,
+     "artefact_flags": [],
+     "attribution_basis": "adjacent_field"
+    }
+   ],
+   "null_by_belt": {
+    "z_min": 2.8,
+    "min_cells": 4,
+    "belts": {
+     "55-60°": {
+      "positive": {
+       "inside_region": 28,
+       "buffer": 33,
+       "external_reference": 0
+      },
+      "negative": {
+       "inside_region": 0,
+       "buffer": 0,
+       "external_reference": 0
+      }
+     },
+     "60-65°": {
+      "positive": {
+       "inside_region": 41,
+       "buffer": 4,
+       "external_reference": 0
+      },
+      "negative": {
+       "inside_region": 3,
+       "buffer": 2,
+       "external_reference": 0
+      }
+     },
+     "< 55°": {
+      "positive": {
+       "inside_region": 39,
+       "buffer": 44,
+       "external_reference": 0
+      },
+      "negative": {
+       "inside_region": 0,
+       "buffer": 22,
+       "external_reference": 0
+      }
+     },
+     "65-70°": {
+      "positive": {
+       "inside_region": 27,
+       "buffer": 14,
+       "external_reference": 3
+      },
+      "negative": {
+       "inside_region": 1,
+       "buffer": 3,
+       "external_reference": 0
+      }
+     },
+     ">= 70°": {
+      "positive": {
+       "inside_region": 2,
+       "buffer": 8,
+       "external_reference": 0
+      },
+      "negative": {
+       "inside_region": 0,
+       "buffer": 2,
+       "external_reference": 0
+      }
+     }
+    }
+   },
+   "windows_by_belt": {
+    "< 55°": {
+     "field_years": 581,
+     "months_median": 11.0,
+     "windows_median": 9.0,
+     "windows_p10": 7.0,
+     "windows_p90": 10.0,
+     "share_zero_windows": 0.0,
+     "share_one_window": 0.0
+    },
+    "55-60°": {
+     "field_years": 427,
+     "months_median": 9.0,
+     "windows_median": 7.0,
+     "windows_p10": 5.0,
+     "windows_p90": 9.0,
+     "share_zero_windows": 0.0,
+     "share_one_window": 0.0
+    },
+    "60-65°": {
+     "field_years": 315,
+     "months_median": 8.0,
+     "windows_median": 6.0,
+     "windows_p10": 5.0,
+     "windows_p90": 8.0,
+     "share_zero_windows": 0.0,
+     "share_one_window": 0.0
+    },
+    "65-70°": {
+     "field_years": 308,
+     "months_median": 8.0,
+     "windows_median": 6.0,
+     "windows_p10": 4.0,
+     "windows_p90": 7.0,
+     "share_zero_windows": 0.0,
+     "share_one_window": 0.0
+    },
+    ">= 70°": {
+     "field_years": 70,
+     "months_median": 7.0,
+     "windows_median": 5.0,
+     "windows_p10": 3.0,
+     "windows_p90": 6.0,
+     "share_zero_windows": 0.0,
+     "share_one_window": 0.014285714285714285
+    }
+   },
+   "crosstabs": {
+    "by_position": {
+     "inside_region": {
+      "fields": 137,
+      "cells": 17713,
+      "area_km2": 133953.4,
+      "tier": {
+       "catalogue": 84,
+       "candidate": 53
+      },
+      "confidence": {
+       "confident": 128,
+       "probable": 9
+      }
+     },
+     "buffer": {
+      "fields": 103,
+      "cells": 19544,
+      "area_km2": 147800.3,
+      "tier": {
+       "catalogue": 49,
+       "candidate": 54
+      },
+      "confidence": {
+       "confident": 35,
+       "probable": 68
+      }
+     },
+     "external_reference": {
+      "fields": 3,
+      "cells": 1067,
+      "area_km2": 8069.2,
+      "tier": {
+       "catalogue": 1,
+       "candidate": 2
+      },
+      "confidence": {
+       "confident": 2,
+       "probable": 1
+      }
+     }
+    },
+    "n_fields": 243,
+    "city_by_basis": {
+     "urban_overlap": 28,
+     "inside_polygon": 3
+    },
+    "two_years": {
+     "n": 22,
+     "by_tier": {
+      "catalogue": 2,
+      "candidate": 20
+     },
+     "unattributed": 16,
+     "by_position": {
+      "inside_region": 13,
+      "buffer": 9
+     }
+    },
+    "object_attribution": {
+     "n": 107,
+     "share": 0.4403292181069959,
+     "by_position": {
+      "inside_region": {
+       "n": 64,
+       "of": 137
+      },
+      "buffer": {
+       "n": 42,
+       "of": 103
+      },
+      "external_reference": {
+       "n": 1,
+       "of": 3
+      }
+     }
+    },
+    "type_by_position": {
+     "city": {
+      "inside_region": 11,
+      "buffer": 20,
+      "external_reference": 0
+     },
+     "energy": {
+      "inside_region": 16,
+      "buffer": 19,
+      "external_reference": 0
+     },
+     "flare": {
+      "inside_region": 27,
+      "buffer": 3,
+      "external_reference": 0
+     },
+     "gas_field": {
+      "inside_region": 0,
+      "buffer": 2,
+      "external_reference": 0
+     },
+     "metallurgy": {
+      "inside_region": 1,
+      "buffer": 3,
+      "external_reference": 0
+     },
+     "mixed": {
+      "inside_region": 27,
+      "buffer": 16,
+      "external_reference": 3
+     },
+     "unattributed": {
+      "inside_region": 55,
+      "buffer": 40,
+      "external_reference": 0
+     }
+    },
+    "buffer_share": {
+     "fields": 0.42386831275720166,
+     "cells": 0.5099676442960025,
+     "fields_n": 103,
+     "cells_n": 19544,
+     "cells_total": 38324
+    }
+   },
+   "episodes": {
+    "records": 133,
+    "records_by_position": {
+     "inside_region": {
+      "reliable": 47
+     },
+     "buffer": {
+      "reliable": 86
+     },
+     "external_reference": {}
+    },
+    "events": {
+     "all": {
+      "events": 122,
+      "reliable": 122,
+      "in_quota": 52
+     },
+     "with_plain_field": {
+      "events": 44,
+      "reliable": 44,
+      "in_quota": 16
+     },
+     "reference_only": {
+      "events": 0,
+      "reliable": 0,
+      "in_quota": 0
+     }
+    },
+    "sha256": "eb04e721b8412aee614ec09ea4d5e918b7f37a7a98ad31269e6c6f229c1f14be"
+   }
+  },
+  "SO2": {
+   "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+   "catalog_hash": "4ae308804df6a7e8db47db4c53ff875d37897ada51444a621ebd309f95446abe",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "run_id": "v3-default_SO2_2019-2025_572a18fa_4ae308",
+   "reference_fields": [
+    {
+     "id": "SO2-F001",
+     "tier": "catalogue",
+     "cells": 2344,
+     "confidence": "confident",
+     "confidence_z_min": 1.9,
+     "core_above_confidence_z": 2208,
+     "distance_to_plain_km": 67.8,
+     "artefact_flags": [
+      "high_sza"
+     ],
+     "attribution_basis": "inside_polygon"
+    },
+    {
+     "id": "SO2-F098",
+     "tier": "catalogue",
+     "cells": 8,
+     "confidence": "probable",
+     "confidence_z_min": 1.9,
+     "core_above_confidence_z": 6,
+     "distance_to_plain_km": 21.4,
+     "artefact_flags": [
+      "high_sza"
+     ],
+     "attribution_basis": "adjacent_field"
+    },
+    {
+     "id": "SO2-F114",
+     "tier": "candidate",
+     "cells": 7,
+     "confidence": "probable",
+     "confidence_z_min": 1.9,
+     "core_above_confidence_z": 7,
+     "distance_to_plain_km": 117.5,
+     "artefact_flags": [
+      "high_sza"
+     ],
+     "attribution_basis": "adjacent_field"
+    },
+    {
+     "id": "SO2-F187",
+     "tier": "candidate",
+     "cells": 5,
+     "confidence": "probable",
+     "confidence_z_min": 1.9,
+     "core_above_confidence_z": 5,
+     "distance_to_plain_km": 142.6,
+     "artefact_flags": [
+      "terrain",
+      "high_sza"
+     ],
+     "attribution_basis": "adjacent_field"
+    }
+   ],
+   "null_by_belt": {
+    "z_min": 1.8,
+    "min_cells": 4,
+    "belts": {
+     "55-60°": {
+      "positive": {
+       "inside_region": 52,
+       "buffer": 42,
+       "external_reference": 0
+      },
+      "negative": {
+       "inside_region": 1,
+       "buffer": 0,
+       "external_reference": 0
+      }
+     },
+     "65-70°": {
+      "positive": {
+       "inside_region": 3,
+       "buffer": 41,
+       "external_reference": 3
+      },
+      "negative": {
+       "inside_region": 0,
+       "buffer": 0,
+       "external_reference": 0
+      }
+     },
+     ">= 70°": {
+      "positive": {
+       "inside_region": 0,
+       "buffer": 5,
+       "external_reference": 1
+      },
+      "negative": {
+       "inside_region": 0,
+       "buffer": 0,
+       "external_reference": 0
+      }
+     },
+     "< 55°": {
+      "positive": {
+       "inside_region": 45,
+       "buffer": 95,
+       "external_reference": 0
+      },
+      "negative": {
+       "inside_region": 0,
+       "buffer": 1,
+       "external_reference": 0
+      }
+     },
+     "60-65°": {
+      "positive": {
+       "inside_region": 9,
+       "buffer": 1,
+       "external_reference": 0
+      },
+      "negative": {
+       "inside_region": 0,
+       "buffer": 0,
+       "external_reference": 0
+      }
+     }
+    }
+   },
+   "windows_by_belt": {
+    "< 55°": {
+     "field_years": 980,
+     "months_median": 7.0,
+     "windows_median": 5.0,
+     "windows_p10": 3.0,
+     "windows_p90": 5.0,
+     "share_zero_windows": 0.0,
+     "share_one_window": 0.0010204081632653062
+    },
+    "55-60°": {
+     "field_years": 658,
+     "months_median": 6.0,
+     "windows_median": 4.0,
+     "windows_p10": 3.0,
+     "windows_p90": 4.0,
+     "share_zero_windows": 0.0,
+     "share_one_window": 0.0
+    },
+    "60-65°": {
+     "field_years": 70,
+     "months_median": 5.0,
+     "windows_median": 3.0,
+     "windows_p10": 2.0,
+     "windows_p90": 3.0,
+     "share_zero_windows": 0.0,
+     "share_one_window": 0.014285714285714285
+    },
+    "65-70°": {
+     "field_years": 329,
+     "months_median": 3.0,
+     "windows_median": 1.0,
+     "windows_p10": 1.0,
+     "windows_p90": 2.0,
+     "share_zero_windows": 0.0668693009118541,
+     "share_one_window": 0.60790273556231
+    },
+    ">= 70°": {
+     "field_years": 42,
+     "months_median": 3.0,
+     "windows_median": 1.0,
+     "windows_p10": 1.0,
+     "windows_p90": 1.0,
+     "share_zero_windows": 0.023809523809523808,
+     "share_one_window": 0.9523809523809523
+    }
+   },
+   "crosstabs": {
+    "by_position": {
+     "inside_region": {
+      "fields": 109,
+      "cells": 1119,
+      "area_km2": 8460.1,
+      "tier": {
+       "catalogue": 25,
+       "candidate": 84
+      },
+      "confidence": {
+       "confident": 87,
+       "probable": 22
+      }
+     },
+     "buffer": {
+      "fields": 184,
+      "cells": 4833,
+      "area_km2": 36546.8,
+      "tier": {
+       "catalogue": 71,
+       "candidate": 113
+      },
+      "confidence": {
+       "confident": 71,
+       "probable": 113
+      }
+     },
+     "external_reference": {
+      "fields": 4,
+      "cells": 2364,
+      "area_km2": 17877.7,
+      "tier": {
+       "catalogue": 2,
+       "candidate": 2
+      },
+      "confidence": {
+       "confident": 1,
+       "probable": 3
+      }
+     }
+    },
+    "n_fields": 297,
+    "city_by_basis": {
+     "urban_overlap": 11
+    },
+    "two_years": {
+     "n": 7,
+     "by_tier": {
+      "candidate": 7
+     },
+     "unattributed": 7,
+     "by_position": {
+      "buffer": 6,
+      "inside_region": 1
+     }
+    },
+    "object_attribution": {
+     "n": 52,
+     "share": 0.1750841750841751,
+     "by_position": {
+      "inside_region": {
+       "n": 19,
+       "of": 109
+      },
+      "buffer": {
+       "n": 32,
+       "of": 184
+      },
+      "external_reference": {
+       "n": 1,
+       "of": 4
+      }
+     }
+    },
+    "type_by_position": {
+     "city": {
+      "inside_region": 3,
+      "buffer": 8,
+      "external_reference": 0
+     },
+     "coal": {
+      "inside_region": 0,
+      "buffer": 6,
+      "external_reference": 0
+     },
+     "energy": {
+      "inside_region": 10,
+      "buffer": 15,
+      "external_reference": 0
+     },
+     "flare": {
+      "inside_region": 2,
+      "buffer": 0,
+      "external_reference": 0
+     },
+     "gas_field": {
+      "inside_region": 0,
+      "buffer": 1,
+      "external_reference": 0
+     },
+     "metallurgy": {
+      "inside_region": 4,
+      "buffer": 10,
+      "external_reference": 0
+     },
+     "mixed": {
+      "inside_region": 9,
+      "buffer": 34,
+      "external_reference": 4
+     },
+     "refining": {
+      "inside_region": 0,
+      "buffer": 1,
+      "external_reference": 0
+     },
+     "unattributed": {
+      "inside_region": 81,
+      "buffer": 109,
+      "external_reference": 0
+     }
+    },
+    "buffer_share": {
+     "fields": 0.6195286195286195,
+     "cells": 0.5811688311688312,
+     "fields_n": 184,
+     "cells_n": 4833,
+     "cells_total": 8316
+    }
+   },
+   "episodes": {
+    "records": 60,
+    "records_by_position": {
+     "inside_region": {
+      "reliable": 5,
+      "candidate": 13
+     },
+     "buffer": {
+      "reliable": 7,
+      "candidate": 31
+     },
+     "external_reference": {
+      "reliable": 3,
+      "candidate": 1
+     }
+    },
+    "events": {
+     "all": {
+      "events": 50,
+      "reliable": 13,
+      "in_quota": 43
+     },
+     "with_plain_field": {
+      "events": 16,
+      "reliable": 4,
+      "in_quota": 13
+     },
+     "reference_only": {
+      "events": 4,
+      "reliable": 3,
+      "in_quota": 3
+     }
+    },
+    "sha256": "b47bcc838736160532bfa2d7f7307eff80dae096572a338a05e089190bf9930a"
+   }
+  }
+ }
+}
