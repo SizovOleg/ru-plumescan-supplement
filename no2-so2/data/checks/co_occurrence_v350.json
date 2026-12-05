@@ -1,0 +1,995 @@
+{
+ "script_version": "1.0",
+ "date": "2026-12-01",
+ "inputs_sha256": {
+  "sources_NO2_2019-2025.geojson": "9910884bed1376a8e34e293ab27895fd487256ff9dbeda8c585fae1a18edc9b2",
+  "sources_SO2_2019-2025.geojson": "1a60ced28af4607e720d3a13e70ab183f43a70b3ce957857951f07aa764bf743",
+  "zapsib_boundary.geojson": "7c020c1f3d7d96afcaff25bbd6a6391be374aefd4a1fdfd03c39dba72fee25f2"
+ },
+ "provenance": {
+  "NO2": {
+   "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "catalog_hash": "90a1152d35409dc51e4b82818834471c362472a3df970e34d51c39ece8abd7b9"
+  },
+  "SO2": {
+   "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "catalog_hash": "4ae308804df6a7e8db47db4c53ff875d37897ada51444a621ebd309f95446abe"
+  }
+ },
+ "rule": "polygon intersection (EPSG:6931) or geodesic peak distance <= R",
+ "radii_km": [
+  25.0,
+  50.0
+ ],
+ "by_radius": {
+  "25": {
+   "pairs": 164,
+   "pairs_by_basis": {
+    "polygon": 140,
+    "peak": 24
+   },
+   "polygon_pairs_peak_gt_50km": 41,
+   "NO2": {
+    "total": 243,
+    "matched": 46,
+    "position": {
+     "buffer": {
+      "total": 103,
+      "matched": 25
+     },
+     "external_reference": {
+      "total": 3,
+      "matched": 1
+     },
+     "inside_region": {
+      "total": 137,
+      "matched": 20
+     }
+    },
+    "tier": {
+     "candidate": {
+      "total": 109,
+      "matched": 16
+     },
+     "catalogue": {
+      "total": 134,
+      "matched": 30
+     }
+    },
+    "type": {
+     "city": {
+      "total": 31,
+      "matched": 3
+     },
+     "energy": {
+      "total": 35,
+      "matched": 7
+     },
+     "flare": {
+      "total": 30,
+      "matched": 1
+     },
+     "gas_field": {
+      "total": 2,
+      "matched": 1
+     },
+     "metallurgy": {
+      "total": 4,
+      "matched": 2
+     },
+     "mixed": {
+      "total": 46,
+      "matched": 23
+     },
+     "unattributed": {
+      "total": 95,
+      "matched": 9
+     }
+    }
+   },
+   "SO2": {
+    "total": 297,
+    "matched": 147,
+    "position": {
+     "buffer": {
+      "total": 184,
+      "matched": 84
+     },
+     "external_reference": {
+      "total": 4,
+      "matched": 2
+     },
+     "inside_region": {
+      "total": 109,
+      "matched": 61
+     }
+    },
+    "tier": {
+     "candidate": {
+      "total": 199,
+      "matched": 101
+     },
+     "catalogue": {
+      "total": 98,
+      "matched": 46
+     }
+    },
+    "type": {
+     "city": {
+      "total": 11,
+      "matched": 9
+     },
+     "coal": {
+      "total": 6,
+      "matched": 6
+     },
+     "energy": {
+      "total": 25,
+      "matched": 25
+     },
+     "flare": {
+      "total": 2,
+      "matched": 2
+     },
+     "gas_field": {
+      "total": 1,
+      "matched": 0
+     },
+     "metallurgy": {
+      "total": 14,
+      "matched": 10
+     },
+     "mixed": {
+      "total": 47,
+      "matched": 20
+     },
+     "refining": {
+      "total": 1,
+      "matched": 1
+     },
+     "unattributed": {
+      "total": 190,
+      "matched": 74
+     }
+    }
+   },
+   "shifted_NO2_rate": {
+    "n_shifts": 200,
+    "median": 0.0885515850789739,
+    "p05": 0.06222115895800106,
+    "p95": 0.1279056316590563
+   },
+   "shifted_SO2_rate": {
+    "n_shifts": 200,
+    "median": 0.16761451682886008,
+    "p05": 0.11056173511375401,
+    "p95": 0.24471061759072313
+   },
+   "partners_of_NO2": {
+    "NO2-F001": [
+     "SO2-F135 (polygon, 77.2 км)",
+     "SO2-F008 (polygon, 37.7 км)",
+     "SO2-F201 (polygon, 42.6 км)",
+     "SO2-F137 (polygon, 242.4 км)",
+     "SO2-F087 (polygon, 14.0 км)",
+     "SO2-F031 (polygon, 31.1 км)",
+     "SO2-F225 (polygon, 69.5 км)",
+     "SO2-F231 (polygon, 25.4 км)",
+     "SO2-F105 (polygon, 26.7 км)",
+     "SO2-F172 (polygon, 91.8 км)",
+     "SO2-F049 (polygon, 42.8 км)",
+     "SO2-F242 (polygon, 215.5 км)",
+     "SO2-F179 (polygon, 222.8 км)",
+     "SO2-F251 (polygon, 217.2 км)"
+    ],
+    "NO2-F002": [
+     "SO2-F004 (polygon, 7.6 км)",
+     "SO2-F260 (polygon, 39.8 км)",
+     "SO2-F072 (polygon, 37.7 км)",
+     "SO2-F009 (polygon, 104.8 км)",
+     "SO2-F208 (polygon, 67.9 км)",
+     "SO2-F279 (polygon, 96.8 км)",
+     "SO2-F088 (polygon, 41.5 км)",
+     "SO2-F160 (polygon, 43.3 км)",
+     "SO2-F226 (polygon, 50.8 км)",
+     "SO2-F227 (polygon, 57.7 км)",
+     "SO2-F229 (polygon, 43.5 км)",
+     "SO2-F294 (polygon, 74.4 км)",
+     "SO2-F109 (polygon, 76.7 км)",
+     "SO2-F050 (polygon, 58.7 км)",
+     "SO2-F245 (polygon, 48.8 км)",
+     "SO2-F119 (polygon, 98.6 км)",
+     "SO2-F186 (polygon, 45.2 км)"
+    ],
+    "NO2-F003": [
+     "SO2-F007 (polygon, 2.8 км)",
+     "SO2-F081 (polygon, 40.3 км)",
+     "SO2-F145 (polygon, 56.2 км)",
+     "SO2-F019 (polygon, 34.8 км)",
+     "SO2-F083 (polygon, 63.8 км)",
+     "SO2-F152 (polygon, 49.2 км)",
+     "SO2-F091 (polygon, 26.3 км)",
+     "SO2-F028 (polygon, 78.1 км)",
+     "SO2-F122 (polygon, 59.2 км)",
+     "SO2-F165 (polygon, 78.6 км)",
+     "SO2-F295 (polygon, 63.8 км)",
+     "SO2-F108 (polygon, 30.2 км)",
+     "SO2-F111 (polygon, 41.6 км)",
+     "SO2-F118 (polygon, 40.1 км)",
+     "SO2-F182 (polygon, 48.6 км)",
+     "SO2-F250 (polygon, 45.5 км)",
+     "SO2-F059 (polygon, 41.7 км)",
+     "SO2-F253 (polygon, 37.5 км)"
+    ],
+    "NO2-F004": [
+     "SO2-F163 (polygon, 23.6 км)",
+     "SO2-F131 (polygon, 65.5 км)",
+     "SO2-F234 (polygon, 67.1 км)",
+     "SO2-F017 (polygon, 16.9 км)",
+     "SO2-F218 (polygon, 41.0 км)",
+     "SO2-F155 (polygon, 43.7 км)",
+     "SO2-F158 (polygon, 32.4 км)",
+     "SO2-F223 (polygon, 28.8 км)"
+    ],
+    "NO2-F005": [
+     "SO2-F099 (polygon, 18.8 км)",
+     "SO2-F071 (polygon, 26.3 км)",
+     "SO2-F168 (polygon, 49.2 км)",
+     "SO2-F202 (polygon, 42.6 км)",
+     "SO2-F012 (polygon, 8.1 км)",
+     "SO2-F052 (polygon, 29.8 км)",
+     "SO2-F026 (polygon, 67.5 км)"
+    ],
+    "NO2-F006": [
+     "SO2-F133 (polygon, 44.5 км)",
+     "SO2-F103 (polygon, 2.9 км)",
+     "SO2-F205 (polygon, 35.5 км)",
+     "SO2-F173 (polygon, 38.8 км)",
+     "SO2-F211 (polygon, 52.7 км)",
+     "SO2-F086 (polygon, 9.0 км)",
+     "SO2-F224 (polygon, 57.6 км)"
+    ],
+    "NO2-F007": [
+     "SO2-F273 (polygon, 66.4 км)",
+     "SO2-F002 (polygon, 3.8 км)",
+     "SO2-F054 (polygon, 89.8 км)",
+     "SO2-F278 (polygon, 76.8 км)",
+     "SO2-F174 (polygon, 71.2 км)"
+    ],
+    "NO2-F008": [
+     "SO2-F257 (polygon, 26.6 км)",
+     "SO2-F066 (polygon, 11.9 км)",
+     "SO2-F076 (polygon, 8.6 км)",
+     "SO2-F077 (polygon, 8.3 км)",
+     "SO2-F268 (polygon, 32.9 км)",
+     "SO2-F143 (polygon, 52.1 км)",
+     "SO2-F151 (polygon, 40.3 км)",
+     "SO2-F047 (polygon, 28.6 км)",
+     "SO2-F244 (polygon, 34.6 км)",
+     "SO2-F246 (polygon, 40.4 км)",
+     "SO2-F055 (polygon, 23.5 км)"
+    ],
+    "NO2-F009": [
+     "SO2-F115 (polygon, 43.4 км)",
+     "SO2-F261 (polygon, 49.5 км)"
+    ],
+    "NO2-F011": [
+     "SO2-F161 (polygon, 6.0 км)",
+     "SO2-F219 (polygon, 46.3 км)"
+    ],
+    "NO2-F013": [
+     "SO2-F001 (polygon, 19.7 км)",
+     "SO2-F114 (polygon, 66.8 км)"
+    ],
+    "NO2-F015": [
+     "SO2-F065 (polygon, 38.2 км)",
+     "SO2-F259 (polygon, 29.8 км)",
+     "SO2-F184 (polygon, 18.0 км)",
+     "SO2-F027 (polygon, 14.0 км)",
+     "SO2-F092 (polygon, 35.3 км)",
+     "SO2-F185 (polygon, 51.3 км)",
+     "SO2-F032 (polygon, 40.6 км)",
+     "SO2-F107 (polygon, 54.5 км)",
+     "SO2-F045 (polygon, 45.4 км)",
+     "SO2-F110 (polygon, 13.6 км)",
+     "SO2-F248 (polygon, 33.6 км)",
+     "SO2-F249 (polygon, 21.8 км)"
+    ],
+    "NO2-F017": [
+     "SO2-F094 (polygon, 67.0 км)"
+    ],
+    "NO2-F018": [
+     "SO2-F112 (polygon, 36.1 км)"
+    ],
+    "NO2-F020": [
+     "SO2-F194 (polygon, 36.1 км)",
+     "SO2-F197 (polygon, 7.9 км)",
+     "SO2-F127 (polygon, 20.4 км)"
+    ],
+    "NO2-F021": [
+     "SO2-F287 (polygon, 9.1 км)"
+    ],
+    "NO2-F024": [
+     "SO2-F267 (polygon, 7.8 км)"
+    ],
+    "NO2-F025": [
+     "SO2-F130 (polygon, 91.6 км)"
+    ],
+    "NO2-F026": [
+     "SO2-F005 (polygon, 24.5 км)",
+     "SO2-F233 (polygon, 51.7 км)",
+     "SO2-F171 (polygon, 44.5 км)",
+     "SO2-F177 (polygon, 27.2 км)",
+     "SO2-F020 (polygon, 39.6 км)",
+     "SO2-F180 (polygon, 35.7 км)",
+     "SO2-F089 (polygon, 27.2 км)"
+    ],
+    "NO2-F031": [
+     "SO2-F176 (polygon, 23.4 км)"
+    ],
+    "NO2-F036": [
+     "SO2-F117 (polygon, 15.4 км)",
+     "SO2-F010 (polygon, 39.7 км)",
+     "SO2-F048 (polygon, 38.1 км)"
+    ],
+    "NO2-F056": [
+     "SO2-F209 (polygon, 11.0 км)"
+    ],
+    "NO2-F059": [
+     "SO2-F002 (polygon, 80.5 км)"
+    ],
+    "NO2-F062": [
+     "SO2-F254 (peak, 19.5 км)"
+    ],
+    "NO2-F065": [
+     "SO2-F149 (polygon, 13.9 км)",
+     "SO2-F277 (peak, 17.3 км)",
+     "SO2-F015 (polygon, 53.6 км)"
+    ],
+    "NO2-F068": [
+     "SO2-F270 (peak, 22.5 км)"
+    ],
+    "NO2-F093": [
+     "SO2-F272 (polygon, 8.6 км)"
+    ],
+    "NO2-F100": [
+     "SO2-F025 (peak, 21.5 км)",
+     "SO2-F288 (polygon, 11.5 км)"
+    ],
+    "NO2-F120": [
+     "SO2-F258 (polygon, 20.3 км)"
+    ],
+    "NO2-F128": [
+     "SO2-F215 (polygon, 0.0 км)",
+     "SO2-F073 (peak, 13.3 км)",
+     "SO2-F207 (polygon, 13.7 км)"
+    ],
+    "NO2-F153": [
+     "SO2-F230 (polygon, 6.3 км)"
+    ],
+    "NO2-F154": [
+     "SO2-F230 (peak, 21.6 км)"
+    ],
+    "NO2-F168": [
+     "SO2-F115 (peak, 23.9 км)"
+    ],
+    "NO2-F174": [
+     "SO2-F186 (peak, 24.1 км)"
+    ],
+    "NO2-F176": [
+     "SO2-F065 (peak, 24.0 км)",
+     "SO2-F107 (peak, 23.4 км)",
+     "SO2-F045 (polygon, 17.2 км)"
+    ],
+    "NO2-F181": [
+     "SO2-F228 (polygon, 6.3 км)"
+    ],
+    "NO2-F185": [
+     "SO2-F254 (peak, 23.6 км)"
+    ],
+    "NO2-F186": [
+     "SO2-F003 (polygon, 105.0 км)",
+     "SO2-F213 (peak, 18.8 км)",
+     "SO2-F085 (peak, 10.7 км)"
+    ],
+    "NO2-F188": [
+     "SO2-F028 (polygon, 15.1 км)"
+    ],
+    "NO2-F210": [
+     "SO2-F209 (peak, 14.8 км)"
+    ],
+    "NO2-F213": [
+     "SO2-F201 (peak, 23.3 км)",
+     "SO2-F154 (peak, 21.3 км)"
+    ],
+    "NO2-F221": [
+     "SO2-F211 (peak, 21.5 км)",
+     "SO2-F224 (polygon, 3.9 км)"
+    ],
+    "NO2-F222": [
+     "SO2-F238 (peak, 15.7 км)"
+    ],
+    "NO2-F224": [
+     "SO2-F148 (peak, 17.4 км)",
+     "SO2-F019 (peak, 16.7 км)",
+     "SO2-F281 (peak, 18.8 км)",
+     "SO2-F059 (polygon, 5.6 км)"
+    ],
+    "NO2-F229": [
+     "SO2-F273 (peak, 11.7 км)",
+     "SO2-F278 (peak, 21.9 км)"
+    ],
+    "NO2-F241": [
+     "SO2-F291 (peak, 16.1 км)"
+    ]
+   }
+  },
+  "50": {
+   "pairs": 277,
+   "pairs_by_basis": {
+    "polygon": 140,
+    "peak": 137
+   },
+   "polygon_pairs_peak_gt_50km": 41,
+   "NO2": {
+    "total": 243,
+    "matched": 70,
+    "position": {
+     "buffer": {
+      "total": 103,
+      "matched": 39
+     },
+     "external_reference": {
+      "total": 3,
+      "matched": 2
+     },
+     "inside_region": {
+      "total": 137,
+      "matched": 29
+     }
+    },
+    "tier": {
+     "candidate": {
+      "total": 109,
+      "matched": 30
+     },
+     "catalogue": {
+      "total": 134,
+      "matched": 40
+     }
+    },
+    "type": {
+     "city": {
+      "total": 31,
+      "matched": 4
+     },
+     "energy": {
+      "total": 35,
+      "matched": 13
+     },
+     "flare": {
+      "total": 30,
+      "matched": 1
+     },
+     "gas_field": {
+      "total": 2,
+      "matched": 1
+     },
+     "metallurgy": {
+      "total": 4,
+      "matched": 3
+     },
+     "mixed": {
+      "total": 46,
+      "matched": 30
+     },
+     "unattributed": {
+      "total": 95,
+      "matched": 18
+     }
+    }
+   },
+   "SO2": {
+    "total": 297,
+    "matched": 193,
+    "position": {
+     "buffer": {
+      "total": 184,
+      "matched": 115
+     },
+     "external_reference": {
+      "total": 4,
+      "matched": 2
+     },
+     "inside_region": {
+      "total": 109,
+      "matched": 76
+     }
+    },
+    "tier": {
+     "candidate": {
+      "total": 199,
+      "matched": 131
+     },
+     "catalogue": {
+      "total": 98,
+      "matched": 62
+     }
+    },
+    "type": {
+     "city": {
+      "total": 11,
+      "matched": 9
+     },
+     "coal": {
+      "total": 6,
+      "matched": 6
+     },
+     "energy": {
+      "total": 25,
+      "matched": 25
+     },
+     "flare": {
+      "total": 2,
+      "matched": 2
+     },
+     "gas_field": {
+      "total": 1,
+      "matched": 1
+     },
+     "metallurgy": {
+      "total": 14,
+      "matched": 11
+     },
+     "mixed": {
+      "total": 47,
+      "matched": 25
+     },
+     "refining": {
+      "total": 1,
+      "matched": 1
+     },
+     "unattributed": {
+      "total": 190,
+      "matched": 113
+     }
+    }
+   },
+   "shifted_NO2_rate": {
+    "n_shifts": 200,
+    "median": 0.1575090318745141,
+    "p05": 0.11923058734512439,
+    "p95": 0.2192105573925366
+   },
+   "shifted_SO2_rate": {
+    "n_shifts": 200,
+    "median": 0.3133834346018548,
+    "p05": 0.22340313774276038,
+    "p95": 0.4324526018555869
+   },
+   "partners_of_NO2": {
+    "NO2-F001": [
+     "SO2-F135 (polygon, 77.2 км)",
+     "SO2-F008 (polygon, 37.7 км)",
+     "SO2-F201 (polygon, 42.6 км)",
+     "SO2-F137 (polygon, 242.4 км)",
+     "SO2-F087 (polygon, 14.0 км)",
+     "SO2-F031 (polygon, 31.1 км)",
+     "SO2-F225 (polygon, 69.5 км)",
+     "SO2-F231 (polygon, 25.4 км)",
+     "SO2-F105 (polygon, 26.7 км)",
+     "SO2-F172 (polygon, 91.8 км)",
+     "SO2-F049 (polygon, 42.8 км)",
+     "SO2-F242 (polygon, 215.5 км)",
+     "SO2-F179 (polygon, 222.8 км)",
+     "SO2-F251 (polygon, 217.2 км)"
+    ],
+    "NO2-F002": [
+     "SO2-F260 (polygon, 39.8 км)",
+     "SO2-F004 (polygon, 7.6 км)",
+     "SO2-F009 (polygon, 104.8 км)",
+     "SO2-F279 (polygon, 96.8 км)",
+     "SO2-F160 (polygon, 43.3 км)",
+     "SO2-F294 (polygon, 74.4 км)",
+     "SO2-F050 (polygon, 58.7 км)",
+     "SO2-F186 (polygon, 45.2 км)",
+     "SO2-F072 (polygon, 37.7 км)",
+     "SO2-F208 (polygon, 67.9 км)",
+     "SO2-F088 (polygon, 41.5 км)",
+     "SO2-F226 (polygon, 50.8 км)",
+     "SO2-F227 (polygon, 57.7 км)",
+     "SO2-F229 (polygon, 43.5 км)",
+     "SO2-F109 (polygon, 76.7 км)",
+     "SO2-F245 (polygon, 48.8 км)",
+     "SO2-F119 (polygon, 98.6 км)"
+    ],
+    "NO2-F003": [
+     "SO2-F007 (polygon, 2.8 км)",
+     "SO2-F145 (polygon, 56.2 км)",
+     "SO2-F019 (polygon, 34.8 км)",
+     "SO2-F152 (polygon, 49.2 км)",
+     "SO2-F028 (polygon, 78.1 км)",
+     "SO2-F165 (polygon, 78.6 км)",
+     "SO2-F295 (polygon, 63.8 км)",
+     "SO2-F182 (polygon, 48.6 км)",
+     "SO2-F059 (polygon, 41.7 км)",
+     "SO2-F081 (polygon, 40.3 км)",
+     "SO2-F083 (polygon, 63.8 км)",
+     "SO2-F091 (polygon, 26.3 км)",
+     "SO2-F122 (polygon, 59.2 км)",
+     "SO2-F108 (polygon, 30.2 км)",
+     "SO2-F111 (polygon, 41.6 км)",
+     "SO2-F118 (polygon, 40.1 км)",
+     "SO2-F250 (polygon, 45.5 км)",
+     "SO2-F253 (polygon, 37.5 км)"
+    ],
+    "NO2-F004": [
+     "SO2-F131 (polygon, 65.5 км)",
+     "SO2-F017 (polygon, 16.9 км)",
+     "SO2-F218 (polygon, 41.0 км)",
+     "SO2-F155 (polygon, 43.7 км)",
+     "SO2-F158 (polygon, 32.4 км)",
+     "SO2-F223 (polygon, 28.8 км)",
+     "SO2-F163 (polygon, 23.6 км)",
+     "SO2-F234 (polygon, 67.1 км)"
+    ],
+    "NO2-F005": [
+     "SO2-F099 (polygon, 18.8 км)",
+     "SO2-F071 (polygon, 26.3 км)",
+     "SO2-F168 (polygon, 49.2 км)",
+     "SO2-F202 (polygon, 42.6 км)",
+     "SO2-F012 (polygon, 8.1 км)",
+     "SO2-F052 (polygon, 29.8 км)",
+     "SO2-F026 (polygon, 67.5 км)"
+    ],
+    "NO2-F006": [
+     "SO2-F133 (polygon, 44.5 км)",
+     "SO2-F103 (polygon, 2.9 км)",
+     "SO2-F173 (polygon, 38.8 км)",
+     "SO2-F205 (polygon, 35.5 км)",
+     "SO2-F211 (polygon, 52.7 км)",
+     "SO2-F086 (polygon, 9.0 км)",
+     "SO2-F224 (polygon, 57.6 км)"
+    ],
+    "NO2-F007": [
+     "SO2-F002 (polygon, 3.8 км)",
+     "SO2-F174 (polygon, 71.2 км)",
+     "SO2-F273 (polygon, 66.4 км)",
+     "SO2-F278 (polygon, 76.8 км)",
+     "SO2-F054 (polygon, 89.8 км)"
+    ],
+    "NO2-F008": [
+     "SO2-F257 (polygon, 26.6 км)",
+     "SO2-F066 (polygon, 11.9 км)",
+     "SO2-F076 (polygon, 8.6 км)",
+     "SO2-F077 (polygon, 8.3 км)",
+     "SO2-F268 (polygon, 32.9 км)",
+     "SO2-F143 (polygon, 52.1 км)",
+     "SO2-F151 (polygon, 40.3 км)",
+     "SO2-F047 (polygon, 28.6 км)",
+     "SO2-F244 (polygon, 34.6 км)",
+     "SO2-F246 (polygon, 40.4 км)",
+     "SO2-F055 (polygon, 23.5 км)"
+    ],
+    "NO2-F009": [
+     "SO2-F115 (polygon, 43.4 км)",
+     "SO2-F261 (polygon, 49.5 км)"
+    ],
+    "NO2-F011": [
+     "SO2-F161 (polygon, 6.0 км)",
+     "SO2-F219 (polygon, 46.3 км)"
+    ],
+    "NO2-F013": [
+     "SO2-F001 (polygon, 19.7 км)",
+     "SO2-F114 (polygon, 66.8 км)"
+    ],
+    "NO2-F015": [
+     "SO2-F065 (polygon, 38.2 км)",
+     "SO2-F259 (polygon, 29.8 км)",
+     "SO2-F184 (polygon, 18.0 км)",
+     "SO2-F027 (polygon, 14.0 км)",
+     "SO2-F092 (polygon, 35.3 км)",
+     "SO2-F185 (polygon, 51.3 км)",
+     "SO2-F032 (polygon, 40.6 км)",
+     "SO2-F107 (polygon, 54.5 км)",
+     "SO2-F045 (polygon, 45.4 км)",
+     "SO2-F110 (polygon, 13.6 км)",
+     "SO2-F248 (polygon, 33.6 км)",
+     "SO2-F249 (polygon, 21.8 км)"
+    ],
+    "NO2-F017": [
+     "SO2-F094 (polygon, 67.0 км)"
+    ],
+    "NO2-F018": [
+     "SO2-F112 (polygon, 36.1 км)"
+    ],
+    "NO2-F020": [
+     "SO2-F194 (polygon, 36.1 км)",
+     "SO2-F197 (polygon, 7.9 км)",
+     "SO2-F127 (polygon, 20.4 км)"
+    ],
+    "NO2-F021": [
+     "SO2-F287 (polygon, 9.1 км)"
+    ],
+    "NO2-F024": [
+     "SO2-F267 (polygon, 7.8 км)"
+    ],
+    "NO2-F025": [
+     "SO2-F130 (polygon, 91.6 км)"
+    ],
+    "NO2-F026": [
+     "SO2-F005 (polygon, 24.5 км)",
+     "SO2-F271 (peak, 41.6 км)",
+     "SO2-F020 (polygon, 39.6 км)",
+     "SO2-F089 (polygon, 27.2 км)",
+     "SO2-F037 (peak, 25.0 км)",
+     "SO2-F233 (polygon, 51.7 км)",
+     "SO2-F171 (polygon, 44.5 км)",
+     "SO2-F177 (polygon, 27.2 км)",
+     "SO2-F116 (peak, 37.1 км)",
+     "SO2-F180 (polygon, 35.7 км)"
+    ],
+    "NO2-F031": [
+     "SO2-F176 (polygon, 23.4 км)"
+    ],
+    "NO2-F036": [
+     "SO2-F010 (polygon, 39.7 км)",
+     "SO2-F276 (peak, 47.2 км)",
+     "SO2-F048 (polygon, 38.1 км)",
+     "SO2-F117 (polygon, 15.4 км)"
+    ],
+    "NO2-F039": [
+     "SO2-F129 (peak, 49.9 км)"
+    ],
+    "NO2-F044": [
+     "SO2-F011 (peak, 49.3 км)"
+    ],
+    "NO2-F046": [
+     "SO2-F166 (peak, 44.8 км)"
+    ],
+    "NO2-F051": [
+     "SO2-F272 (peak, 36.6 км)"
+    ],
+    "NO2-F056": [
+     "SO2-F209 (polygon, 11.0 км)"
+    ],
+    "NO2-F059": [
+     "SO2-F033 (peak, 39.7 км)",
+     "SO2-F002 (polygon, 80.5 км)"
+    ],
+    "NO2-F062": [
+     "SO2-F258 (peak, 37.3 км)",
+     "SO2-F022 (peak, 43.3 км)",
+     "SO2-F254 (peak, 19.5 км)"
+    ],
+    "NO2-F065": [
+     "SO2-F067 (peak, 35.0 км)",
+     "SO2-F015 (polygon, 53.6 км)",
+     "SO2-F149 (polygon, 13.9 км)",
+     "SO2-F277 (peak, 17.3 км)",
+     "SO2-F282 (peak, 28.1 км)"
+    ],
+    "NO2-F068": [
+     "SO2-F270 (peak, 22.5 км)"
+    ],
+    "NO2-F074": [
+     "SO2-F209 (peak, 41.9 км)"
+    ],
+    "NO2-F078": [
+     "SO2-F255 (peak, 46.3 км)"
+    ],
+    "NO2-F081": [
+     "SO2-F130 (peak, 49.5 км)"
+    ],
+    "NO2-F088": [
+     "SO2-F278 (peak, 42.8 км)"
+    ],
+    "NO2-F092": [
+     "SO2-F226 (peak, 48.1 км)",
+     "SO2-F227 (peak, 41.3 км)"
+    ],
+    "NO2-F093": [
+     "SO2-F272 (polygon, 8.6 км)"
+    ],
+    "NO2-F100": [
+     "SO2-F193 (peak, 25.8 км)",
+     "SO2-F006 (peak, 40.9 км)",
+     "SO2-F206 (peak, 49.8 км)",
+     "SO2-F079 (peak, 44.0 км)",
+     "SO2-F080 (peak, 29.9 км)",
+     "SO2-F280 (peak, 47.6 км)",
+     "SO2-F025 (peak, 21.5 км)",
+     "SO2-F283 (peak, 48.3 км)",
+     "SO2-F095 (peak, 32.7 км)",
+     "SO2-F288 (polygon, 11.5 км)",
+     "SO2-F293 (peak, 43.6 км)",
+     "SO2-F121 (peak, 28.5 км)"
+    ],
+    "NO2-F120": [
+     "SO2-F258 (polygon, 20.3 км)",
+     "SO2-F262 (peak, 36.0 км)",
+     "SO2-F254 (peak, 39.0 км)"
+    ],
+    "NO2-F126": [
+     "SO2-F260 (peak, 44.5 км)",
+     "SO2-F109 (peak, 38.3 км)",
+     "SO2-F245 (peak, 35.3 км)",
+     "SO2-F186 (peak, 29.2 км)"
+    ],
+    "NO2-F128": [
+     "SO2-F194 (peak, 43.8 км)",
+     "SO2-F073 (peak, 13.3 км)",
+     "SO2-F207 (polygon, 13.7 км)",
+     "SO2-F215 (polygon, 0.0 км)",
+     "SO2-F285 (peak, 46.9 км)"
+    ],
+    "NO2-F140": [
+     "SO2-F200 (peak, 34.4 км)"
+    ],
+    "NO2-F149": [
+     "SO2-F104 (peak, 48.7 км)",
+     "SO2-F107 (peak, 42.3 км)",
+     "SO2-F044 (peak, 46.6 км)"
+    ],
+    "NO2-F151": [
+     "SO2-F114 (peak, 25.3 км)"
+    ],
+    "NO2-F152": [
+     "SO2-F129 (peak, 38.1 км)"
+    ],
+    "NO2-F153": [
+     "SO2-F230 (polygon, 6.3 км)"
+    ],
+    "NO2-F154": [
+     "SO2-F230 (peak, 21.6 км)",
+     "SO2-F137 (peak, 48.8 км)"
+    ],
+    "NO2-F155": [
+     "SO2-F230 (peak, 46.5 км)"
+    ],
+    "NO2-F163": [
+     "SO2-F112 (peak, 44.0 км)"
+    ],
+    "NO2-F164": [
+     "SO2-F287 (peak, 32.6 км)"
+    ],
+    "NO2-F168": [
+     "SO2-F115 (peak, 23.9 км)"
+    ],
+    "NO2-F174": [
+     "SO2-F260 (peak, 39.1 км)",
+     "SO2-F186 (peak, 24.1 км)"
+    ],
+    "NO2-F176": [
+     "SO2-F065 (peak, 24.0 км)",
+     "SO2-F259 (peak, 40.8 км)",
+     "SO2-F265 (peak, 48.2 км)",
+     "SO2-F184 (peak, 43.2 км)",
+     "SO2-F092 (peak, 45.0 км)",
+     "SO2-F185 (peak, 37.9 км)",
+     "SO2-F032 (peak, 31.4 км)",
+     "SO2-F107 (peak, 23.4 км)",
+     "SO2-F045 (polygon, 17.2 км)",
+     "SO2-F113 (peak, 42.2 км)",
+     "SO2-F248 (peak, 47.2 км)",
+     "SO2-F252 (peak, 30.3 км)",
+     "SO2-F256 (peak, 41.8 км)"
+    ],
+    "NO2-F181": [
+     "SO2-F242 (peak, 39.8 км)",
+     "SO2-F179 (peak, 44.6 км)",
+     "SO2-F228 (polygon, 6.3 км)",
+     "SO2-F230 (peak, 41.0 км)",
+     "SO2-F137 (peak, 42.4 км)"
+    ],
+    "NO2-F182": [
+     "SO2-F129 (peak, 25.8 км)"
+    ],
+    "NO2-F185": [
+     "SO2-F022 (peak, 35.0 км)",
+     "SO2-F138 (peak, 39.9 км)",
+     "SO2-F254 (peak, 23.6 км)"
+    ],
+    "NO2-F186": [
+     "SO2-F003 (polygon, 105.0 км)",
+     "SO2-F164 (peak, 42.5 км)",
+     "SO2-F292 (peak, 40.3 км)",
+     "SO2-F043 (peak, 42.9 км)",
+     "SO2-F084 (peak, 31.8 км)",
+     "SO2-F213 (peak, 18.8 км)",
+     "SO2-F085 (peak, 10.7 км)"
+    ],
+    "NO2-F188": [
+     "SO2-F134 (peak, 44.2 км)",
+     "SO2-F145 (peak, 31.4 км)",
+     "SO2-F019 (peak, 48.3 км)",
+     "SO2-F276 (peak, 49.6 км)",
+     "SO2-F028 (polygon, 15.1 км)",
+     "SO2-F111 (peak, 29.5 км)",
+     "SO2-F182 (peak, 28.3 км)",
+     "SO2-F183 (peak, 30.9 км)",
+     "SO2-F056 (peak, 42.4 км)",
+     "SO2-F057 (peak, 32.3 км)",
+     "SO2-F247 (peak, 31.5 км)"
+    ],
+    "NO2-F198": [
+     "SO2-F208 (peak, 41.9 км)",
+     "SO2-F050 (peak, 43.5 км)"
+    ],
+    "NO2-F202": [
+     "SO2-F167 (peak, 45.6 км)",
+     "SO2-F104 (peak, 31.1 км)",
+     "SO2-F044 (peak, 31.0 км)"
+    ],
+    "NO2-F204": [
+     "SO2-F066 (peak, 45.4 км)",
+     "SO2-F077 (peak, 49.9 км)",
+     "SO2-F268 (peak, 34.4 км)",
+     "SO2-F047 (peak, 45.2 км)"
+    ],
+    "NO2-F210": [
+     "SO2-F209 (peak, 14.8 км)"
+    ],
+    "NO2-F213": [
+     "SO2-F201 (peak, 23.3 км)",
+     "SO2-F049 (peak, 40.6 км)",
+     "SO2-F154 (peak, 21.3 км)",
+     "SO2-F031 (peak, 46.0 км)"
+    ],
+    "NO2-F221": [
+     "SO2-F133 (peak, 39.3 км)",
+     "SO2-F200 (peak, 33.5 км)",
+     "SO2-F169 (peak, 46.5 км)",
+     "SO2-F106 (peak, 39.3 км)",
+     "SO2-F173 (peak, 32.1 км)",
+     "SO2-F205 (peak, 41.4 км)",
+     "SO2-F211 (peak, 21.5 км)",
+     "SO2-F224 (polygon, 3.9 км)"
+    ],
+    "NO2-F222": [
+     "SO2-F197 (peak, 43.3 км)",
+     "SO2-F127 (peak, 30.2 км)",
+     "SO2-F238 (peak, 15.7 км)"
+    ],
+    "NO2-F224": [
+     "SO2-F007 (peak, 43.9 км)",
+     "SO2-F145 (peak, 28.3 км)",
+     "SO2-F019 (peak, 16.7 км)",
+     "SO2-F148 (peak, 17.4 км)",
+     "SO2-F276 (peak, 48.5 км)",
+     "SO2-F081 (peak, 39.9 км)",
+     "SO2-F023 (peak, 33.1 км)",
+     "SO2-F281 (peak, 18.8 км)",
+     "SO2-F083 (peak, 30.5 км)",
+     "SO2-F295 (peak, 35.0 км)",
+     "SO2-F111 (peak, 37.7 км)",
+     "SO2-F122 (peak, 46.3 км)",
+     "SO2-F059 (polygon, 5.6 км)"
+    ],
+    "NO2-F229": [
+     "SO2-F273 (peak, 11.7 км)",
+     "SO2-F038 (peak, 43.6 км)",
+     "SO2-F278 (peak, 21.9 км)"
+    ],
+    "NO2-F235": [
+     "SO2-F112 (peak, 29.9 км)"
+    ],
+    "NO2-F239": [
+     "SO2-F130 (peak, 41.8 км)"
+    ],
+    "NO2-F241": [
+     "SO2-F291 (peak, 16.1 км)",
+     "SO2-F119 (peak, 33.0 км)",
+     "SO2-F279 (peak, 47.4 км)"
+    ],
+    "NO2-F243": [
+     "SO2-F227 (peak, 49.4 км)"
+    ]
+   }
+  }
+ }
+}

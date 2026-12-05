@@ -1,11 +1,12 @@
 {
  "script": "code/py/supplement/build_tables_v3.py",
- "version": "1.1",
+ "version": "1.2",
  "inputs": {
   "catalog/sources_NO2_2019-2025.geojson": "9910884bed1376a8e34e293ab27895fd487256ff9dbeda8c585fae1a18edc9b2",
   "catalog/sources_SO2_2019-2025.geojson": "1a60ced28af4607e720d3a13e70ab183f43a70b3ce957857951f07aa764bf743",
   "checks/null_control_NO2_2019-2025.json": "24dc9bbcb14076ed6b74f1dce839dacad447c6c6095ec78aad5d23dfedf776fe",
   "checks/null_control_SO2_2019-2025.json": "516af7604c20818e7babcfb4681ea99e408f7848544b00f65920094559cfa14f",
+  "checks/plain_membership_v350.csv": "6c0e533c56d64d5c57b86fe8830a5c1891616cf2382c0b336e283a4dede38019",
   "checks/reference_comparison.json": "6da8711f12d0bce1dad16597c46c5397f62aaa536ce79e1e39a50d99ab436d48",
   "checks/sensitivity_v350.json": "5a0fe13db7d2d3ac517a67d11ec0cec9adad7aac8fc1ad2d4e17897d8a339353",
   "checks/shortening_control_so2.json": "9be1f8d3d13d92ec5c444b16ff5b5b039eef9651e2c4da02965801e6a2f8e0eb",
@@ -19,7 +20,7 @@
   "sha256": "325d6a49fab26ad18a962b9754376a521b49bb75784924f26352c7f64352466d"
  },
  "outputs": {
-  "table1_catalog_composition.csv": "d9229858f74926a7b54bd2f3f30ed60f809943516c635f607efd219351fa2603",
+  "table1_catalog_composition.csv": "2714c40ef54e43607b8ad367f6f95087823e2039a5ee890ba5091ab837e4f9bc",
   "tableS1_external_catalogues.csv": "d8f5ce5dd397cb804575ada388c08b5d7c509ee498e6e0311e4ddeac31104829",
   "tableS2_synthetic_signal.csv": "3887c4e1ca1b7f3ba7e1f2de00af8e7c3405a3ce712c86c707959980188a4a9c",
   "tableS3_sensitivity_threshold.csv": "c8fd7e36195f6b07c24f1c72e533cc6d344289e19fdf8bbce943151a2c30cff1",

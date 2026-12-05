@@ -1,11 +1,14 @@
-"""Таблица 1 статьи о каталоге NO2/SO2 (3.5.0) и дополнительные таблицы S1-S8 в CSV.
+"""Таблица 1 статьи о каталоге NO2/SO2 (3.5.0) и дополнительные таблицы S1-S9 в CSV.
 
 Источники (все, кроме S6, лежат в этом пакете):
-- табл. 1: `data/catalog/sources_{gas}_2019-2025.geojson` (записи `level = field`); пять столбцов, как в
-  редакции статьи от 2026-12-03: показатель, затем для каждого газа «внутри равнины» и «вся область расчёта»;
-- S7 (до редакции 2026-12-03 табл. 2): `data/episodes/episodes_{gas}_2019-2025.geojson`, член `config.z_sweep`
-  и `config.acceptance`;
-- S8 (до редакции 2026-12-03 табл. 3): `data/checks/null_control_{gas}_2019-2025.json`;
+- табл. 1 и S9: `data/catalog/sources_{gas}_2019-2025.geojson` (записи `level = field`) и таблица
+  принадлежности `data/checks/plain_membership_v350.csv`; один файл из пяти столбцов: показатель, затем для
+  каждого газа «поля равнины» (табл. 1 статьи: поля, у которых не менее трети площади лежит внутри равнины
+  с акваторией Обской губы, `class_article = plain`) и «вся область расчёта» (дополнительная табл. S9:
+  все поля; строки буфера и внешнего эталона по признаку каталога `position`, то есть по центроиду);
+- S7 (перебор Z эпизодов; прежде табл. 2 статьи): `data/episodes/episodes_{gas}_2019-2025.geojson`, член
+  `config.z_sweep` и `config.acceptance`;
+- S8 (нулевой контроль; прежде табл. 3 статьи): `data/checks/null_control_{gas}_2019-2025.json`;
 - S1: `data/checks/reference_comparison.json` (сопоставление с Beirle et al., 2023 и Fioletov et al., 2023);
 - S2: `data/checks/synthetic_v2_{gas}_2021-2022.json` (синтетический сигнал);
 - S3, S4: `data/checks/sensitivity_v350.json` (порог выделения, минимум ячеек, уровень t);
@@ -34,7 +37,7 @@ import json
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence
 
-VERSION = "1.1"
+VERSION = "1.2"
 GASES = ("NO2", "SO2")
 TYPE_ORDER = ("energy", "metallurgy", "refining", "flare", "gas_field", "coal", "city", "mixed",
               "unattributed")
@@ -50,6 +53,12 @@ def sha256(path: Path) -> str:
 def load(path: Path) -> Any:
     inputs[path.as_posix()] = sha256(path)
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def load_csv(path: Path) -> List[Dict[str, str]]:
+    inputs[path.as_posix()] = sha256(path)
+    with path.open(encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
 
 
 def pct(value: Optional[float]) -> str:
@@ -90,8 +99,14 @@ def write(path: Path, header: Sequence[str], rows: Iterable[Sequence[Any]]) -> N
 
 TABLE1_HEADER = ["Показатель", "NO2_inside_region", "NO2_computation_domain", "SO2_inside_region",
                  "SO2_computation_domain"]
-# строки «в буфере» и «у внешнего эталона» внутри равнины не имеют смысла: ячейка пустая, как в статье
+# строки «в буфере» и «у внешнего эталона» у полей равнины не имеют смысла: ячейка пустая, как в статье
 DOMAIN_ONLY = ("fields_buffer", "fields_external_reference")
+
+
+def plain_ids(data: Path, gas: str) -> set:
+    """Поля равнины одного газа по таблице принадлежности (`class_article = plain`)."""
+    rows = load_csv(data / "checks" / "plain_membership_v350.csv")
+    return {r["id"] for r in rows if r["gas"] == gas and r["class_article"] == "plain"}
 
 
 def composition(fields: List[Dict[str, Any]]) -> Dict[str, Any]:
@@ -116,7 +131,11 @@ def table1(data: Path, out: Path) -> None:
     for gas in GASES:
         fc = load(data / "catalog" / f"sources_{gas}_2019-2025.geojson")
         fields = [f["properties"] for f in fc["features"] if f["properties"]["level"] == "field"]
-        inside = composition([p for p in fields if p["position"] == "inside_region"])
+        ids = plain_ids(data, gas)
+        unknown = sorted(ids - {p["id"] for p in fields})
+        if unknown:
+            raise SystemExit(f"{gas}: полей таблицы принадлежности нет в каталоге: {unknown[:5]}")
+        inside = composition([p for p in fields if p["id"] in ids])
         for k in DOMAIN_ONLY:
             inside[k] = ""
         cols += [inside, composition(fields)]
@@ -125,7 +144,7 @@ def table1(data: Path, out: Path) -> None:
           ([k] + [c[k] for c in cols] for k in keys))
 
 
-# --- S7 (до редакции 2026-12-03 табл. 2) -------------------------------------------------------
+# --- S7 (прежде табл. 2 статьи) ---------------------------------------------------------------
 
 def table_s7(data: Path, out: Path) -> None:
     rows: List[List[Any]] = []
@@ -150,7 +169,7 @@ def table_s7(data: Path, out: Path) -> None:
            "records", "records_in_quota", "tier"], rows)
 
 
-# --- S8 (до редакции 2026-12-03 табл. 3) -------------------------------------------------------
+# --- S8 (прежде табл. 3 статьи) ---------------------------------------------------------------
 
 ADOPTED_Z = {"NO2": 2.8, "SO2": 1.8}
 

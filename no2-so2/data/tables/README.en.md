@@ -2,34 +2,34 @@
 
 [Русская версия](README.ru.md) · [Data dictionary](../DATA_DICTIONARY.en.md) · [Methodology](../../METHODS.en.md)
 
-Table 1 of the paper and supplementary Tables S1-S8 in machine-readable form (in the paper revision of 2026-12-03 the former Tables 2 and 3 moved to the supplement as S7 and S8) (CSV, UTF-8, comma separator, decimal point). All tables except S6 are built by the script [`code/py/supplement/build_tables_v3.py`](../../code/py/supplement/build_tables_v3.py) from the files in `data/catalog/`, `data/episodes/` and `data/checks/`; the sha256 of the inputs and outputs are recorded in [`tables_provenance.json`](tables_provenance.json). A rerun of the script produces the same bytes. Percentages (`*_pct`) are rounded to 0.1; the 95% intervals (`ci95_lo_pct`, `ci95_hi_pct`) are Poisson intervals: the Garwood interval on the number of negative clusters for the ratio of negative to positive clusters, and the exact interval for episodes.
+Table 1 of the paper and supplementary Tables S1-S9 in machine-readable form (the former Tables 2 and 3 of the paper moved to the supplement as S7 and S8; the results of the paper refer to the plain clusters only, and the catalogue composition over the whole computation domain moved to Table S9) (CSV, UTF-8, comma separator, decimal point). All tables except S6 are built by the script [`code/py/supplement/build_tables_v3.py`](../../code/py/supplement/build_tables_v3.py) from the files in `data/catalog/`, `data/episodes/` and `data/checks/`; the plain clusters of Table 1 are selected by the membership table `data/checks/plain_membership_v350.csv`, while the `inside_*` columns of Tables S3, S5 and S8 count clusters by the catalogue property `position` (centroid inside the plain), on which the thresholds were selected; the sha256 of the inputs and outputs are recorded in [`tables_provenance.json`](tables_provenance.json). A rerun of the script produces the same bytes. Percentages (`*_pct`) are rounded to 0.1; the 95% intervals (`ci95_lo_pct`, `ci95_hi_pct`) are Poisson intervals: the Garwood interval on the number of negative clusters for the ratio of negative to positive clusters, and the exact interval for episodes.
 
 ## Where the tables are used in the paper
 
 | File | Place in the paper | Data source |
 |---|---|---|
-| [`table1_catalog_composition.csv`](table1_catalog_composition.csv) | Table 1 ("Results", catalogue composition within the plain and over the whole computation domain) | `catalog/sources_*.geojson`, records with `level = field` |
+| [`table1_catalog_composition.csv`](table1_catalog_composition.csv) | Table 1 of the paper ("Results", composition of the plain clusters: columns `*_inside_region`) and supplementary Table S9 (composition over the whole computation domain: columns `*_computation_domain`; "Study area, data and methods") | `catalog/sources_*.geojson`, records with `level = field`; `checks/plain_membership_v350.csv` |
 | [`tableS1_external_catalogues.csv`](tableS1_external_catalogues.csv) | "Validation", external catalogues: source-by-source results, including the eight SO₂ sources not found but with a 1-3 cell group; chance level of matches in `checks/reference_chance_v350.json` | `checks/reference_comparison.json` |
 | [`tableS2_synthetic_signal.csv`](tableS2_synthetic_signal.csv) | "Validation", synthetic signal: the full table by amplitude and site | `checks/synthetic_v2_*_2021-2022.json` |
 | [`tableS3_sensitivity_threshold.csv`](tableS3_sensitivity_threshold.csv) | "Validation", sensitivity: shift of the identification threshold and minimum cell count | `checks/sensitivity_v350.json` |
 | [`tableS4_confidence_level_buffer.csv`](tableS4_confidence_level_buffer.csv) | "Validation", sensitivity: confidence level t in the buffer | `checks/sensitivity_v350.json` |
 | [`tableS5_so2_seam_shortening.csv`](tableS5_so2_seam_shortening.csv) | "Validation", SO₂ catalogues for 2019-2024 and 2020-2025 | `checks/shortening_control_so2.json`, `checks/sensitivity_v350.json` |
 | [`tableS6_s_vs_mad.csv`](tableS6_s_vs_mad.csv) | "Validation", replacing S with the classical median absolute deviation | sample of four months per gas (not part of the package) |
-| [`tableS7_episode_threshold.csv`](tableS7_episode_threshold.csv) | supplement, episode Z sweep (Results section: "the Z sweep is given in the supplement, Table S7"; Table 2 before the revision of 2026-12-03) | the `config.z_sweep` and `config.acceptance` members of `episodes/episodes_*.geojson` |
+| [`tableS7_episode_threshold.csv`](tableS7_episode_threshold.csv) | supplement, episode Z sweep (Validation section: "the Z sweep is given in the supplement, Table S7"; Table 2 before the revision of 2026-12-03) | the `config.z_sweep` and `config.acceptance` members of `episodes/episodes_*.geojson` |
 | [`tableS8_null_control.csv`](tableS8_null_control.csv) | supplement, null control (Validation section: "the full sweep over thresholds is given in the supplement, Table S8"; Table 3 before the revision of 2026-12-03) | `checks/null_control_*_2019-2025.json` |
 
 The input check of the external catalogues (Beirle et al.: 1139 file rows against 1139 declared; Fioletov et al.: 780 against 759, +2.8%) is recorded in `checks/reference_comparison.json`, block `gases.{NO2,SO2}.reference.verification`, together with the address and sha256 of the downloaded file.
 
 ---
 
-## Table 1. Catalogue composition
+## Tables 1 and S9. Catalogue composition
 
-The first column `Показатель` ("indicator") holds the row code; then two columns per gas: `NO2_inside_region` and `SO2_inside_region` (clusters within the plain) and `NO2_computation_domain` and `SO2_computation_domain` (the whole computation domain: plain, buffer and external reference). Clusters only (no subcores). The values match Table 1 of the paper (revision of 2026-12-03); the verification script checks every cell.
+The first column `Показатель` ("indicator") holds the row code; then two columns per gas: `NO2_inside_region` and `SO2_inside_region` (the plain clusters) and `NO2_computation_domain` and `SO2_computation_domain` (the whole computation domain: plain, buffer and external reference). Clusters only (no subcores). The `*_inside_region` columns give Table 1 of the paper (the paper omits the source-type rows with no plain clusters): they hold the clusters with at least one third of their area inside the plain with the Ob Bay water area (`class_article = plain` in `checks/plain_membership_v350.csv`; [METHODS, section 1.1](../../METHODS.en.md)). The column name matches the code of the property `position`, but the selection follows the membership table. The `*_computation_domain` columns give supplementary Table S9; their rows `fields_buffer` and `fields_external_reference` are counted by the property `position` (centroid). The verification script checks every cell.
 
 | `Показатель` | Meaning |
 |---|---|
 | `fields_total` | clusters in total |
-| `fields_buffer`, `fields_external_reference` | of which in the 300 km buffer and at the external reference; empty in the "within the plain" columns |
+| `fields_buffer`, `fields_external_reference` | of which in the 300 km buffer and at the external reference by the property `position`; empty in the plain columns |
 | `tier_catalogue`, `tier_candidate` | main (8+ cells) and small (4-7 cells) clusters; codes of property `tier` |
 | `confident`, `probable` | by confidence |
 | `type_energy` ... `type_unattributed` | by source type (`source_type`) |
@@ -84,8 +84,8 @@ One row per gas, threshold z_min (±0.2 and ±0.4 from the adopted value) and mi
 
 | Column | Meaning |
 |---|---|
-| `inside_positive`, `inside_positive_catalogue`, `inside_positive_candidate` | clusters within the plain in total, main and small |
-| `inside_negative`, `inside_ratio_pct`, `inside_ci95_*` | negative clusters within the plain, the ratio and the Garwood interval |
+| `inside_positive`, `inside_positive_catalogue`, `inside_positive_candidate` | clusters with the centroid inside the plain in total, main and small |
+| `inside_negative`, `inside_ratio_pct`, `inside_ci95_*` | negative clusters with the centroid inside the plain, the ratio and the Garwood interval |
 | `buffer_positive`, `buffer_negative`, `buffer_ratio_pct`, `buffer_ci95_*` | the same in the buffer |
 | `base_fields` | clusters of the base catalogue |
 | `mutual_matched`, `mutual_share_pct` | base catalogue clusters that have a cluster of the variant with mutual overlap (the intersection covers at least half of the area of each of the two clusters), and their share |
@@ -112,7 +112,7 @@ Three rows: the SO₂ catalogue for 2019-2025 and the catalogues for 2019-2024 a
 |---|---|
 | `period`, `excluded_year` | period and excluded year |
 | `fields_*`, `tier_*` | clusters by position and size (main, small) |
-| `inside_negative`, `inside_ratio_pct`, `inside_ci95_*` | null control within the plain |
+| `inside_negative`, `inside_ratio_pct`, `inside_ci95_*` | null control for clusters with the centroid inside the plain |
 | `mutual_matched_of_297`, `mutual_share_pct`, `any_overlap_*`, `mutual_share_{inside,buffer,catalogue}_pct` | clusters of the 2019-2025 catalogue retained with mutual overlap (and with any intersection), in total and by position and tier |
 | `disappeared`, `disappeared_{inside,buffer,external,catalogue}` | clusters of the 2019-2025 catalogue that disappeared |
 | `fields_active_in_excluded_year`, `disappeared_of_active` | clusters active in the excluded year and those of them that disappeared |
@@ -158,7 +158,7 @@ One row per gas and threshold z_min. Counting unit: clusters of four cells or mo
 | Column | Meaning |
 |---|---|
 | `gas`, `z_min`, `adopted` | gas, threshold, whether it was adopted (`true` for 2.8 for NO₂ and 1.8 for SO₂) |
-| `inside_positive`, `inside_negative` | clusters on the positive and sign-inverted persistence rasters within the plain |
+| `inside_positive`, `inside_negative` | clusters with the centroid inside the plain on the positive and sign-inverted persistence rasters (the ratio under the area-share assignment: `checks/plain_null_control_v350.json`) |
 | `inside_ratio_pct`, `inside_ci95_lo_pct`, `inside_ci95_hi_pct` | their ratio and the 95% Garwood interval |
 | `buffer_positive`, `buffer_negative`, `buffer_ratio_pct` | the same in the buffer |
 | `external_positive`, `external_negative` | the same for the external reference |

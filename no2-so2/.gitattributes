@@ -13,3 +13,6 @@ data/episodes/episodes_*.csv -text
 data/episodes/episodes_*.geojson -text
 # Проверочные отчёты (JSON) тоже побайтно: их sha256 записаны в реестре и в шапке каталога
 data/checks/*.json -text
+# Рисунки статьи побайтно: их sha256 записаны в figures/figures_provenance.json
+figures/*.svg -text
+figures/*.png binary

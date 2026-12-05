@@ -1,0 +1,315 @@
+{
+  "script_version": "1.1",
+  "date": "2026-12-05",
+  "period": "2019-2025",
+  "rule": {
+    "share_min": 0.333333,
+    "closing_km": 40.0,
+    "membership_script_version": "1.0"
+  },
+  "gases": {
+    "NO2": {
+      "threshold": {
+        "z_min": 2.8,
+        "min_cells": 4,
+        "zmed_min": null
+      },
+      "provenance": {
+        "gas": "NO2",
+        "years": [
+          2019,
+          2025
+        ],
+        "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+        "config_id": "v3-default",
+        "algorithm_version": "3.5.0",
+        "mode": "yearly",
+        "min_years": 2
+      },
+      "rasters_sha256": {
+        "pers_NO2_2019-2025.tif": "327dcf5d11f4c7ffe7a1e23f67dfe6f95317b3a336ccd60403c44b6f7b639237",
+        "pers_NO2_2019-2025_neg.tif": "0428ea76dc982297e3b11ca80c46125f736217d0d7b38b8a7d7e454755181928"
+      },
+      "positive": {
+        "total": 243,
+        "by_centroid": {
+          "inside_region": 137,
+          "buffer": 103,
+          "external_reference": 3
+        },
+        "by_area": {
+          "plain": 151,
+          "buffer": 89,
+          "external_reference": 3
+        }
+      },
+      "negative": {
+        "total": 33,
+        "by_centroid": {
+          "inside_region": 4,
+          "buffer": 29,
+          "external_reference": 0
+        },
+        "by_area": {
+          "plain": 4,
+          "buffer": 29,
+          "external_reference": 0
+        }
+      },
+      "negative_plain_fields": [
+        {
+          "lon": 65.7435,
+          "lat": 63.5305,
+          "cells": 22,
+          "share_plain_with_bay": 1.0,
+          "position_catalog": "inside_region"
+        },
+        {
+          "lon": 65.3663,
+          "lat": 63.2772,
+          "cells": 10,
+          "share_plain_with_bay": 1.0,
+          "position_catalog": "inside_region"
+        },
+        {
+          "lon": 81.6015,
+          "lat": 65.5475,
+          "cells": 8,
+          "share_plain_with_bay": 1.0,
+          "position_catalog": "inside_region"
+        },
+        {
+          "lon": 82.7555,
+          "lat": 63.3855,
+          "cells": 4,
+          "share_plain_with_bay": 1.0,
+          "position_catalog": "inside_region"
+        }
+      ],
+      "false_share_plain_by_area": 0.026490066225165563,
+      "false_share_plain_by_area_ci95": [
+        0.0072,
+        0.0678
+      ],
+      "false_share_plain_by_centroid": 0.029197080291970802,
+      "false_share_plain_by_centroid_ci95": [
+        0.008,
+        0.0748
+      ],
+      "false_share_buffer_by_area": 0.3258426966292135,
+      "false_share_buffer_by_area_ci95": [
+        0.2182,
+        0.468
+      ],
+      "false_max": 0.05,
+      "within_rule": true,
+      "lower_grid": [
+        {
+          "z_min": 2.6,
+          "by_area": {
+            "positive": 189,
+            "negative": 11,
+            "false_share": 0.0582010582010582,
+            "ci95": [
+              0.0291,
+              0.1041
+            ]
+          },
+          "by_centroid": {
+            "positive": 171,
+            "negative": 11,
+            "false_share": 0.06432748538011696,
+            "ci95": [
+              0.0321,
+              0.1151
+            ]
+          }
+        },
+        {
+          "z_min": 2.4,
+          "by_area": {
+            "positive": 243,
+            "negative": 26,
+            "false_share": 0.10699588477366255,
+            "ci95": [
+              0.0699,
+              0.1568
+            ]
+          },
+          "by_centroid": {
+            "positive": 223,
+            "negative": 26,
+            "false_share": 0.11659192825112108,
+            "ci95": [
+              0.0762,
+              0.1708
+            ]
+          }
+        },
+        {
+          "z_min": 2.2,
+          "by_area": {
+            "positive": 343,
+            "negative": 58,
+            "false_share": 0.16909620991253643,
+            "ci95": [
+              0.1284,
+              0.2186
+            ]
+          },
+          "by_centroid": {
+            "positive": 300,
+            "negative": 58,
+            "false_share": 0.19333333333333333,
+            "ci95": [
+              0.1468,
+              0.2499
+            ]
+          }
+        }
+      ],
+      "same_threshold_choice": true
+    },
+    "SO2": {
+      "threshold": {
+        "z_min": 1.8,
+        "min_cells": 4,
+        "zmed_min": null
+      },
+      "provenance": {
+        "gas": "SO2",
+        "years": [
+          2019,
+          2025
+        ],
+        "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+        "config_id": "v3-default",
+        "algorithm_version": "3.5.0",
+        "mode": "yearly",
+        "min_years": 2
+      },
+      "rasters_sha256": {
+        "pers_SO2_2019-2025.tif": "2ccd642f8e697bc2d527c6c42495b3160846b334ee64c061e907ab7404db234e",
+        "pers_SO2_2019-2025_neg.tif": "87cbe4bd762874eb60a3cd0aad9485492d00cca708997c7fc5eb58bfeb8c5636"
+      },
+      "positive": {
+        "total": 297,
+        "by_centroid": {
+          "inside_region": 109,
+          "buffer": 184,
+          "external_reference": 4
+        },
+        "by_area": {
+          "plain": 111,
+          "buffer": 182,
+          "external_reference": 4
+        }
+      },
+      "negative": {
+        "total": 2,
+        "by_centroid": {
+          "inside_region": 1,
+          "buffer": 1,
+          "external_reference": 0
+        },
+        "by_area": {
+          "plain": 1,
+          "buffer": 1,
+          "external_reference": 0
+        }
+      },
+      "negative_plain_fields": [
+        {
+          "lon": 79.1672,
+          "lat": 58.2562,
+          "cells": 4,
+          "share_plain_with_bay": 1.0,
+          "position_catalog": "inside_region"
+        }
+      ],
+      "false_share_plain_by_area": 0.009009009009009009,
+      "false_share_plain_by_area_ci95": [
+        0.0002,
+        0.0502
+      ],
+      "false_share_plain_by_centroid": 0.009174311926605505,
+      "false_share_plain_by_centroid_ci95": [
+        0.0002,
+        0.0511
+      ],
+      "false_share_buffer_by_area": 0.005494505494505495,
+      "false_share_buffer_by_area_ci95": [
+        0.0001,
+        0.0306
+      ],
+      "false_max": 0.05,
+      "within_rule": true,
+      "lower_grid": [
+        {
+          "z_min": 1.6,
+          "by_area": {
+            "positive": 314,
+            "negative": 25,
+            "false_share": 0.07961783439490445,
+            "ci95": [
+              0.0515,
+              0.1175
+            ]
+          },
+          "by_centroid": {
+            "positive": 308,
+            "negative": 25,
+            "false_share": 0.08116883116883117,
+            "ci95": [
+              0.0525,
+              0.1198
+            ]
+          }
+        },
+        {
+          "z_min": 1.4,
+          "by_area": {
+            "positive": 989,
+            "negative": 431,
+            "false_share": 0.435793731041456,
+            "ci95": [
+              0.3956,
+              0.4789
+            ]
+          },
+          "by_centroid": {
+            "positive": 985,
+            "negative": 428,
+            "false_share": 0.43451776649746193,
+            "ci95": [
+              0.3943,
+              0.4777
+            ]
+          }
+        },
+        {
+          "z_min": 1.2,
+          "by_area": {
+            "positive": 3093,
+            "negative": 2861,
+            "false_share": 0.9249919172324604,
+            "ci95": [
+              0.8914,
+              0.9595
+            ]
+          },
+          "by_centroid": {
+            "positive": 3067,
+            "negative": 2840,
+            "false_share": 0.9259863058363221,
+            "ci95": [
+              0.8922,
+              0.9607
+            ]
+          }
+        }
+      ],
+      "same_threshold_choice": true
+    }
+  }
+}

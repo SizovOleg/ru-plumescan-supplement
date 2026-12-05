@@ -1,0 +1,1235 @@
+{
+ "script_version": "1.0",
+ "date": "2026-12-01",
+ "rule": {
+  "appeared": "inactive (2019, 2020), active >= 2 of (2023, 2024, 2025)",
+  "disappeared": "active >= 2 of (2019, 2020, 2021), inactive (2024, 2025)",
+  "unknown_year": "fewer than 3 observed months with z_max",
+  "so2_seam": "status recomputed with 2025 unknown; change -> depends_on_2025"
+ },
+ "inputs_sha256": {
+  "sources_NO2_2019-2025.geojson": "9910884bed1376a8e34e293ab27895fd487256ff9dbeda8c585fae1a18edc9b2",
+  "monthly_NO2_2019-2025.csv": "4deb7e52160767112cf894fd778b34d328d924779aeb785e7f5e96a26d72089a",
+  "sources_SO2_2019-2025.geojson": "1a60ced28af4607e720d3a13e70ab183f43a70b3ce957857951f07aa764bf743",
+  "monthly_SO2_2019-2025.csv": "86437708a6a42ee29ba4ea142c9868d4398276e514c4e22bca010f6a41829b56"
+ },
+ "provenance": {
+  "NO2": {
+   "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "catalog_hash": "90a1152d35409dc51e4b82818834471c362472a3df970e34d51c39ece8abd7b9",
+   "z_min": 2.8
+  },
+  "SO2": {
+   "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "catalog_hash": "4ae308804df6a7e8db47db4c53ff875d37897ada51444a621ebd309f95446abe",
+   "z_min": 1.8
+  }
+ },
+ "gases": {
+  "NO2": {
+   "fields": 243,
+   "appeared": 25,
+   "disappeared": 6,
+   "not_depending_on_2025": {
+    "appeared": 25,
+    "disappeared": 6
+   },
+   "by_position": {
+    "appeared": {
+     "inside_region": 14,
+     "buffer": 11
+    },
+    "disappeared": {
+     "buffer": 4,
+     "inside_region": 2
+    }
+   },
+   "unknown_years": {
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   },
+   "rows": [
+    {
+     "id": "NO2-F077",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "catalogue",
+     "type": "flare",
+     "type_ru": "факельный узел",
+     "name": "viirs_0024",
+     "years_active": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F100",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "catalogue",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "87.72E 68.02N",
+     "years_active": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F103",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "catalogue",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "66.18E 66.40N",
+     "years_active": [
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F109",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "catalogue",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "72.89E 53.89N",
+     "years_active": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F111",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "catalogue",
+     "type": "city",
+     "type_ru": "город",
+     "name": "застройка 82.78E 52.50N",
+     "years_active": [
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F117",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "catalogue",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "67.79E 61.64N",
+     "years_active": [
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F125",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "catalogue",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "65.76E 66.17N",
+     "years_active": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F148",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "65.92E 66.25N",
+     "years_active": [
+      2021,
+      2023,
+      2024
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F150",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "flare",
+     "type_ru": "факельный узел",
+     "name": "viirs_0182",
+     "years_active": [
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F171",
+     "class": "disappeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "energy",
+     "type_ru": "энергетика",
+     "name": "Krasnoyarskaya GRES-2 (смежное поле)",
+     "years_active": [
+      2019,
+      2020
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F174",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "name": "Экибастуз (смежное поле)",
+     "years_active": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F176",
+     "class": "disappeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "name": "Ачинск (смежное поле)",
+     "years_active": [
+      2019,
+      2020,
+      2021,
+      2022
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "active",
+      "2022": "active",
+      "2023": "inactive",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F177",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "68.41E 61.14N",
+     "years_active": [
+      2023,
+      2024
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F180",
+     "class": "disappeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "68.44E 58.55N",
+     "years_active": [
+      2019,
+      2020
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F182",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "name": "viirs_0368 (смежное поле)",
+     "years_active": [
+      2021,
+      2022,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "inactive",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F189",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "73.17E 72.12N",
+     "years_active": [
+      2022,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "inactive",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F194",
+     "class": "disappeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "62.15E 49.58N",
+     "years_active": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F196",
+     "class": "disappeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "59.50E 50.85N",
+     "years_active": [
+      2019,
+      2020
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F198",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "76.65E 51.38N",
+     "years_active": [
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F203",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "65.02E 65.82N",
+     "years_active": [
+      2023,
+      2024
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F207",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "flare",
+     "type_ru": "факельный узел",
+     "name": "viirs_0286",
+     "years_active": [
+      2022,
+      2023,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F208",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "67.48E 61.55N",
+     "years_active": [
+      2023,
+      2024
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F211",
+     "class": "disappeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "72.69E 51.64N",
+     "years_active": [
+      2020,
+      2021
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "active",
+      "2021": "active",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F213",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "name": "KUZNETSK THERMAL POWER STATION (смежное поле)",
+     "years_active": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F217",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "80.40E 73.19N",
+     "years_active": [
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F224",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "name": "Рефтинская ГРЭС (смежное поле)",
+     "years_active": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F229",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "name": "Усть-Каменогорск (смежное поле)",
+     "years_active": [
+      2022,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "inactive",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F230",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "flare",
+     "type_ru": "факельный узел",
+     "name": "viirs_0013 (смежное поле)",
+     "years_active": [
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F232",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "72.58E 71.55N",
+     "years_active": [
+      2021,
+      2022,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "inactive",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "NO2-F236",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "72.48E 66.72N",
+     "years_active": [
+      2023,
+      2024
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "NO2-F243",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "76.46E 51.20N",
+     "years_active": [
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "active",
+      "2025": "active"
+     }
+    }
+   ]
+  },
+  "SO2": {
+   "fields": 297,
+   "appeared": 7,
+   "disappeared": 9,
+   "not_depending_on_2025": {
+    "appeared": 5
+   },
+   "by_position": {
+    "appeared": {
+     "buffer": 4,
+     "inside_region": 3
+    },
+    "disappeared": {
+     "inside_region": 4,
+     "buffer": 5
+    }
+   },
+   "unknown_years": {
+    "2019": 10,
+    "2020": 0,
+    "2021": 1,
+    "2022": 0,
+    "2023": 0,
+    "2024": 11,
+    "2025": 1
+   },
+   "rows": [
+    {
+     "id": "SO2-F153",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "75.92E 53.37N",
+     "years_active": [
+      2019,
+      2020,
+      2022,
+      2023
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F197",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "energy",
+     "type_ru": "энергетика",
+     "name": "Барнаул",
+     "years_active": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F198",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "84.04E 51.23N",
+     "years_active": [
+      2021,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "SO2-F203",
+     "class": "appeared",
+     "depends_on_2025": true,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "97.03E 56.76N",
+     "years_active": [
+      2021,
+      2023,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "SO2-F205",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "83.23E 55.30N",
+     "years_active": [
+      2021,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "SO2-F209",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "65.79E 62.61N",
+     "years_active": [
+      2019,
+      2020,
+      2021
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "active",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F216",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "86.16E 68.14N",
+     "years_active": [
+      2019,
+      2020,
+      2023
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "inactive",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F220",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "metallurgy",
+     "type_ru": "металлургия",
+     "name": "Медногорский медно-серный комбинат (УГМК) (смежное поле)",
+     "years_active": [
+      2019,
+      2020,
+      2022,
+      2023
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F236",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "name": "Воркута (смежное поле)",
+     "years_active": [
+      2019,
+      2021,
+      2022,
+      2023
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F244",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "73.85E 55.14N",
+     "years_active": [
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F260",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "74.85E 51.81N",
+     "years_active": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+     ],
+     "status": {
+      "2019": "active",
+      "2020": "active",
+      "2021": "active",
+      "2022": "active",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F271",
+     "class": "appeared",
+     "depends_on_2025": true,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "63.85E 67.20N",
+     "years_active": [
+      2021,
+      2023,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "active",
+      "2022": "inactive",
+      "2023": "active",
+      "2024": "inactive",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "SO2-F276",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "60.77E 57.72N",
+     "years_active": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    },
+    {
+     "id": "SO2-F284",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "87.85E 67.50N",
+     "years_active": [
+      2020,
+      2021
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "active",
+      "2021": "active",
+      "2022": "inactive",
+      "2023": "inactive",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F290",
+     "class": "disappeared",
+     "depends_on_2025": true,
+     "position": "buffer",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "87.54E 67.44N",
+     "years_active": [
+      2020,
+      2021,
+      2022
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "active",
+      "2021": "active",
+      "2022": "active",
+      "2023": "inactive",
+      "2024": "inactive",
+      "2025": "inactive"
+     }
+    },
+    {
+     "id": "SO2-F291",
+     "class": "appeared",
+     "depends_on_2025": false,
+     "position": "inside_region",
+     "tier": "candidate",
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "name": "76.17E 52.72N",
+     "years_active": [
+      2022,
+      2023,
+      2024,
+      2025
+     ],
+     "status": {
+      "2019": "inactive",
+      "2020": "inactive",
+      "2021": "inactive",
+      "2022": "active",
+      "2023": "active",
+      "2024": "active",
+      "2025": "active"
+     }
+    }
+   ]
+  }
+ }
+}

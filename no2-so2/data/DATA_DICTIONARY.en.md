@@ -2,7 +2,7 @@
 
 [Русская версия](DATA_DICTIONARY.ru.md) · [About this part](../README.en.md) · [Methodology](../METHODS.en.md)
 
-The dictionary describes the catalogue (`catalog/`), the monthly series (`series/`) and the episodes (`episodes/`). The paper's tables and the supplementary tables are described in [`tables/README.en.md`](tables/README.en.md), the check reports in section 4.
+The dictionary describes the catalogue (`catalog/`), the monthly series (`series/`) and the episodes (`episodes/`). The paper's tables and the supplementary tables are described in [`tables/README.en.md`](tables/README.en.md), the check reports and the table assigning clusters to the plain in section 4.
 
 **General conventions.**
 
@@ -31,7 +31,7 @@ In the episode files the column `tier` gives the record type (`source` or `exter
 
 The GeoJSON holds the record polygons (`features`), the full build configuration (member `config`: thresholds, confidence, flag and attribution rules, registry and boundary hashes, `catalog_hash` history) and the null control summary (member `null_check` with the sha256 of the report); the SO₂ file also has the member `product_break` (change of the L2 product version). The CSV holds the same properties without geometry, one row per record, and is built by the script `code/py/supplement/export_catalog_v3.py`.
 
-**Records and the paper's numbers.** The catalogue stores clusters (`level = field`) and subcores (`level = subcore`). NO₂: 243 clusters and 30 subcores, 273 records in total; SO₂: 297 clusters and 11 subcores, 308 in total. The paper's numbers (243 and 297 clusters) refer to clusters only. The application layers and the monthly series hold all 273 and 308 records, so filter the records by `level = field` to compare with the paper.
+**Records and the paper's numbers.** The catalogue stores clusters (`level = field`) and subcores (`level = subcore`). NO₂: 243 clusters and 30 subcores, 273 records in total; SO₂: 297 clusters and 11 subcores, 308 in total. The paper's numbers (243 and 297 clusters over the whole computation domain, of which 151 and 111 are on the plain) refer to clusters only; the results of the paper are given for the plain clusters selected by the membership table `checks/plain_membership_v350.csv` (section 4.1). The application layers and the monthly series hold all 273 and 308 records, so filter the records by `level = field` to compare with the paper.
 
 ### 1.1. Identification and position
 
@@ -42,7 +42,7 @@ The GeoJSON holds the record polygons (`features`), the full build configuration
 | `parent` | string | for a subcore: `id` of its cluster; empty for a cluster |
 | `gas` | string | `NO2` or `SO2` |
 | `period` | string | `2019-2025` |
-| `position` | string | centroid position: `inside_region` (the plain), `buffer` (300 km buffer), `external_reference` (Norilsk industrial district) |
+| `position` | string | centroid position: `inside_region` (the plain), `buffer` (300 km buffer), `external_reference` (Norilsk industrial district); the plain clusters of the paper are selected not by this property but by the membership table (section 4.1) |
 | `lon`, `lat` | number | centroid of the record cells, degrees |
 | `peak_lon`, `peak_lat` | number | centre of the cell with the largest wmax, degrees |
 
@@ -246,11 +246,11 @@ One row per episode record, that is, a "catalogue cluster, overpass" pair that p
 
 ## 4. Check reports: `checks/`
 
-The reports are published byte for byte as the pipeline wrote them; their sha256 values are recorded in the paper's number registry and checked by the script `verify_no2_so2.py`. They contain internal notes in Russian and names of intermediate files; these do not affect the values.
+The reports are published byte for byte as the pipeline wrote them; their sha256 values are recorded in the paper's number registry, in the `inputs_sha256` member of `plain_only_v350.json` or in `figures/figures_provenance.json` and checked by the script `verify_no2_so2.py` (no sha256 is recorded for the L2 version table and for the null control report under the area-share assignment; the CSV of the membership table is checked against its JSON by content). They contain internal notes in Russian and names of intermediate files; these do not affect the values.
 
 | File | Content | Table |
 |---|---|---|
-| `null_control_{gas}_2019-2025.json` | null control: z_min sweep, ratios within the plain and in the buffer with intervals | Table S8 |
+| `null_control_{gas}_2019-2025.json` | null control: z_min sweep, ratios for clusters with the centroid inside the plain and in the buffer, with intervals | Table S8 |
 | `null_control_{gas}_2019-2025_check.json` | final check of the adopted threshold (the sha256 of the NO₂ file is recorded in the catalogue header) | |
 | `reference_comparison.json` | comparison with Beirle et al. (2023) and Fioletov et al. (2023): domain sources, statuses, distances, 15 km window | Table S1 |
 | `synthetic_v2_{gas}_2021-2022.json` | synthetic signal by site and amplitude | Table S2 |
@@ -258,3 +258,31 @@ The reports are published byte for byte as the pipeline wrote them; their sha256
 | `shortening_control_so2.json` | SO₂ catalogues for 2019-2024 and 2020-2025 | Table S5 |
 | `review_checks_v350.json` | spot checks from the review (2026-12-03): areas of the plain and of the computation domain, box and distance of the external reference, null control by latitude belt, number of yearly windows, attribution without adjacency, clusters with exactly two active years, episodes by position; input sha256 in the `inputs` member | |
 | `reference_chance_v350.json` | chance level of matches with external catalogues: 1000 rigid shifts of 150-400 km (seed 20261203), shares falling into polygons, within 25 km and into the acceptance zone, zone areas | |
+| `plain_membership_v350.csv`, `plain_membership_v350.json`, `plain_membership_v350.md` | assignment of clusters to the plain by area share (section 4.1): one row per cluster of both gases; the JSON also holds the rule, a summary and the sensitivity to the share threshold and the closing radius; built by `code/py/v3/plain_membership_v350.py` | Table 1 |
+| `plain_ob_bay_water_v350.geojson` | outline of the water area of the Ob Bay with the Taz Bay counted as part of the plain: one polygon (WGS 84), with the area (km²), the closing radius and the script version as properties | |
+| `plain_only_v350.json`, `plain_only_v350.md` | the paper's numbers for the plain clusters (Results and Table 1): composition, attribution, series, active years, gas pairs and their chance expectation (200 shifts of the plain clusters of one gas), episodes by tier and interference-free sample, clusters added by the area-share rule and clusters at the boundary; input sha256 in the `inputs_sha256` member; built by `code/py/v3/plain_only_v350.py` | Table 1 |
+| `plain_null_control_v350.json`, `plain_null_control_v350.md` | null control under the area-share assignment: positive and negative clusters by area share and by centroid, ratios with 95% intervals, a grid of three thresholds below the adopted one, the flag `same_threshold_choice`; built by `code/py/v3/plain_null_control_v350.py` | |
+| `seasonal_cycle.json` | seasonal cycle: summary of monthly records by calendar month and median cycle by source type | |
+| `product_break_check.json` | L2 product version change: share of active warm-season records by year, z steps at version changes | |
+| `co_occurrence_v350.json` | pairs of NO₂ and SO₂ clusters (polygon intersection or peak distance up to R) and the chance expectation from shifts | |
+| `appear_disappear_v350.json` | appeared and disappeared clusters by active years (for SO₂ also with 2025 declared unknown) | |
+| `l2_processor_versions.json` | L2 processor versions by month from the granule metadata of the L3 collections (`PROCESSOR_VERSION`, `ALGORITHM_VERSION`), version changes; built by `code/py/v3/l2_processor_versions.py` | |
+
+### 4.1. Membership table: `checks/plain_membership_v350.csv`
+
+One row per catalogue cluster (without subcores), NO₂ first, then SO₂. Rule: a cluster belongs to the plain if at least one third of its polygon area (EPSG:6931) lies inside the plain together with the Ob Bay water area ([METHODS, section 1.1](../METHODS.en.md)). The catalogue and its property `position` are unchanged.
+
+| Column | Type | Description |
+|---|---|---|
+| `id`, `gas` | string | cluster identifier and gas, as in the catalogue |
+| `name` | string | cluster name from the catalogue (dashes in names replaced by hyphens) |
+| `tier`, `type` | string | cluster size (`catalogue`, `candidate`) and source type (`source_type` of the catalogue) |
+| `cells`, `area_km2` | number | number of cells and cluster area, km² (rounded to 0.1) |
+| `position_catalog` | string | the catalogue property `position` (centroid position) |
+| `centroid_inside_plain`, `peak_inside_plain` | `True`/`False` | centroid and peak of the cluster inside the plain polygon (without the bay) |
+| `share_plain` | number | share of the polygon area inside the plain polygon without the bay, 4 decimals |
+| `share_plain_with_bay` | number | share of the polygon area inside the plain together with the bay water area, 4 decimals; the cluster is assigned by this share |
+| `class_article` | string | cluster class in the paper: `plain` if `share_plain_with_bay` is at least 1/3, otherwise the catalogue class (`buffer` or `external_reference`) |
+| `artefact_flags` | string | catalogue artefact flags separated by `;` |
+
+The JSON holds the same rows in `gases.{gas}.rows` (logical values as `true`/`false`, flags as a list). It also contains `rule` (share threshold `share_min`, projection, description of the region; `bay`: closing radius `closing_km`, window `window_deg` in the order west, south, east, north, seed point `seed_deg`, bay area `area_km2` and the areas at radii of 30, 40 and 50 km), `plain_area_km2` (area of the plain polygon in EPSG:6931), `inputs_sha256`, `provenance` (catalogue hashes) and a summary per gas: `fields`, `plain`, `plain_by_centroid`, `plain_cells`, `plain_cells_by_centroid`, `added` (plain clusters with the centroid outside the plain), `added_cells`, `added_by_bay_only` (added only owing to the bay), `dropped` (clusters with the centroid inside the plain not assigned to it), `plain_crossing_boundary` (plain clusters with a share below 0.9995), `left_out_touching` (clusters outside the plain with a non-zero share), `plain_by_share_min` and `plain_by_closing_km` (number of plain clusters at other share thresholds and closing radii), `min_share_among_plain`, `max_share_among_left_out`.

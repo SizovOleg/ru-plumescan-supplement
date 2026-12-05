@@ -1,0 +1,4676 @@
+{
+ "script_version": "2.0",
+ "date": "2026-12-05",
+ "scope": "fields with at least one third of the polygon area inside the West Siberian Plain including the Ob Bay water area (plain_membership_v350)",
+ "decision": "docs/DNA_v3_interview.md, записи 2026-12-04 и 2026-12-05 (п. 6)",
+ "membership": {
+  "share_min": 0.333333,
+  "bay": {
+   "closing_km": 40.0,
+   "window_deg": [
+    66.0,
+    65.5,
+    82.0,
+    74.0
+   ],
+   "seed_deg": [
+    73.0,
+    69.0
+   ],
+   "area_km2": 51636,
+   "area_km2_by_closing_km": {
+    "30": 26568,
+    "40": 51636,
+    "50": 54889
+   }
+  },
+  "script_version": "1.0"
+ },
+ "inputs_sha256": {
+  "sources_NO2_2019-2025.geojson": "9910884bed1376a8e34e293ab27895fd487256ff9dbeda8c585fae1a18edc9b2",
+  "monthly_NO2_2019-2025.csv": "4deb7e52160767112cf894fd778b34d328d924779aeb785e7f5e96a26d72089a",
+  "sources_SO2_2019-2025.geojson": "1a60ced28af4607e720d3a13e70ab183f43a70b3ce957857951f07aa764bf743",
+  "monthly_SO2_2019-2025.csv": "86437708a6a42ee29ba4ea142c9868d4398276e514c4e22bca010f6a41829b56",
+  "episodes_NO2_2019-2025.csv": "eb04e721b8412aee614ec09ea4d5e918b7f37a7a98ad31269e6c6f229c1f14be",
+  "episodes_NO2_2019-2025.geojson": "0cba55bf3ca248eadba0f988ddf3106ceee0691119a7190d6f77d641b1487666",
+  "episodes_SO2_2019-2025.csv": "b47bcc838736160532bfa2d7f7307eff80dae096572a338a05e089190bf9930a",
+  "episodes_SO2_2019-2025.geojson": "3677ee3ffe2a2be6d501a7ac65126050270ad22e22d3217a76775016d243d731",
+  "seasonal_cycle.json": "b974c40bcae406a2b7b01234f809c21f419560cf5b26838ac8df94f8174eb2fc",
+  "product_break_check.json": "88362d9a19e6f4ba1728ba5ab373c4ff427118fbc011ce0307630145691d07ed",
+  "co_occurrence_v350.json": "c66856bba0eda715339b9d0052a450f8af3e7dcd4933e8be15e05af383f49780",
+  "appear_disappear_v350.json": "5cee43233a3312ab4cc74c243d2c8458394632208c93bbc4586bac56af5fc245",
+  "review_checks_v350.json": "83710d63571dd75ae4545cd64b4ec762f6e1e24471cf40aea56a3cef48b940c3",
+  "plain_membership_v350.json": "dfbdb82c6f7274be1ed3ff108380bb60a9d62ad2a94c87c21f72d0e8abc74726",
+  "zapsib_boundary.geojson": "7c020c1f3d7d96afcaff25bbd6a6391be374aefd4a1fdfd03c39dba72fee25f2"
+ },
+ "provenance": {
+  "NO2": {
+   "params_hash": "a1adbc8364dbb99ed261d56ac7c5fe7051234c5aefff335344f3fc5d0b92daaa",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "catalog_hash": "90a1152d35409dc51e4b82818834471c362472a3df970e34d51c39ece8abd7b9",
+   "z_min": 2.8,
+   "run_id": "v3-default_NO2_2019-2025_a1adbc83_90a115"
+  },
+  "SO2": {
+   "params_hash": "572a18faa81e698e2ff8555845fd4dd4b06a5e08b1aa86bffd9c6b0262a6a754",
+   "config_id": "v3-default",
+   "algorithm_version": "3.5.0",
+   "catalog_hash": "4ae308804df6a7e8db47db4c53ff875d37897ada51444a621ebd309f95446abe",
+   "z_min": 1.8,
+   "run_id": "v3-default_SO2_2019-2025_572a18fa_4ae308"
+  }
+ },
+ "gases": {
+  "NO2": {
+   "fields": 151,
+   "fields_all": 243,
+   "subcores": 14,
+   "fields_by_centroid": 137,
+   "cells_by_centroid": 17713,
+   "added_by_area_rule": [
+    {
+     "id": "NO2-F003",
+     "name": "Рефтинская ГРЭС",
+     "cells": 1985,
+     "tier": "catalogue",
+     "type": "mixed",
+     "share": 0.4336,
+     "share_land": 0.4336,
+     "flags": []
+    },
+    {
+     "id": "NO2-F006",
+     "name": "Новосибирск",
+     "cells": 1727,
+     "tier": "catalogue",
+     "type": "energy",
+     "share": 0.6262,
+     "share_land": 0.6262,
+     "flags": []
+    },
+    {
+     "id": "NO2-F043",
+     "name": "viirs_0011",
+     "cells": 124,
+     "tier": "catalogue",
+     "type": "flare",
+     "share": 1.0,
+     "share_land": 0.3496,
+     "flags": [
+      "water_ice"
+     ]
+    },
+    {
+     "id": "NO2-F064",
+     "name": "Семей (смежное поле)",
+     "cells": 39,
+     "tier": "catalogue",
+     "type": "energy",
+     "share": 0.436,
+     "share_land": 0.436,
+     "flags": []
+    },
+    {
+     "id": "NO2-F135",
+     "name": "viirs_0018",
+     "cells": 7,
+     "tier": "candidate",
+     "type": "flare",
+     "share": 0.47,
+     "share_land": 0.47,
+     "flags": []
+    },
+    {
+     "id": "NO2-F153",
+     "name": "86.67E 56.00N",
+     "cells": 6,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 0.3346,
+     "share_land": 0.3346,
+     "flags": []
+    },
+    {
+     "id": "NO2-F160",
+     "name": "72.87E 71.78N",
+     "cells": 6,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 1.0,
+     "share_land": 0.0,
+     "flags": [
+      "water_ice"
+     ]
+    },
+    {
+     "id": "NO2-F189",
+     "name": "73.17E 72.12N",
+     "cells": 5,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 1.0,
+     "share_land": 0.0,
+     "flags": [
+      "water_ice"
+     ]
+    },
+    {
+     "id": "NO2-F214",
+     "name": "87.58E 56.10N",
+     "cells": 4,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 0.4446,
+     "share_land": 0.4446,
+     "flags": []
+    },
+    {
+     "id": "NO2-F226",
+     "name": "73.19E 71.85N",
+     "cells": 4,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 1.0,
+     "share_land": 0.0,
+     "flags": [
+      "water_ice"
+     ]
+    },
+    {
+     "id": "NO2-F230",
+     "name": "viirs_0013 (смежное поле)",
+     "cells": 4,
+     "tier": "candidate",
+     "type": "flare",
+     "share": 1.0,
+     "share_land": 0.0,
+     "flags": [
+      "water_ice"
+     ]
+    },
+    {
+     "id": "NO2-F231",
+     "name": "72.76E 71.62N",
+     "cells": 4,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 1.0,
+     "share_land": 0.0,
+     "flags": [
+      "water_ice"
+     ]
+    },
+    {
+     "id": "NO2-F232",
+     "name": "72.58E 71.55N",
+     "cells": 4,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 1.0,
+     "share_land": 0.0,
+     "flags": [
+      "water_ice"
+     ]
+    },
+    {
+     "id": "NO2-F236",
+     "name": "72.48E 66.72N",
+     "cells": 4,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 1.0,
+     "share_land": 0.0,
+     "flags": [
+      "water_ice"
+     ]
+    }
+   ],
+   "dropped_by_area_rule": [],
+   "added_confidence": {
+    "confident": 4,
+    "probable": 10
+   },
+   "added_tier": {
+    "catalogue": 4,
+    "candidate": 10
+   },
+   "added_flags_any": 8,
+   "cells": 21636,
+   "cells_all": 38324,
+   "area_km2": 163620.8,
+   "tier": {
+    "catalogue": 88,
+    "candidate": 63
+   },
+   "confidence": {
+    "confident": 132,
+    "probable": 19
+   },
+   "type": {
+    "mixed": 28,
+    "energy": 18,
+    "flare": 30,
+    "city": 11,
+    "unattributed": 63,
+    "metallurgy": 1
+   },
+   "basis": {
+    "inside_polygon": 51,
+    "urban_overlap": 10,
+    "none": 63,
+    "within_15km_of_peak": 7,
+    "adjacent_field": 20
+   },
+   "flags_any": 22,
+   "flags": {
+    "water_ice": 22
+   },
+   "years_active_7": 45,
+   "years_active_7_main": 44,
+   "active_by_year": {
+    "2019": 118,
+    "2020": 99,
+    "2021": 80,
+    "2022": 74,
+    "2023": 102,
+    "2024": 120,
+    "2025": 124
+   },
+   "two_years": 17,
+   "two_years_with_2025": 8,
+   "object_attribution": 68,
+   "city_by_basis": {
+    "inside_polygon": 1,
+    "urban_overlap": 10
+   },
+   "largest": [
+    {
+     "id": "NO2-F002",
+     "name": "Экибастуз",
+     "cells": 2972,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 2
+    },
+    {
+     "id": "NO2-F003",
+     "name": "Рефтинская ГРЭС",
+     "cells": 1985,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 2
+    },
+    {
+     "id": "NO2-F004",
+     "name": "Челябинск",
+     "cells": 1755,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "NO2-F006",
+     "name": "Новосибирск",
+     "cells": 1727,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "energy",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "NO2-F008",
+     "name": "Омск",
+     "cells": 1446,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 2
+    },
+    {
+     "id": "NO2-F009",
+     "name": "Сургут",
+     "cells": 1375,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "NO2-F012",
+     "name": "Красноярск",
+     "cells": 1057,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "NO2-F014",
+     "name": "Новый Уренгой",
+     "cells": 1045,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 2
+    },
+    {
+     "id": "NO2-F015",
+     "name": "Ачинск",
+     "cells": 943,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 2
+    },
+    {
+     "id": "NO2-F017",
+     "name": "Тюмень",
+     "cells": 858,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "NO2-F020",
+     "name": "Барнаул",
+     "cells": 642,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "energy",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "NO2-F022",
+     "name": "Нижневартовск",
+     "cells": 497,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    }
+   ],
+   "series": {
+    "records": 12684,
+    "observed": 9430,
+    "gap_coverage": 3177,
+    "gap_outside_illumination": 77,
+    "observed_months_median": 61
+   },
+   "type_cycle": [
+    {
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "n_fields": 63,
+     "months": [
+      {
+       "month": 1,
+       "z_med": 1.246,
+       "n_fields": 18
+      },
+      {
+       "month": 2,
+       "z_med": 1.884,
+       "n_fields": 51
+      },
+      {
+       "month": 3,
+       "z_med": 2.022,
+       "n_fields": 60
+      },
+      {
+       "month": 4,
+       "z_med": 1.492,
+       "n_fields": 63
+      },
+      {
+       "month": 5,
+       "z_med": 1.105,
+       "n_fields": 63
+      },
+      {
+       "month": 6,
+       "z_med": 0.54,
+       "n_fields": 63
+      },
+      {
+       "month": 7,
+       "z_med": 0.469,
+       "n_fields": 63
+      },
+      {
+       "month": 8,
+       "z_med": 0.571,
+       "n_fields": 63
+      },
+      {
+       "month": 9,
+       "z_med": 0.592,
+       "n_fields": 63
+      },
+      {
+       "month": 10,
+       "z_med": 0.548,
+       "n_fields": 63
+      },
+      {
+       "month": 11,
+       "z_med": 0.435,
+       "n_fields": 25
+      },
+      {
+       "month": 12,
+       "z_med": 0.359,
+       "n_fields": 10
+      }
+     ]
+    },
+    {
+     "type": "flare",
+     "type_ru": "факельный узел",
+     "n_fields": 30,
+     "months": [
+      {
+       "month": 1,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 2,
+       "z_med": 1.994,
+       "n_fields": 17
+      },
+      {
+       "month": 3,
+       "z_med": 2.791,
+       "n_fields": 27
+      },
+      {
+       "month": 4,
+       "z_med": 2.769,
+       "n_fields": 30
+      },
+      {
+       "month": 5,
+       "z_med": 1.676,
+       "n_fields": 30
+      },
+      {
+       "month": 6,
+       "z_med": 0.581,
+       "n_fields": 30
+      },
+      {
+       "month": 7,
+       "z_med": 0.775,
+       "n_fields": 30
+      },
+      {
+       "month": 8,
+       "z_med": 0.77,
+       "n_fields": 30
+      },
+      {
+       "month": 9,
+       "z_med": 0.784,
+       "n_fields": 30
+      },
+      {
+       "month": 10,
+       "z_med": 0.56,
+       "n_fields": 30
+      },
+      {
+       "month": 11,
+       "z_med": 1.01,
+       "n_fields": 1
+      },
+      {
+       "month": 12,
+       "z_med": null,
+       "n_fields": 0
+      }
+     ]
+    },
+    {
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "n_fields": 28,
+     "months": [
+      {
+       "month": 1,
+       "z_med": 2.481,
+       "n_fields": 12
+      },
+      {
+       "month": 2,
+       "z_med": 2.528,
+       "n_fields": 24
+      },
+      {
+       "month": 3,
+       "z_med": 3.087,
+       "n_fields": 28
+      },
+      {
+       "month": 4,
+       "z_med": 2.598,
+       "n_fields": 28
+      },
+      {
+       "month": 5,
+       "z_med": 2.124,
+       "n_fields": 28
+      },
+      {
+       "month": 6,
+       "z_med": 1.539,
+       "n_fields": 28
+      },
+      {
+       "month": 7,
+       "z_med": 1.088,
+       "n_fields": 28
+      },
+      {
+       "month": 8,
+       "z_med": 1.522,
+       "n_fields": 28
+      },
+      {
+       "month": 9,
+       "z_med": 1.369,
+       "n_fields": 28
+      },
+      {
+       "month": 10,
+       "z_med": 1.502,
+       "n_fields": 28
+      },
+      {
+       "month": 11,
+       "z_med": 1.666,
+       "n_fields": 19
+      },
+      {
+       "month": 12,
+       "z_med": 1.616,
+       "n_fields": 4
+      }
+     ]
+    },
+    {
+     "type": "energy",
+     "type_ru": "энергетика",
+     "n_fields": 18,
+     "months": [
+      {
+       "month": 1,
+       "z_med": 2.851,
+       "n_fields": 17
+      },
+      {
+       "month": 2,
+       "z_med": 3.327,
+       "n_fields": 18
+      },
+      {
+       "month": 3,
+       "z_med": 2.792,
+       "n_fields": 18
+      },
+      {
+       "month": 4,
+       "z_med": 1.274,
+       "n_fields": 18
+      },
+      {
+       "month": 5,
+       "z_med": 1.101,
+       "n_fields": 18
+      },
+      {
+       "month": 6,
+       "z_med": 1.087,
+       "n_fields": 18
+      },
+      {
+       "month": 7,
+       "z_med": 1.27,
+       "n_fields": 18
+      },
+      {
+       "month": 8,
+       "z_med": 1.327,
+       "n_fields": 18
+      },
+      {
+       "month": 9,
+       "z_med": 1.111,
+       "n_fields": 18
+      },
+      {
+       "month": 10,
+       "z_med": 1.196,
+       "n_fields": 18
+      },
+      {
+       "month": 11,
+       "z_med": 1.322,
+       "n_fields": 17
+      },
+      {
+       "month": 12,
+       "z_med": 1.973,
+       "n_fields": 8
+      }
+     ]
+    },
+    {
+     "type": "city",
+     "type_ru": "город",
+     "n_fields": 11,
+     "months": [
+      {
+       "month": 1,
+       "z_med": 1.975,
+       "n_fields": 7
+      },
+      {
+       "month": 2,
+       "z_med": 2.62,
+       "n_fields": 11
+      },
+      {
+       "month": 3,
+       "z_med": 2.539,
+       "n_fields": 11
+      },
+      {
+       "month": 4,
+       "z_med": 1.013,
+       "n_fields": 11
+      },
+      {
+       "month": 5,
+       "z_med": 0.9,
+       "n_fields": 11
+      },
+      {
+       "month": 6,
+       "z_med": 0.569,
+       "n_fields": 11
+      },
+      {
+       "month": 7,
+       "z_med": 0.539,
+       "n_fields": 11
+      },
+      {
+       "month": 8,
+       "z_med": 0.522,
+       "n_fields": 11
+      },
+      {
+       "month": 9,
+       "z_med": 0.711,
+       "n_fields": 11
+      },
+      {
+       "month": 10,
+       "z_med": 0.892,
+       "n_fields": 11
+      },
+      {
+       "month": 11,
+       "z_med": 1.217,
+       "n_fields": 9
+      },
+      {
+       "month": 12,
+       "z_med": 1.29,
+       "n_fields": 3
+      }
+     ]
+    },
+    {
+     "type": "metallurgy",
+     "type_ru": "металлургия",
+     "n_fields": 1,
+     "months": [
+      {
+       "month": 1,
+       "z_med": 2.512,
+       "n_fields": 1
+      },
+      {
+       "month": 2,
+       "z_med": 1.558,
+       "n_fields": 1
+      },
+      {
+       "month": 3,
+       "z_med": 2.488,
+       "n_fields": 1
+      },
+      {
+       "month": 4,
+       "z_med": 2.565,
+       "n_fields": 1
+      },
+      {
+       "month": 5,
+       "z_med": 1.819,
+       "n_fields": 1
+      },
+      {
+       "month": 6,
+       "z_med": 1.57,
+       "n_fields": 1
+      },
+      {
+       "month": 7,
+       "z_med": 1.326,
+       "n_fields": 1
+      },
+      {
+       "month": 8,
+       "z_med": 1.159,
+       "n_fields": 1
+      },
+      {
+       "month": 9,
+       "z_med": 1.327,
+       "n_fields": 1
+      },
+      {
+       "month": 10,
+       "z_med": 1.606,
+       "n_fields": 1
+      },
+      {
+       "month": 11,
+       "z_med": 0.764,
+       "n_fields": 1
+      },
+      {
+       "month": 12,
+       "z_med": null,
+       "n_fields": 0
+      }
+     ]
+    }
+   ],
+   "named_peaks": [
+    {
+     "id": "NO2-F002",
+     "name": "Экибастуз",
+     "max_month": 3,
+     "max_z_med": 4.661,
+     "max_years": 7,
+     "min_month": 11,
+     "min_z_med": 2.064
+    },
+    {
+     "id": "NO2-F003",
+     "name": "Рефтинская ГРЭС",
+     "max_month": 3,
+     "max_z_med": 4.152,
+     "max_years": 5,
+     "min_month": 11,
+     "min_z_med": 1.951
+    },
+    {
+     "id": "NO2-F004",
+     "name": "Челябинск",
+     "max_month": 2,
+     "max_z_med": 3.793,
+     "max_years": 4,
+     "min_month": 11,
+     "min_z_med": 2.334
+    },
+    {
+     "id": "NO2-F006",
+     "name": "Новосибирск",
+     "max_month": 3,
+     "max_z_med": 6.577,
+     "max_years": 5,
+     "min_month": 11,
+     "min_z_med": 2.425
+    },
+    {
+     "id": "NO2-F008",
+     "name": "Омск",
+     "max_month": 3,
+     "max_z_med": 6.126,
+     "max_years": 7,
+     "min_month": 11,
+     "min_z_med": 2.13
+    },
+    {
+     "id": "NO2-F009",
+     "name": "Сургут",
+     "max_month": 3,
+     "max_z_med": 3.822,
+     "max_years": 5,
+     "min_month": 10,
+     "min_z_med": 1.722
+    },
+    {
+     "id": "NO2-F012",
+     "name": "Красноярск",
+     "max_month": 2,
+     "max_z_med": 6.399,
+     "max_years": 4,
+     "min_month": 7,
+     "min_z_med": 2.31
+    },
+    {
+     "id": "NO2-F014",
+     "name": "Новый Уренгой",
+     "max_month": 3,
+     "max_z_med": 3.468,
+     "max_years": 5,
+     "min_month": 10,
+     "min_z_med": 1.102
+    },
+    {
+     "id": "NO2-F015",
+     "name": "Ачинск",
+     "max_month": 5,
+     "max_z_med": 3.268,
+     "max_years": 7,
+     "min_month": 11,
+     "min_z_med": 1.666
+    },
+    {
+     "id": "NO2-F017",
+     "name": "Тюмень",
+     "max_month": 3,
+     "max_z_med": 4.434,
+     "max_years": 5,
+     "min_month": 11,
+     "min_z_med": 1.314
+    },
+    {
+     "id": "NO2-F020",
+     "name": "Барнаул",
+     "max_month": 3,
+     "max_z_med": 4.544,
+     "max_years": 6,
+     "min_month": 7,
+     "min_z_med": 2.315
+    },
+    {
+     "id": "NO2-F022",
+     "name": "Нижневартовск",
+     "max_month": 3,
+     "max_z_med": 3.166,
+     "max_years": 5,
+     "min_month": 7,
+     "min_z_med": 0.981
+    },
+    {
+     "id": "NO2-F043",
+     "name": "viirs_0011",
+     "max_month": 4,
+     "max_z_med": 4.372,
+     "max_years": 4,
+     "min_month": 6,
+     "min_z_med": 0.248
+    }
+   ],
+   "season_by_year": {
+    "2019": {
+     "n_observed": 890,
+     "n_active": 323,
+     "active_share": 0.363,
+     "bg_mad_median": 1.223,
+     "exc_median": 1.486
+    },
+    "2020": {
+     "n_observed": 894,
+     "n_active": 288,
+     "active_share": 0.322,
+     "bg_mad_median": 1.205,
+     "exc_median": 1.478
+    },
+    "2021": {
+     "n_observed": 890,
+     "n_active": 337,
+     "active_share": 0.379,
+     "bg_mad_median": 1.376,
+     "exc_median": 2.116
+    },
+    "2022": {
+     "n_observed": 892,
+     "n_active": 342,
+     "active_share": 0.383,
+     "bg_mad_median": 1.301,
+     "exc_median": 1.828
+    },
+    "2023": {
+     "n_observed": 897,
+     "n_active": 368,
+     "active_share": 0.41,
+     "bg_mad_median": 1.28,
+     "exc_median": 1.905
+    },
+    "2024": {
+     "n_observed": 906,
+     "n_active": 365,
+     "active_share": 0.403,
+     "bg_mad_median": 1.221,
+     "exc_median": 1.872
+    },
+    "2025": {
+     "n_observed": 906,
+     "n_active": 364,
+     "active_share": 0.402,
+     "bg_mad_median": 1.184,
+     "exc_median": 1.855
+    }
+   },
+   "version_steps": {
+    "changes": 14,
+    "steps_done": 11,
+    "step_min": 0.857,
+    "step_max": 1.316,
+    "null_n": 14,
+    "null_p5_p50_p95": [
+     0.789,
+     0.992,
+     1.423
+    ],
+    "outside": [],
+    "steps": [
+     {
+      "from": "1.2.2",
+      "to": "1.3.0",
+      "date": "2019-03-20",
+      "step": 1.316,
+      "months_before": 1,
+      "months_after": 3
+     },
+     {
+      "from": "1.3.0",
+      "to": "1.3.1",
+      "date": "2019-04-23",
+      "step": 1.307,
+      "months_before": 2,
+      "months_after": 3
+     },
+     {
+      "from": "1.3.1",
+      "to": "1.3.2",
+      "date": "2019-06-26",
+      "step": 1.138,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "1.3.2",
+      "to": "1.4.0",
+      "date": "2020-11-29",
+      "step": 1.118,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "1.4.0",
+      "to": "2.2.0",
+      "date": "2021-07-01",
+      "step": 1.084,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "2.2.0",
+      "to": "2.3.1",
+      "date": "2021-11-14",
+      "step": 0.95,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "2.3.1",
+      "to": "2.4.0",
+      "date": "2022-07-17",
+      "step": 0.857,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "2.4.0",
+      "to": "2.5.0",
+      "date": "2023-03-12",
+      "step": 1.048,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "2.5.0",
+      "to": "2.6.0",
+      "date": "2023-11-26",
+      "step": 0.885,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "2.6.0",
+      "to": "2.7.1",
+      "date": "2024-09-08",
+      "step": 1.0,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "2.7.1",
+      "to": "2.8.0",
+      "date": "2024-11-16",
+      "step": 1.0,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "2.8.0",
+      "to": "02.09.01",
+      "date": "2025-11-22",
+      "step": null,
+      "months_before": 3,
+      "months_after": 0
+     },
+     {
+      "from": "02.09.01",
+      "to": "03.00.DV",
+      "date": "2025-12-21",
+      "step": null,
+      "months_before": 3,
+      "months_after": 0
+     },
+     {
+      "from": "03.00.DV",
+      "to": "02.09.01",
+      "date": "2025-12-21",
+      "step": null,
+      "months_before": 3,
+      "months_after": 0
+     }
+    ]
+   },
+   "version_steps_all_fields": {
+    "changes": 14,
+    "steps_done": 11,
+    "step_min": 0.862,
+    "step_max": 1.82,
+    "null_n": 22,
+    "null_p5_p50_p95": [
+     0.857,
+     0.984,
+     1.065
+    ],
+    "outside": [
+     {
+      "from": "1.3.0",
+      "to": "1.3.1",
+      "date": "2019-04-23",
+      "step": 1.103
+     },
+     {
+      "from": "1.3.2",
+      "to": "1.4.0",
+      "date": "2020-11-29",
+      "step": 1.185
+     },
+     {
+      "from": "2.5.0",
+      "to": "2.6.0",
+      "date": "2023-11-26",
+      "step": 1.82
+     }
+    ]
+   },
+   "appear_disappear": {
+    "appeared": {
+     "n": 18,
+     "main": 6,
+     "depends_on_2025": 0
+    },
+    "disappeared": {
+     "n": 2,
+     "main": 0,
+     "depends_on_2025": 0
+    }
+   }
+  },
+  "SO2": {
+   "fields": 111,
+   "fields_all": 297,
+   "subcores": 2,
+   "fields_by_centroid": 109,
+   "cells_by_centroid": 1119,
+   "added_by_area_rule": [
+    {
+     "id": "SO2-F142",
+     "name": "60.83E 58.25N",
+     "cells": 6,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 0.3739,
+     "share_land": 0.3739,
+     "flags": []
+    },
+    {
+     "id": "SO2-F183",
+     "name": "61.34E 58.00N",
+     "cells": 5,
+     "tier": "candidate",
+     "type": "unattributed",
+     "share": 0.4289,
+     "share_land": 0.4289,
+     "flags": []
+    }
+   ],
+   "dropped_by_area_rule": [],
+   "added_confidence": {
+    "probable": 2
+   },
+   "added_tier": {
+    "candidate": 2
+   },
+   "added_flags_any": 0,
+   "cells": 1130,
+   "cells_all": 8316,
+   "area_km2": 8543.3,
+   "tier": {
+    "catalogue": 25,
+    "candidate": 86
+   },
+   "confidence": {
+    "confident": 87,
+    "probable": 24
+   },
+   "type": {
+    "energy": 10,
+    "mixed": 9,
+    "city": 3,
+    "unattributed": 83,
+    "metallurgy": 4,
+    "flare": 2
+   },
+   "basis": {
+    "inside_polygon": 4,
+    "urban_overlap": 3,
+    "none": 83,
+    "within_15km_of_peak": 12,
+    "adjacent_field": 9
+   },
+   "flags_any": 22,
+   "flags": {
+    "regional_bias": 18,
+    "water_ice": 3,
+    "high_sza": 2
+   },
+   "years_active_7": 29,
+   "years_active_7_main": 17,
+   "active_by_year": {
+    "2019": 95,
+    "2020": 88,
+    "2021": 80,
+    "2022": 88,
+    "2023": 92,
+    "2024": 85,
+    "2025": 82
+   },
+   "two_years": 1,
+   "two_years_with_2025": 0,
+   "object_attribution": 19,
+   "city_by_basis": {
+    "urban_overlap": 3
+   },
+   "largest": [
+    {
+     "id": "SO2-F004",
+     "name": "Экибастуз",
+     "cells": 267,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "energy",
+     "n_years_active": 7,
+     "n_subcores": 2
+    },
+    {
+     "id": "SO2-F009",
+     "name": "Павлодар-Аксу",
+     "cells": 92,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F013",
+     "name": "застройка 75.31E 53.54N",
+     "cells": 45,
+     "tier": "catalogue",
+     "confidence": "probable",
+     "type": "city",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F017",
+     "name": "Челябинск",
+     "cells": 39,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "mixed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F021",
+     "name": "75.48E 53.81N",
+     "cells": 34,
+     "tier": "catalogue",
+     "confidence": "probable",
+     "type": "unattributed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F027",
+     "name": "Ачинск",
+     "cells": 23,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "metallurgy",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F032",
+     "name": "90.38E 56.70N",
+     "cells": 20,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "unattributed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F035",
+     "name": "75.77E 53.61N",
+     "cells": 17,
+     "tier": "catalogue",
+     "confidence": "probable",
+     "type": "unattributed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F044",
+     "name": "92.38E 56.77N",
+     "cells": 13,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "unattributed",
+     "n_years_active": 7,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F045",
+     "name": "90.75E 56.70N",
+     "cells": 13,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "unattributed",
+     "n_years_active": 6,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F047",
+     "name": "Омск",
+     "cells": 12,
+     "tier": "catalogue",
+     "confidence": "confident",
+     "type": "energy",
+     "n_years_active": 6,
+     "n_subcores": 1
+    },
+    {
+     "id": "SO2-F051",
+     "name": "Норильск (смежное поле)",
+     "cells": 11,
+     "tier": "catalogue",
+     "confidence": "probable",
+     "type": "mixed",
+     "n_years_active": 4,
+     "n_subcores": 1
+    }
+   ],
+   "series": {
+    "records": 9324,
+    "observed": 4687,
+    "gap_coverage": 1281,
+    "gap_outside_illumination": 3356,
+    "observed_months_median": 43
+   },
+   "type_cycle": [
+    {
+     "type": "unattributed",
+     "type_ru": "неатрибутирован",
+     "n_fields": 83,
+     "months": [
+      {
+       "month": 1,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 2,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 3,
+       "z_med": 0.619,
+       "n_fields": 3
+      },
+      {
+       "month": 4,
+       "z_med": 0.41,
+       "n_fields": 59
+      },
+      {
+       "month": 5,
+       "z_med": 0.397,
+       "n_fields": 81
+      },
+      {
+       "month": 6,
+       "z_med": 0.391,
+       "n_fields": 83
+      },
+      {
+       "month": 7,
+       "z_med": 0.447,
+       "n_fields": 83
+      },
+      {
+       "month": 8,
+       "z_med": 0.44,
+       "n_fields": 83
+      },
+      {
+       "month": 9,
+       "z_med": 0.488,
+       "n_fields": 81
+      },
+      {
+       "month": 10,
+       "z_med": 0.677,
+       "n_fields": 32
+      },
+      {
+       "month": 11,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 12,
+       "z_med": null,
+       "n_fields": 0
+      }
+     ]
+    },
+    {
+     "type": "energy",
+     "type_ru": "энергетика",
+     "n_fields": 10,
+     "months": [
+      {
+       "month": 1,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 2,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 3,
+       "z_med": 0.792,
+       "n_fields": 2
+      },
+      {
+       "month": 4,
+       "z_med": 0.534,
+       "n_fields": 10
+      },
+      {
+       "month": 5,
+       "z_med": 0.499,
+       "n_fields": 10
+      },
+      {
+       "month": 6,
+       "z_med": 0.605,
+       "n_fields": 10
+      },
+      {
+       "month": 7,
+       "z_med": 0.774,
+       "n_fields": 10
+      },
+      {
+       "month": 8,
+       "z_med": 0.461,
+       "n_fields": 10
+      },
+      {
+       "month": 9,
+       "z_med": 0.769,
+       "n_fields": 10
+      },
+      {
+       "month": 10,
+       "z_med": 0.814,
+       "n_fields": 7
+      },
+      {
+       "month": 11,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 12,
+       "z_med": null,
+       "n_fields": 0
+      }
+     ]
+    },
+    {
+     "type": "mixed",
+     "type_ru": "смешанный",
+     "n_fields": 9,
+     "months": [
+      {
+       "month": 1,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 2,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 3,
+       "z_med": 0.559,
+       "n_fields": 3
+      },
+      {
+       "month": 4,
+       "z_med": 0.587,
+       "n_fields": 8
+      },
+      {
+       "month": 5,
+       "z_med": 0.488,
+       "n_fields": 8
+      },
+      {
+       "month": 6,
+       "z_med": 0.602,
+       "n_fields": 9
+      },
+      {
+       "month": 7,
+       "z_med": 0.472,
+       "n_fields": 9
+      },
+      {
+       "month": 8,
+       "z_med": 0.744,
+       "n_fields": 9
+      },
+      {
+       "month": 9,
+       "z_med": 0.77,
+       "n_fields": 8
+      },
+      {
+       "month": 10,
+       "z_med": 0.405,
+       "n_fields": 5
+      },
+      {
+       "month": 11,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 12,
+       "z_med": null,
+       "n_fields": 0
+      }
+     ]
+    },
+    {
+     "type": "metallurgy",
+     "type_ru": "металлургия",
+     "n_fields": 4,
+     "months": [
+      {
+       "month": 1,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 2,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 3,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 4,
+       "z_med": 0.163,
+       "n_fields": 4
+      },
+      {
+       "month": 5,
+       "z_med": 0.552,
+       "n_fields": 4
+      },
+      {
+       "month": 6,
+       "z_med": 0.319,
+       "n_fields": 4
+      },
+      {
+       "month": 7,
+       "z_med": 0.715,
+       "n_fields": 4
+      },
+      {
+       "month": 8,
+       "z_med": 0.547,
+       "n_fields": 4
+      },
+      {
+       "month": 9,
+       "z_med": 1.024,
+       "n_fields": 4
+      },
+      {
+       "month": 10,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 11,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 12,
+       "z_med": null,
+       "n_fields": 0
+      }
+     ]
+    },
+    {
+     "type": "city",
+     "type_ru": "город",
+     "n_fields": 3,
+     "months": [
+      {
+       "month": 1,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 2,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 3,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 4,
+       "z_med": 0.259,
+       "n_fields": 3
+      },
+      {
+       "month": 5,
+       "z_med": 0.235,
+       "n_fields": 3
+      },
+      {
+       "month": 6,
+       "z_med": 0.606,
+       "n_fields": 3
+      },
+      {
+       "month": 7,
+       "z_med": 0.734,
+       "n_fields": 3
+      },
+      {
+       "month": 8,
+       "z_med": 0.412,
+       "n_fields": 3
+      },
+      {
+       "month": 9,
+       "z_med": 0.554,
+       "n_fields": 3
+      },
+      {
+       "month": 10,
+       "z_med": 0.417,
+       "n_fields": 3
+      },
+      {
+       "month": 11,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 12,
+       "z_med": null,
+       "n_fields": 0
+      }
+     ]
+    },
+    {
+     "type": "flare",
+     "type_ru": "факельный узел",
+     "n_fields": 2,
+     "months": [
+      {
+       "month": 1,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 2,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 3,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 4,
+       "z_med": 0.894,
+       "n_fields": 1
+      },
+      {
+       "month": 5,
+       "z_med": 0.393,
+       "n_fields": 2
+      },
+      {
+       "month": 6,
+       "z_med": 0.642,
+       "n_fields": 2
+      },
+      {
+       "month": 7,
+       "z_med": 0.459,
+       "n_fields": 2
+      },
+      {
+       "month": 8,
+       "z_med": 0.666,
+       "n_fields": 2
+      },
+      {
+       "month": 9,
+       "z_med": 0.943,
+       "n_fields": 2
+      },
+      {
+       "month": 10,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 11,
+       "z_med": null,
+       "n_fields": 0
+      },
+      {
+       "month": 12,
+       "z_med": null,
+       "n_fields": 0
+      }
+     ]
+    }
+   ],
+   "so2_types_ge6": {
+    "types": [
+     "unattributed",
+     "energy",
+     "mixed"
+    ],
+    "z_med_min": 0.391,
+    "z_med_max": 0.814,
+    "months_with_data": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "named_peaks": [
+    {
+     "id": "SO2-F004",
+     "name": "Экибастуз",
+     "max_month": 9,
+     "max_z_med": 1.032,
+     "max_years": 7,
+     "min_month": 6,
+     "min_z_med": 0.639
+    },
+    {
+     "id": "SO2-F009",
+     "name": "Павлодар-Аксу",
+     "max_month": 6,
+     "max_z_med": 1.221,
+     "max_years": 7,
+     "min_month": 10,
+     "min_z_med": 0.405
+    },
+    {
+     "id": "SO2-F017",
+     "name": "Челябинск",
+     "max_month": 9,
+     "max_z_med": 0.736,
+     "max_years": 7,
+     "min_month": 7,
+     "min_z_med": 0.399
+    },
+    {
+     "id": "SO2-F027",
+     "name": "Ачинск",
+     "max_month": 9,
+     "max_z_med": 0.994,
+     "max_years": 7,
+     "min_month": 5,
+     "min_z_med": 0.239
+    }
+   ],
+   "season_by_year": {
+    "2019": {
+     "n_observed": 510,
+     "n_active": 286,
+     "active_share": 0.561,
+     "bg_mad_median": 56.545,
+     "exc_median": 53.844
+    },
+    "2020": {
+     "n_observed": 547,
+     "n_active": 268,
+     "active_share": 0.49,
+     "bg_mad_median": 53.031,
+     "exc_median": 29.809
+    },
+    "2021": {
+     "n_observed": 516,
+     "n_active": 255,
+     "active_share": 0.494,
+     "bg_mad_median": 59.994,
+     "exc_median": 39.194
+    },
+    "2022": {
+     "n_observed": 520,
+     "n_active": 268,
+     "active_share": 0.515,
+     "bg_mad_median": 62.916,
+     "exc_median": 43.865
+    },
+    "2023": {
+     "n_observed": 518,
+     "n_active": 258,
+     "active_share": 0.498,
+     "bg_mad_median": 65.099,
+     "exc_median": 46.227
+    },
+    "2024": {
+     "n_observed": 520,
+     "n_active": 279,
+     "active_share": 0.537,
+     "bg_mad_median": 73.933,
+     "exc_median": 53.589
+    },
+    "2025": {
+     "n_observed": 537,
+     "n_active": 255,
+     "active_share": 0.475,
+     "bg_mad_median": 37.092,
+     "exc_median": 21.391
+    }
+   },
+   "version_steps": {
+    "changes": 13,
+    "steps_done": 10,
+    "step_min": 0.565,
+    "step_max": 1.087,
+    "null_n": 2,
+    "null_p5_p50_p95": [
+     0.834,
+     0.879,
+     0.925
+    ],
+    "outside": [
+     {
+      "from": "01.01.07",
+      "to": "01.01.08",
+      "date": "2020-03-07",
+      "step": 0.993
+     },
+     {
+      "from": "01.01.08",
+      "to": "02.01.03",
+      "date": "2020-07-13",
+      "step": 1.03
+     },
+     {
+      "from": "02.01.03",
+      "to": "02.01.04",
+      "date": "2020-11-29",
+      "step": 1.087
+     },
+     {
+      "from": "02.02.01",
+      "to": "02.03.00",
+      "date": "2022-03-06",
+      "step": 1.017
+     },
+     {
+      "from": "02.04.01",
+      "to": "02.05.00",
+      "date": "2023-07-16",
+      "step": 1.085
+     },
+     {
+      "from": "02.05.00",
+      "to": "02.06.01",
+      "date": "2023-11-26",
+      "step": 1.072
+     },
+     {
+      "from": "02.06.01",
+      "to": "02.07.00",
+      "date": "2024-11-16",
+      "step": 0.565
+     },
+     {
+      "from": "02.07.00",
+      "to": "02.07.01",
+      "date": "2025-03-16",
+      "step": 0.565
+     }
+    ],
+    "steps": [
+     {
+      "from": "01.01.05",
+      "to": "01.01.06",
+      "date": "2019-03-28",
+      "step": null,
+      "months_before": 0,
+      "months_after": 3
+     },
+     {
+      "from": "01.01.06",
+      "to": "01.01.07",
+      "date": "2019-04-23",
+      "step": null,
+      "months_before": 0,
+      "months_after": 3
+     },
+     {
+      "from": "01.01.07",
+      "to": "01.01.08",
+      "date": "2020-03-07",
+      "step": 0.993,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "01.01.08",
+      "to": "02.01.03",
+      "date": "2020-07-13",
+      "step": 1.03,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.01.03",
+      "to": "02.01.04",
+      "date": "2020-11-29",
+      "step": 1.087,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.01.04",
+      "to": "02.02.01",
+      "date": "2021-07-01",
+      "step": 0.873,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.02.01",
+      "to": "02.03.00",
+      "date": "2022-03-06",
+      "step": 1.017,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.03.00",
+      "to": "02.04.01",
+      "date": "2022-07-17",
+      "step": 0.913,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.04.01",
+      "to": "02.05.00",
+      "date": "2023-07-16",
+      "step": 1.085,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.05.00",
+      "to": "02.06.01",
+      "date": "2023-11-26",
+      "step": 1.072,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.06.01",
+      "to": "02.07.00",
+      "date": "2024-11-16",
+      "step": 0.565,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.07.00",
+      "to": "02.07.01",
+      "date": "2025-03-16",
+      "step": 0.565,
+      "months_before": 3,
+      "months_after": 3
+     },
+     {
+      "from": "02.07.01",
+      "to": "02.08.00",
+      "date": "2025-11-22",
+      "step": null,
+      "months_before": 3,
+      "months_after": 0
+     }
+    ]
+   },
+   "version_steps_all_fields": {
+    "changes": 13,
+    "steps_done": 10,
+    "step_min": 0.486,
+    "step_max": 1.283,
+    "null_n": 3,
+    "null_p5_p50_p95": [
+     0.976,
+     1.031,
+     1.119
+    ],
+    "outside": [
+     {
+      "from": "01.01.08",
+      "to": "02.01.03",
+      "date": "2020-07-13",
+      "step": 1.283
+     },
+     {
+      "from": "02.01.03",
+      "to": "02.01.04",
+      "date": "2020-11-29",
+      "step": 1.15
+     },
+     {
+      "from": "02.01.04",
+      "to": "02.02.01",
+      "date": "2021-07-01",
+      "step": 0.905
+     },
+     {
+      "from": "02.02.01",
+      "to": "02.03.00",
+      "date": "2022-03-06",
+      "step": 0.924
+     },
+     {
+      "from": "02.03.00",
+      "to": "02.04.01",
+      "date": "2022-07-17",
+      "step": 0.919
+     },
+     {
+      "from": "02.06.01",
+      "to": "02.07.00",
+      "date": "2024-11-16",
+      "step": 0.486
+     },
+     {
+      "from": "02.07.00",
+      "to": "02.07.01",
+      "date": "2025-03-16",
+      "step": 0.486
+     }
+    ]
+   },
+   "appear_disappear": {
+    "appeared": {
+     "n": 3,
+     "main": 0,
+     "depends_on_2025": 0
+    },
+    "disappeared": {
+     "n": 4,
+     "main": 0,
+     "depends_on_2025": 4
+    }
+   }
+  }
+ },
+ "pairs": {
+  "radius_km": 25.0,
+  "NO2": {
+   "inside_total": 151,
+   "inside_matched": 23,
+   "by_type": {
+    "city": {
+     "total": 11,
+     "matched": 1
+    },
+    "energy": {
+     "total": 18,
+     "matched": 4
+    },
+    "flare": {
+     "total": 30,
+     "matched": 1
+    },
+    "metallurgy": {
+     "total": 1,
+     "matched": 0
+    },
+    "mixed": {
+     "total": 28,
+     "matched": 13
+    },
+    "unattributed": {
+     "total": 63,
+     "matched": 4
+    }
+   },
+   "pairs_by_partner_position": {
+    "inside_region": 68,
+    "buffer": 30
+   },
+   "matched_with_all_partners_inside": 15,
+   "shifted_rate_inside": {
+    "n_shifts": 200,
+    "median": 0.04950495049504951,
+    "p05": 0.015866766654168227,
+    "p95": 0.08001785714285714
+   }
+  },
+  "SO2": {
+   "inside_total": 111,
+   "inside_matched": 61,
+   "by_type": {
+    "city": {
+     "total": 3,
+     "matched": 2
+    },
+    "energy": {
+     "total": 10,
+     "matched": 10
+    },
+    "flare": {
+     "total": 2,
+     "matched": 2
+    },
+    "metallurgy": {
+     "total": 4,
+     "matched": 4
+    },
+    "mixed": {
+     "total": 9,
+     "matched": 8
+    },
+    "unattributed": {
+     "total": 83,
+     "matched": 35
+    }
+   },
+   "pairs_by_partner_position": {
+    "inside_region": 68
+   },
+   "matched_with_all_partners_inside": 61,
+   "shifted_rate_inside": {
+    "n_shifts": 200,
+    "median": 0.12195121951219512,
+    "p05": 0.04279761904761905,
+    "p95": 0.2787990421808804
+   }
+  },
+  "polygon_pairs_peak_gt_50km": {
+   "all": 41,
+   "polygon_pairs_all": 140,
+   "both_inside": 13,
+   "polygon_pairs_both_inside": 59
+  }
+ },
+ "named_pairs": [
+  {
+   "id": "NO2-F002",
+   "label": "Экибастуз и Павлодар, слитое поле",
+   "partners": [
+    {
+     "id": "SO2-F004",
+     "name": "Экибастуз",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F009",
+     "name": "Павлодар-Аксу",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F050",
+     "name": "76.15E 51.61N",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F072",
+     "name": "Экибастуз (смежное поле)",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F088",
+     "name": "Экибастуз (смежное поле)",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F109",
+     "name": "75.18E 51.17N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F119",
+     "name": "Павлодар-Аксу (смежное поле)",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F160",
+     "name": "75.99E 52.03N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F186",
+     "name": "Экибастуз (смежное поле)",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F208",
+     "name": "76.40E 51.69N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F226",
+     "name": "75.82E 51.47N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F227",
+     "name": "75.87E 51.41N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F229",
+     "name": "75.76E 51.55N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F245",
+     "name": "75.40E 51.42N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F260",
+     "name": "74.85E 51.81N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F279",
+     "name": "Павлодар-Аксу (смежное поле)",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F294",
+     "name": "76.47E 51.90N",
+     "position": "inside_region",
+     "tier": "candidate"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F003",
+   "label": "Рефтинская ГРЭС и Екатеринбург, слитое поле",
+   "partners": [
+    {
+     "id": "SO2-F007",
+     "name": "Рефтинская ГРЭС",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F019",
+     "name": "Рефтинская ГРЭС (смежное поле)",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F028",
+     "name": "61.45E 57.76N",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F059",
+     "name": "61.04E 57.23N",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F081",
+     "name": "61.12E 56.94N",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F083",
+     "name": "60.63E 57.14N",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F091",
+     "name": "Рефтинская ГРЭС (смежное поле)",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F108",
+     "name": "Рефтинская ГРЭС (смежное поле)",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F111",
+     "name": "61.61E 57.49N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F118",
+     "name": "Рефтинская ГРЭС (смежное поле)",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F122",
+     "name": "Екатеринбург",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F145",
+     "name": "61.27E 57.53N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F152",
+     "name": "61.14E 56.83N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F165",
+     "name": "Екатеринбург",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F182",
+     "name": "viirs_0220",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F250",
+     "name": "62.41E 56.95N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F253",
+     "name": "Рефтинская ГРЭС (смежное поле)",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F295",
+     "name": "Екатеринбург",
+     "position": "buffer",
+     "tier": "candidate"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F004",
+   "label": "Челябинск",
+   "partners": [
+    {
+     "id": "SO2-F017",
+     "name": "Челябинск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F131",
+     "name": "61.71E 54.62N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F155",
+     "name": "61.95E 55.50N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F158",
+     "name": "61.64E 55.46N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F163",
+     "name": "Челябинск (смежное поле)",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F218",
+     "name": "61.33E 55.55N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F223",
+     "name": "61.17E 55.37N",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F234",
+     "name": "61.47E 54.62N",
+     "position": "inside_region",
+     "tier": "candidate"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F006",
+   "label": "Новосибирск",
+   "partners": [
+    {
+     "id": "SO2-F086",
+     "name": "Новосибирск",
+     "position": "buffer",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F103",
+     "name": "Новосибирск",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F133",
+     "name": "82.44E 55.29N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F173",
+     "name": "82.59E 55.30N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F205",
+     "name": "83.23E 55.30N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F211",
+     "name": "83.11E 55.47N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F224",
+     "name": "82.74E 55.49N",
+     "position": "inside_region",
+     "tier": "candidate"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F008",
+   "label": "Омск",
+   "partners": [
+    {
+     "id": "SO2-F047",
+     "name": "Омск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F055",
+     "name": "Омск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F066",
+     "name": "Омск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F076",
+     "name": "Омск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F077",
+     "name": "Омск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F143",
+     "name": "73.64E 54.70N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F151",
+     "name": "72.77E 55.21N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F244",
+     "name": "73.85E 55.14N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F246",
+     "name": "73.64E 55.45N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F257",
+     "name": "Омск",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F268",
+     "name": "Омск (смежное поле)",
+     "position": "inside_region",
+     "tier": "candidate"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F009",
+   "label": "Сургут",
+   "partners": [
+    {
+     "id": "SO2-F115",
+     "name": "73.61E 60.92N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F261",
+     "name": "viirs_0310",
+     "position": "inside_region",
+     "tier": "candidate"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F012",
+   "label": "Красноярск",
+   "partners": []
+  },
+  {
+   "id": "NO2-F014",
+   "label": "Новый Уренгой",
+   "partners": []
+  },
+  {
+   "id": "NO2-F015",
+   "label": "Ачинск",
+   "partners": [
+    {
+     "id": "SO2-F027",
+     "name": "Ачинск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F032",
+     "name": "90.38E 56.70N",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F045",
+     "name": "90.75E 56.70N",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F065",
+     "name": "90.53E 56.56N",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F092",
+     "name": "90.08E 56.54N",
+     "position": "inside_region",
+     "tier": "catalogue"
+    },
+    {
+     "id": "SO2-F107",
+     "name": "91.00E 56.64N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F110",
+     "name": "Ачинск (смежное поле)",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F184",
+     "name": "Ачинск",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F185",
+     "name": "90.15E 56.69N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F248",
+     "name": "90.88E 56.37N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F249",
+     "name": "Ачинск",
+     "position": "buffer",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F259",
+     "name": "90.30E 56.49N",
+     "position": "inside_region",
+     "tier": "candidate"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F017",
+   "label": "Тюмень",
+   "partners": [
+    {
+     "id": "SO2-F094",
+     "name": "65.58E 57.78N",
+     "position": "inside_region",
+     "tier": "catalogue"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F020",
+   "label": "Барнаул",
+   "partners": [
+    {
+     "id": "SO2-F127",
+     "name": "Барнаул",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F194",
+     "name": "83.96E 53.65N",
+     "position": "inside_region",
+     "tier": "candidate"
+    },
+    {
+     "id": "SO2-F197",
+     "name": "Барнаул",
+     "position": "inside_region",
+     "tier": "candidate"
+    }
+   ]
+  },
+  {
+   "id": "NO2-F022",
+   "label": "Нижневартовск",
+   "partners": []
+  },
+  {
+   "id": "NO2-F043",
+   "label": "Сабетта (факельный узел viirs_0011)",
+   "partners": []
+  },
+  {
+   "id": "SO2-F004",
+   "label": "Экибастуз",
+   "partners": [
+    {
+     "id": "NO2-F002",
+     "name": "Экибастуз",
+     "position": "inside_region",
+     "tier": "catalogue"
+    }
+   ]
+  },
+  {
+   "id": "SO2-F009",
+   "label": "Павлодар-Аксу",
+   "partners": [
+    {
+     "id": "NO2-F002",
+     "name": "Экибастуз",
+     "position": "inside_region",
+     "tier": "catalogue"
+    }
+   ]
+  },
+  {
+   "id": "SO2-F017",
+   "label": "Челябинск",
+   "partners": [
+    {
+     "id": "NO2-F004",
+     "name": "Челябинск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    }
+   ]
+  },
+  {
+   "id": "SO2-F027",
+   "label": "Ачинск",
+   "partners": [
+    {
+     "id": "NO2-F015",
+     "name": "Ачинск",
+     "position": "inside_region",
+     "tier": "catalogue"
+    }
+   ]
+  }
+ ],
+ "border_fields": {
+  "NO2": {
+   "added_by_area_rule": [
+    {
+     "id": "NO2-F003",
+     "name": "Рефтинская ГРЭС",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 1985,
+     "tier": "catalogue",
+     "share_inside": 0.434,
+     "share_land": 0.434,
+     "peak_inside": false,
+     "centroid_km": 13.2
+    },
+    {
+     "id": "NO2-F006",
+     "name": "Новосибирск",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 1727,
+     "tier": "catalogue",
+     "share_inside": 0.626,
+     "share_land": 0.626,
+     "peak_inside": true,
+     "centroid_km": 12.6
+    },
+    {
+     "id": "NO2-F043",
+     "name": "viirs_0011",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 124,
+     "tier": "catalogue",
+     "share_inside": 1.0,
+     "share_land": 0.35,
+     "peak_inside": false,
+     "centroid_km": 5.8
+    },
+    {
+     "id": "NO2-F064",
+     "name": "Семей (смежное поле)",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 39,
+     "tier": "catalogue",
+     "share_inside": 0.436,
+     "share_land": 0.436,
+     "peak_inside": false,
+     "centroid_km": 0.3
+    },
+    {
+     "id": "NO2-F135",
+     "name": "viirs_0018",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 7,
+     "tier": "candidate",
+     "share_inside": 0.47,
+     "share_land": 0.47,
+     "peak_inside": false,
+     "centroid_km": 0.7
+    },
+    {
+     "id": "NO2-F153",
+     "name": "86.67E 56.00N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 6,
+     "tier": "candidate",
+     "share_inside": 0.335,
+     "share_land": 0.335,
+     "peak_inside": true,
+     "centroid_km": 1.0
+    },
+    {
+     "id": "NO2-F160",
+     "name": "72.87E 71.78N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 6,
+     "tier": "candidate",
+     "share_inside": 1.0,
+     "share_land": 0.0,
+     "peak_inside": false,
+     "centroid_km": 18.4
+    },
+    {
+     "id": "NO2-F189",
+     "name": "73.17E 72.12N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 5,
+     "tier": "candidate",
+     "share_inside": 1.0,
+     "share_land": 0.0,
+     "peak_inside": false,
+     "centroid_km": 16.0
+    },
+    {
+     "id": "NO2-F214",
+     "name": "87.58E 56.10N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 0.445,
+     "share_land": 0.445,
+     "peak_inside": true,
+     "centroid_km": 0.3
+    },
+    {
+     "id": "NO2-F226",
+     "name": "73.19E 71.85N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 1.0,
+     "share_land": 0.0,
+     "peak_inside": false,
+     "centroid_km": 12.3
+    },
+    {
+     "id": "NO2-F230",
+     "name": "viirs_0013 (смежное поле)",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 1.0,
+     "share_land": 0.0,
+     "peak_inside": false,
+     "centroid_km": 9.6
+    },
+    {
+     "id": "NO2-F231",
+     "name": "72.76E 71.62N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 1.0,
+     "share_land": 0.0,
+     "peak_inside": false,
+     "centroid_km": 17.9
+    },
+    {
+     "id": "NO2-F232",
+     "name": "72.58E 71.55N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 1.0,
+     "share_land": 0.0,
+     "peak_inside": false,
+     "centroid_km": 16.1
+    },
+    {
+     "id": "NO2-F236",
+     "name": "72.48E 66.72N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 1.0,
+     "share_land": 0.0,
+     "peak_inside": false,
+     "centroid_km": 13.3
+    }
+   ],
+   "outside_touching_plain": [
+    {
+     "id": "NO2-F155",
+     "name": "застройка, Kemerovskaya Oblast",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 6,
+     "tier": "candidate",
+     "share_inside": 0.063,
+     "share_land": 0.063,
+     "peak_inside": false,
+     "centroid_km": 5.2
+    },
+    {
+     "id": "NO2-F045",
+     "name": "Горно-Алтайск",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 100,
+     "tier": "catalogue",
+     "share_inside": 0.032,
+     "share_land": 0.032,
+     "peak_inside": false,
+     "centroid_km": 19.7
+    }
+   ],
+   "inside_crossing_boundary": [
+    {
+     "id": "NO2-F153",
+     "name": "86.67E 56.00N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 6,
+     "tier": "candidate",
+     "share_inside": 0.335,
+     "share_land": 0.335,
+     "peak_inside": true,
+     "centroid_km": 1.0
+    },
+    {
+     "id": "NO2-F003",
+     "name": "Рефтинская ГРЭС",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 1985,
+     "tier": "catalogue",
+     "share_inside": 0.434,
+     "share_land": 0.434,
+     "peak_inside": false,
+     "centroid_km": 13.2
+    },
+    {
+     "id": "NO2-F064",
+     "name": "Семей (смежное поле)",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 39,
+     "tier": "catalogue",
+     "share_inside": 0.436,
+     "share_land": 0.436,
+     "peak_inside": false,
+     "centroid_km": 0.3
+    },
+    {
+     "id": "NO2-F214",
+     "name": "87.58E 56.10N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 0.445,
+     "share_land": 0.445,
+     "peak_inside": true,
+     "centroid_km": 0.3
+    },
+    {
+     "id": "NO2-F116",
+     "name": "90.01E 61.63N",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 9,
+     "tier": "catalogue",
+     "share_inside": 0.456,
+     "share_land": 0.456,
+     "peak_inside": true,
+     "centroid_km": -0.2
+    },
+    {
+     "id": "NO2-F135",
+     "name": "viirs_0018",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 7,
+     "tier": "candidate",
+     "share_inside": 0.47,
+     "share_land": 0.47,
+     "peak_inside": false,
+     "centroid_km": 0.7
+    },
+    {
+     "id": "NO2-F129",
+     "name": "60.38E 60.60N",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 8,
+     "tier": "catalogue",
+     "share_inside": 0.571,
+     "share_land": 0.571,
+     "peak_inside": false,
+     "centroid_km": -0.3
+    },
+    {
+     "id": "NO2-F015",
+     "name": "Ачинск",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 943,
+     "tier": "catalogue",
+     "share_inside": 0.573,
+     "share_land": 0.573,
+     "peak_inside": true,
+     "centroid_km": -1.8
+    },
+    {
+     "id": "NO2-F198",
+     "name": "76.65E 51.38N",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 5,
+     "tier": "candidate",
+     "share_inside": 0.583,
+     "share_land": 0.583,
+     "peak_inside": true,
+     "centroid_km": -0.4
+    },
+    {
+     "id": "NO2-F188",
+     "name": "Рефтинская ГРЭС (смежное поле)",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 5,
+     "tier": "candidate",
+     "share_inside": 0.6,
+     "share_land": 0.6,
+     "peak_inside": true,
+     "centroid_km": -1.3
+    },
+    {
+     "id": "NO2-F006",
+     "name": "Новосибирск",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 1727,
+     "tier": "catalogue",
+     "share_inside": 0.626,
+     "share_land": 0.626,
+     "peak_inside": true,
+     "centroid_km": 12.6
+    },
+    {
+     "id": "NO2-F031",
+     "name": "Краснотурьинск, Богословский алюминиевый завод",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 229,
+     "tier": "catalogue",
+     "share_inside": 0.652,
+     "share_land": 0.652,
+     "peak_inside": false,
+     "centroid_km": -5.6
+    },
+    {
+     "id": "NO2-F012",
+     "name": "Красноярск",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 1057,
+     "tier": "catalogue",
+     "share_inside": 0.653,
+     "share_land": 0.653,
+     "peak_inside": true,
+     "centroid_km": -26.3
+    },
+    {
+     "id": "NO2-F002",
+     "name": "Экибастуз",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 2972,
+     "tier": "catalogue",
+     "share_inside": 0.74,
+     "share_land": 0.74,
+     "peak_inside": true,
+     "centroid_km": -35.2
+    },
+    {
+     "id": "NO2-F024",
+     "name": "Томск",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 422,
+     "tier": "catalogue",
+     "share_inside": 0.749,
+     "share_land": 0.749,
+     "peak_inside": true,
+     "centroid_km": -9.9
+    },
+    {
+     "id": "NO2-F004",
+     "name": "Челябинск",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 1755,
+     "tier": "catalogue",
+     "share_inside": 0.77,
+     "share_land": 0.77,
+     "peak_inside": true,
+     "centroid_km": -17.6
+    },
+    {
+     "id": "NO2-F032",
+     "name": "Семей",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 200,
+     "tier": "catalogue",
+     "share_inside": 0.813,
+     "share_land": 0.813,
+     "peak_inside": true,
+     "centroid_km": -10.9
+    },
+    {
+     "id": "NO2-F154",
+     "name": "KUZNETSK THERMAL POWER STATION (смежное поле)",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 6,
+     "tier": "candidate",
+     "share_inside": 0.833,
+     "share_land": 0.833,
+     "peak_inside": true,
+     "centroid_km": -3.4
+    },
+    {
+     "id": "NO2-F050",
+     "name": "застройка 92.50E 58.22N",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 79,
+     "tier": "catalogue",
+     "share_inside": 0.893,
+     "share_land": 0.893,
+     "peak_inside": true,
+     "centroid_km": -3.5
+    },
+    {
+     "id": "NO2-F097",
+     "name": "застройка 86.14E 56.99N",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 14,
+     "tier": "catalogue",
+     "share_inside": 0.979,
+     "share_land": 0.979,
+     "peak_inside": true,
+     "centroid_km": -11.4
+    }
+   ],
+   "added_by_bay_only": 7,
+   "inside_below_half": 6,
+   "inside_cells_weighted_share": 0.815,
+   "by_share_min": {
+    "0.200": 151,
+    "0.250": 151,
+    "0.300": 151,
+    "0.333": 151,
+    "0.400": 150,
+    "0.500": 145
+   },
+   "by_closing_km": {
+    "30": 149,
+    "40": 151,
+    "50": 151
+   }
+  },
+  "SO2": {
+   "added_by_area_rule": [
+    {
+     "id": "SO2-F142",
+     "name": "60.83E 58.25N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 6,
+     "tier": "candidate",
+     "share_inside": 0.374,
+     "share_land": 0.374,
+     "peak_inside": false,
+     "centroid_km": 0.8
+    },
+    {
+     "id": "SO2-F183",
+     "name": "61.34E 58.00N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 5,
+     "tier": "candidate",
+     "share_inside": 0.429,
+     "share_land": 0.429,
+     "peak_inside": false,
+     "centroid_km": 1.0
+    }
+   ],
+   "outside_touching_plain": [
+    {
+     "id": "SO2-F010",
+     "name": "Красноуральский медеплавильный комбинат «Святогор» (УГМК)",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 75,
+     "tier": "catalogue",
+     "share_inside": 0.291,
+     "share_land": 0.291,
+     "peak_inside": false,
+     "centroid_km": 3.5
+    },
+    {
+     "id": "SO2-F007",
+     "name": "Рефтинская ГРЭС",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 135,
+     "tier": "catalogue",
+     "share_inside": 0.197,
+     "share_land": 0.197,
+     "peak_inside": false,
+     "centroid_km": 11.4
+    },
+    {
+     "id": "SO2-F056",
+     "name": "61.17E 58.08N",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 11,
+     "tier": "catalogue",
+     "share_inside": 0.166,
+     "share_land": 0.166,
+     "peak_inside": false,
+     "centroid_km": 5.0
+    },
+    {
+     "id": "SO2-F028",
+     "name": "61.45E 57.76N",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 23,
+     "tier": "catalogue",
+     "share_inside": 0.107,
+     "share_land": 0.107,
+     "peak_inside": false,
+     "centroid_km": 5.8
+    },
+    {
+     "id": "SO2-F086",
+     "name": "Новосибирск",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 8,
+     "tier": "catalogue",
+     "share_inside": 0.085,
+     "share_land": 0.085,
+     "peak_inside": false,
+     "centroid_km": 3.9
+    },
+    {
+     "id": "SO2-F218",
+     "name": "61.33E 55.55N",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 0.011,
+     "share_land": 0.011,
+     "peak_inside": false,
+     "centroid_km": 3.3
+    },
+    {
+     "id": "SO2-F050",
+     "name": "76.15E 51.61N",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 11,
+     "tier": "catalogue",
+     "share_inside": 0.002,
+     "share_land": 0.002,
+     "peak_inside": false,
+     "centroid_km": 6.7
+    },
+    {
+     "id": "SO2-F001",
+     "name": "Норильск",
+     "position": "external_reference",
+     "position_catalog": "external_reference",
+     "cells": 2344,
+     "tier": "catalogue",
+     "share_inside": 0.001,
+     "share_land": 0.001,
+     "peak_inside": false,
+     "centroid_km": 67.8
+    },
+    {
+     "id": "SO2-F163",
+     "name": "Челябинск (смежное поле)",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 5,
+     "tier": "candidate",
+     "share_inside": 0.001,
+     "share_land": 0.001,
+     "peak_inside": false,
+     "centroid_km": 3.0
+    },
+    {
+     "id": "SO2-F260",
+     "name": "74.85E 51.81N",
+     "position": "buffer",
+     "position_catalog": "buffer",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 0.001,
+     "share_land": 0.001,
+     "peak_inside": false,
+     "centroid_km": 4.6
+    }
+   ],
+   "inside_crossing_boundary": [
+    {
+     "id": "SO2-F142",
+     "name": "60.83E 58.25N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 6,
+     "tier": "candidate",
+     "share_inside": 0.374,
+     "share_land": 0.374,
+     "peak_inside": false,
+     "centroid_km": 0.8
+    },
+    {
+     "id": "SO2-F183",
+     "name": "61.34E 58.00N",
+     "position": "inside_region",
+     "position_catalog": "buffer",
+     "cells": 5,
+     "tier": "candidate",
+     "share_inside": 0.429,
+     "share_land": 0.429,
+     "peak_inside": false,
+     "centroid_km": 1.0
+    },
+    {
+     "id": "SO2-F027",
+     "name": "Ачинск",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 23,
+     "tier": "catalogue",
+     "share_inside": 0.602,
+     "share_land": 0.602,
+     "peak_inside": false,
+     "centroid_km": -0.9
+    },
+    {
+     "id": "SO2-F004",
+     "name": "Экибастуз",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 267,
+     "tier": "catalogue",
+     "share_inside": 0.605,
+     "share_land": 0.605,
+     "peak_inside": true,
+     "centroid_km": -1.6
+    },
+    {
+     "id": "SO2-F204",
+     "name": "61.45E 55.87N",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 0.645,
+     "share_land": 0.645,
+     "peak_inside": false,
+     "centroid_km": -1.0
+    },
+    {
+     "id": "SO2-F266",
+     "name": "60.61E 58.33N",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 4,
+     "tier": "candidate",
+     "share_inside": 0.656,
+     "share_land": 0.656,
+     "peak_inside": true,
+     "centroid_km": -0.5
+    },
+    {
+     "id": "SO2-F051",
+     "name": "Норильск (смежное поле)",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 11,
+     "tier": "catalogue",
+     "share_inside": 0.659,
+     "share_land": 0.659,
+     "peak_inside": true,
+     "centroid_km": -0.6
+    },
+    {
+     "id": "SO2-F017",
+     "name": "Челябинск",
+     "position": "inside_region",
+     "position_catalog": "inside_region",
+     "cells": 39,
+     "tier": "catalogue",
+     "share_inside": 0.831,
+     "share_land": 0.831,
+     "peak_inside": true,
+     "centroid_km": -8.1
+    }
+   ],
+   "added_by_bay_only": 0,
+   "inside_below_half": 2,
+   "inside_cells_weighted_share": 0.881,
+   "by_share_min": {
+    "0.200": 112,
+    "0.250": 112,
+    "0.300": 111,
+    "0.333": 111,
+    "0.400": 110,
+    "0.500": 109
+   },
+   "by_closing_km": {
+    "30": 111,
+    "40": 111,
+    "50": 111
+   }
+  }
+ },
+ "episodes": {
+  "NO2": {
+   "rule_version": "tiers-2026-10-11",
+   "all_sources": {
+    "events": 122,
+    "by_tier": {
+     "reliable": 122
+    },
+    "quota": {
+     "out": 70,
+     "in": 52
+    },
+    "in_quota_by_tier": {
+     "reliable": 52
+    },
+    "by_year": {
+     "2019": 18,
+     "2020": 16,
+     "2021": 24,
+     "2022": 18,
+     "2023": 23,
+     "2024": 8,
+     "2025": 15
+    },
+    "by_month": {
+     "1": 1,
+     "3": 4,
+     "4": 15,
+     "5": 24,
+     "6": 10,
+     "7": 20,
+     "8": 19,
+     "9": 16,
+     "10": 9,
+     "11": 3,
+     "12": 1
+    }
+   },
+   "inside": {
+    "events": 49,
+    "by_tier": {
+     "reliable": 49
+    },
+    "quota": {
+     "out": 30,
+     "in": 19
+    },
+    "in_quota_by_tier": {
+     "reliable": 19
+    },
+    "by_year": {
+     "2019": 6,
+     "2020": 10,
+     "2021": 8,
+     "2022": 7,
+     "2023": 15,
+     "2025": 3
+    },
+    "by_month": {
+     "3": 2,
+     "4": 7,
+     "5": 13,
+     "6": 5,
+     "7": 7,
+     "8": 7,
+     "9": 2,
+     "10": 4,
+     "11": 1,
+     "12": 1
+    }
+   },
+   "records_all": {
+    "records": 133,
+    "z_rule_median": 21.4,
+    "a_max_median": 37.2,
+    "fire_near": 78,
+    "aerosol_group": 23,
+    "in_quota": {
+     "False": 79,
+     "True": 54
+    }
+   },
+   "records_inside": {
+    "records": 52,
+    "z_rule_median": 20.8,
+    "a_max_median": 38.8,
+    "fire_near": 32,
+    "aerosol_group": 15,
+    "in_quota": {
+     "False": 33,
+     "True": 19
+    }
+   },
+   "records_inside_by_tier": {
+    "reliable": {
+     "records": 52,
+     "z_rule_median": 20.8,
+     "a_max_median": 38.8,
+     "fire_near": 32,
+     "aerosol_group": 15,
+     "in_quota": {
+      "False": 33,
+      "True": 19
+     }
+    },
+    "candidate": {
+     "records": 0,
+     "z_rule_median": null,
+     "a_max_median": null,
+     "fire_near": 0,
+     "aerosol_group": 0,
+     "in_quota": {}
+    }
+   },
+   "records_all_by_tier": {
+    "reliable": {
+     "records": 133,
+     "z_rule_median": 21.4,
+     "a_max_median": 37.2,
+     "fire_near": 78,
+     "aerosol_group": 23,
+     "in_quota": {
+      "False": 79,
+      "True": 54
+     }
+    },
+    "candidate": {
+     "records": 0,
+     "z_rule_median": null,
+     "a_max_median": null,
+     "fire_near": 0,
+     "aerosol_group": 0,
+     "in_quota": {}
+    }
+   },
+   "sources_inside": {
+    "Ишим": 4,
+    "71.28E 54.06N": 3,
+    "Курган": 3,
+    "Красноярск": 2,
+    "77.54E 51.60N": 2,
+    "69.56E 64.02N": 2,
+    "застройка 64.14E 52.37N": 2,
+    "Экибастуз (смежное поле)": 2,
+    "Семей (смежное поле)": 2,
+    "Новый Уренгой (смежное поле)": 2,
+    "77.95E 53.36N": 2,
+    "Костанай": 1
+   },
+   "mixed_position_events": 1,
+   "events_inside": [
+    {
+     "event_id": "EV-NO2-20190502T072446-1",
+     "date": "2019-05-02",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 19.2,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F082 Ишим (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20190507T073130-1",
+     "date": "2019-05-07",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 44.6,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F004 Челябинск (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20190507T073130-2",
+     "date": "2019-05-07",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 17.9,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F030 Курган (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20190916T061106-1",
+     "date": "2019-09-16",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 23.4,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F102 77.37E 53.31N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20191012T062057-1",
+     "date": "2019-10-12",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 26.2,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F138 71.28E 54.06N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20191202T070058-1",
+     "date": "2019-12-02",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 20.3,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F204 Омск (смежное поле) (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200331T061814-1",
+     "date": "2020-03-31",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 28.2,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F138 71.28E 54.06N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200401T055919-1",
+     "date": "2020-04-01",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 18.6,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F123 77.54E 51.60N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200404T064404-1",
+     "date": "2020-04-04",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 29.1,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F243 76.46E 51.20N (буфер, candidate)",
+      "NO2-F198 76.65E 51.38N (равнина, candidate)",
+      "NO2-F134 76.30E 51.03N (буфер, catalogue)",
+      "NO2-F092 Экибастуз (смежное поле) (буфер, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200420T064548-1",
+     "date": "2020-04-20",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 29.0,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F123 77.54E 51.60N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200622T070749-1",
+     "date": "2020-06-22",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 24.3,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F241 Экибастуз (смежное поле) (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200703T051943-1",
+     "date": "2020-07-03",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 23.0,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F012 Красноярск (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200712T055104-1",
+     "date": "2020-07-12",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 31.8,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F012 Красноярск (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200716T061614-1",
+     "date": "2020-07-16",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 18.8,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F008 Омск (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200804T065919-1",
+     "date": "2020-08-04",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 28.6,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F070 69.56E 64.02N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20200831T065026-1",
+     "date": "2020-08-31",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 17.8,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F133 77.95E 53.36N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20210420T074226-1",
+     "date": "2021-04-20",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 22.0,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F082 Ишим (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20210508T070554-1",
+     "date": "2021-05-08",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 18.8,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F082 Ишим (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20210510T062758-1",
+     "date": "2021-05-10",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 19.8,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F137 68.90E 61.21N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20210620T070053-1",
+     "date": "2021-06-20",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 18.6,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F030 Курган (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20210824T082004-1",
+     "date": "2021-08-24",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 18.0,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F130 застройка 64.14E 52.37N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20210915T080510-1",
+     "date": "2021-09-15",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 53.0,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F023 Костанай (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20211009T071151-1",
+     "date": "2021-10-09",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 26.8,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F130 застройка 64.14E 52.37N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20211009T071151-2",
+     "date": "2021-10-09",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 22.6,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F131 63.85E 52.37N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20220503T061517-1",
+     "date": "2022-05-03",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 27.5,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F138 71.28E 54.06N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20220507T064057-1",
+     "date": "2022-05-07",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 19.4,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F082 Ишим (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20220510T072533-1",
+     "date": "2022-05-10",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 46.7,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F219 66.92E 57.33N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20220511T052504-1",
+     "date": "2022-05-11",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 27.4,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F097 застройка 86.14E 56.99N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20220731T064720-1",
+     "date": "2022-07-31",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 19.9,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F056 66.05E 62.50N (равнина, catalogue)",
+      "NO2-F210 65.60E 62.66N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20220804T071226-1",
+     "date": "2022-08-04",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 21.5,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F094 64.86E 61.91N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20221007T070558-1",
+     "date": "2022-10-07",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 20.5,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F133 77.95E 53.36N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230315T072711-1",
+     "date": "2023-03-15",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 20.9,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F207 viirs_0286 (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230506T075950-1",
+     "date": "2023-05-06",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 20.8,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F030 Курган (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230509T052127-1",
+     "date": "2023-05-09",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 18.6,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F077 viirs_0024 (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230520T065717-1",
+     "date": "2023-05-20",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 20.8,
+     "fire_near": false,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F124 viirs_0253 (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230523T060020-1",
+     "date": "2023-05-23",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 18.9,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F168 73.38E 60.70N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230604T071649-1",
+     "date": "2023-06-04",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 19.7,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F079 70.08E 60.86N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230611T064509-1",
+     "date": "2023-06-11",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 18.4,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F064 Семей (смежное поле) (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230612T062608-1",
+     "date": "2023-06-12",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 23.7,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F064 Семей (смежное поле) (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230706T071613-1",
+     "date": "2023-07-06",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 21.1,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F070 69.56E 64.02N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230712T052141-1",
+     "date": "2023-07-12",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 18.5,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F006 Новосибирск (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230724T063654-1",
+     "date": "2023-07-24",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 19.0,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F165 Экибастуз (смежное поле) (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230805T061023-1",
+     "date": "2023-08-05",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 29.3,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F058 73.62E 65.39N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230819T050521-1",
+     "date": "2023-08-19",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 20.7,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F141 Новый Уренгой (смежное поле) (равнина, candidate)",
+      "NO2-F121 viirs_0215 (смежное поле) (равнина, catalogue)",
+      "NO2-F068 viirs_0215 (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20230819T064650-1",
+     "date": "2023-08-19",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 17.9,
+     "fire_near": true,
+     "aerosol_group": true,
+     "sources": [
+      "NO2-F141 Новый Уренгой (смежное поле) (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20231109T055954-1",
+     "date": "2023-11-09",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 18.4,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F027 Бийск (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20250426T055620-1",
+     "date": "2025-04-26",
+     "tier": "reliable",
+     "quota": "out",
+     "z_rule_max": 24.5,
+     "fire_near": true,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F069 Рубцовск (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20250427T071856-1",
+     "date": "2025-04-27",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 22.2,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F226 73.19E 71.85N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-NO2-20250427T035555-1",
+     "date": "2025-04-27",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 18.7,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "NO2-F231 72.76E 71.62N (равнина, candidate)"
+     ]
+    }
+   ],
+   "by_centroid": {
+    "events": 44,
+    "in_quota": 16,
+    "records": 47
+   }
+  },
+  "SO2": {
+   "rule_version": "tiers-2026-10-11",
+   "all_sources": {
+    "events": 46,
+    "by_tier": {
+     "reliable": 10,
+     "candidate": 36
+    },
+    "quota": {
+     "in": 40,
+     "undetermined": 2,
+     "out": 4
+    },
+    "in_quota_by_tier": {
+     "reliable": 8,
+     "candidate": 32
+    },
+    "by_year": {
+     "2019": 9,
+     "2020": 13,
+     "2021": 5,
+     "2022": 3,
+     "2023": 8,
+     "2024": 2,
+     "2025": 6
+    },
+    "by_month": {
+     "4": 8,
+     "5": 6,
+     "6": 9,
+     "7": 7,
+     "8": 7,
+     "9": 8,
+     "10": 1
+    }
+   },
+   "inside": {
+    "events": 18,
+    "by_tier": {
+     "reliable": 4,
+     "candidate": 14
+    },
+    "quota": {
+     "undetermined": 2,
+     "in": 15,
+     "out": 1
+    },
+    "in_quota_by_tier": {
+     "reliable": 3,
+     "candidate": 12
+    },
+    "by_year": {
+     "2019": 2,
+     "2020": 5,
+     "2021": 1,
+     "2022": 2,
+     "2023": 3,
+     "2024": 1,
+     "2025": 4
+    },
+    "by_month": {
+     "4": 2,
+     "5": 3,
+     "6": 4,
+     "7": 4,
+     "8": 2,
+     "9": 3
+    }
+   },
+   "records_all": {
+    "records": 56,
+    "z_rule_median": 14.5,
+    "a_max_median": 19.4,
+    "fire_near": 2,
+    "aerosol_group": 2,
+    "in_quota": {
+     "True": 48,
+     "undetermined": 4,
+     "False": 4
+    }
+   },
+   "records_inside": {
+    "records": 20,
+    "z_rule_median": 15.0,
+    "a_max_median": 21.4,
+    "fire_near": 0,
+    "aerosol_group": 1,
+    "in_quota": {
+     "True": 16,
+     "undetermined": 3,
+     "False": 1
+    }
+   },
+   "records_inside_by_tier": {
+    "reliable": {
+     "records": 5,
+     "z_rule_median": 22.5,
+     "a_max_median": 36.9,
+     "fire_near": 0,
+     "aerosol_group": 0,
+     "in_quota": {
+      "True": 4,
+      "undetermined": 1
+     }
+    },
+    "candidate": {
+     "records": 15,
+     "z_rule_median": 13.8,
+     "a_max_median": 20.2,
+     "fire_near": 0,
+     "aerosol_group": 1,
+     "in_quota": {
+      "True": 12,
+      "undetermined": 2,
+      "False": 1
+     }
+    }
+   },
+   "records_all_by_tier": {
+    "reliable": {
+     "records": 12,
+     "z_rule_median": 23.7,
+     "a_max_median": 36.2,
+     "fire_near": 0,
+     "aerosol_group": 1,
+     "in_quota": {
+      "True": 9,
+      "undetermined": 2,
+      "False": 1
+     }
+    },
+    "candidate": {
+     "records": 44,
+     "z_rule_median": 13.7,
+     "a_max_median": 18.4,
+     "fire_near": 2,
+     "aerosol_group": 1,
+     "in_quota": {
+      "True": 39,
+      "undetermined": 2,
+      "False": 3
+     }
+    }
+   },
+   "sources_inside": {
+    "60.61E 58.86N": 2,
+    "76.33E 60.52N": 1,
+    "75.91E 60.40N": 1,
+    "75.89E 53.27N": 1,
+    "60.61E 58.33N": 1,
+    "Норильск (смежное поле)": 1,
+    "75.77E 53.61N": 1,
+    "Челябинск": 1,
+    "82.87E 53.09N": 1,
+    "Экибастуз": 1,
+    "61.34E 58.00N": 1,
+    "83.23E 55.30N": 1
+   },
+   "mixed_position_events": 2,
+   "events_inside": [
+    {
+     "event_id": "EV-SO2-20190610T051322-1",
+     "date": "2019-06-10",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 12.9,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F125 75.36E 54.05N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20190725T075042-1",
+     "date": "2019-07-25",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 22.0,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F181 60.61E 58.86N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20200430T051755-1",
+     "date": "2020-04-30",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 15.7,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F035 75.77E 53.61N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20200724T070629-1",
+     "date": "2020-07-24",
+     "tier": "reliable",
+     "quota": "undetermined",
+     "z_rule_max": 36.3,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F010 Красноуральский медеплавильный комбинат «Святогор» (УГМК) (буфер, catalogue)",
+      "SO2-F266 60.61E 58.33N (равнина, candidate)",
+      "SO2-F140 60.87E 58.38N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20200724T070629-2",
+     "date": "2020-07-24",
+     "tier": "candidate",
+     "quota": "undetermined",
+     "z_rule_max": 17.2,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F181 60.61E 58.86N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20200819T053530-1",
+     "date": "2020-08-19",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 17.4,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F051 Норильск (смежное поле) (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20200915T070757-1",
+     "date": "2020-09-15",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 24.4,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F175 76.33E 60.52N (равнина, candidate)",
+      "SO2-F241 75.91E 60.40N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20210527T060950-1",
+     "date": "2021-05-27",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 12.6,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F131 61.71E 54.62N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20220418T055458-1",
+     "date": "2022-04-18",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 13.6,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F142 60.83E 58.25N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20220611T072630-1",
+     "date": "2022-06-11",
+     "tier": "candidate",
+     "quota": "out",
+     "z_rule_max": 15.1,
+     "fire_near": false,
+     "aerosol_group": true,
+     "sources": [
+      "SO2-F238 82.87E 53.09N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20230522T061919-1",
+     "date": "2023-05-22",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 12.0,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F150 61.30E 53.92N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20230612T044438-1",
+     "date": "2023-06-12",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 13.8,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F205 83.23E 55.30N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20230705T041218-1",
+     "date": "2023-07-05",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 12.6,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F092 90.08E 56.54N (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20240610T055741-1",
+     "date": "2024-06-10",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 15.1,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F056 61.17E 58.08N (буфер, catalogue)",
+      "SO2-F183 61.34E 58.00N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20250522T061147-1",
+     "date": "2025-05-22",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 15.4,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F017 Челябинск (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20250814T045518-1",
+     "date": "2025-08-14",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 12.2,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F210 79.85E 54.99N (равнина, candidate)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20250921T062028-1",
+     "date": "2025-09-21",
+     "tier": "candidate",
+     "quota": "in",
+     "z_rule_max": 14.9,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F004 Экибастуз (равнина, catalogue)"
+     ]
+    },
+    {
+     "event_id": "EV-SO2-20250930T050938-1",
+     "date": "2025-09-30",
+     "tier": "reliable",
+     "quota": "in",
+     "z_rule_max": 22.5,
+     "fire_near": false,
+     "aerosol_group": false,
+     "sources": [
+      "SO2-F297 75.89E 53.27N (равнина, candidate)"
+     ]
+    }
+   ],
+   "by_centroid": {
+    "events": 16,
+    "in_quota": 13,
+    "records": 18
+   }
+  }
+ }
+}

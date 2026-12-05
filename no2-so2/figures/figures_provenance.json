@@ -1,0 +1,1544 @@
+{
+  "catalog_version": "3.5.0",
+  "article": "article/v3_paper/review/manuscript_v3_plain_2026-12-04.md",
+  "captions": "article/v3_paper/review/build_v3_docx.py, FIG_CAPTIONS",
+  "figures": {
+    "fig1_pipeline": {
+      "figure": 1,
+      "script": "src/py/v3/fig_v3_1_pipeline.py",
+      "script_sha256": "d6431a1dbf81dfd148963ba6fb5355362149fc9fdb2ef8fa70c0b6293e263e92",
+      "common_module_sha256": "0a3614f5f1ffbcf34085a8f4eead187bbeb2d0cd4a9e5644d7863aed4f47c16c",
+      "command": "python src/py/v3/fig_v3_1_pipeline.py --check",
+      "run_date": "2026-12-04",
+      "git_head_at_run": "8aa6aff",
+      "python": "3.12.10",
+      "matplotlib": "3.10.8",
+      "catalog_version": "3.5.0",
+      "inputs": [
+        {
+          "path": "supplement/no2-so2/data/catalog/catalog_NO2_2019-2025.csv",
+          "sha256": "3e21a533982255ca360271581f6fae58ba55c55dc02dfe9cfd1444c702f40097"
+        },
+        {
+          "path": "supplement/no2-so2/data/catalog/catalog_SO2_2019-2025.csv",
+          "sha256": "5563c99cffb8c9cab16a6121778b8f1149c8d713664da719e81746953300649f"
+        },
+        {
+          "path": "supplement/no2-so2/data/episodes/episodes_NO2_2019-2025.csv",
+          "sha256": "eb04e721b8412aee614ec09ea4d5e918b7f37a7a98ad31269e6c6f229c1f14be"
+        },
+        {
+          "path": "supplement/no2-so2/data/episodes/episodes_SO2_2019-2025.csv",
+          "sha256": "b47bcc838736160532bfa2d7f7307eff80dae096572a338a05e089190bf9930a"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "article/v3_paper/figures/fig1_pipeline_300dpi.png",
+          "sha256": "13f7625600f4eb0c3ffa1c5d3c9077c9e7748be39bf87da0358ecd5bea28596e"
+        },
+        {
+          "path": "article/v3_paper/figures/fig1_pipeline_300dpi.svg",
+          "sha256": "fd935d513d0aa4faeade47b9cb7aeee0b475a3e33cfc5427092ba2d1c9532943"
+        }
+      ],
+      "checks": [
+        {
+          "check": "NO2: полей",
+          "value": 243,
+          "control": 243,
+          "ok": true
+        },
+        {
+          "check": "NO2: основных полей",
+          "value": 134,
+          "control": 134,
+          "ok": true
+        },
+        {
+          "check": "NO2: событий",
+          "value": 122,
+          "control": 122,
+          "ok": true
+        },
+        {
+          "check": "NO2: событий в выборке без помех",
+          "value": 52,
+          "control": 52,
+          "ok": true
+        },
+        {
+          "check": "SO2: полей",
+          "value": 297,
+          "control": 297,
+          "ok": true
+        },
+        {
+          "check": "SO2: основных полей",
+          "value": 98,
+          "control": 98,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий яруса «надёжные»",
+          "value": 10,
+          "control": 10,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий яруса «кандидаты»",
+          "value": 46,
+          "control": 46,
+          "ok": true
+        },
+        {
+          "check": "подписи внутри карточек (выходов за рамку)",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        }
+      ],
+      "checks_failed": 0,
+      "canvas_mm": [
+        170.0,
+        221.3
+      ],
+      "method_source": "manuscript_v3_short_2026-12-03.md, раздел «Территория, данные и методика исследования»"
+    },
+    "fig2_sources_map": {
+      "figure": 2,
+      "script": "src/py/v3/fig_v3_2_sources_map.py",
+      "script_sha256": "bb8836d78adf639b27358f09569095b1e0b9d87a776cf2d709b1a08cbbc9c012",
+      "common_module_sha256": "f51037812bca5179a8ad873873b478bd88cbc73c07b97f661fde10127c97e745",
+      "command": "python src/py/v3/fig_v3_2_sources_map.py",
+      "run_date": "2026-12-05",
+      "git_head_at_run": "9808e04",
+      "python": "3.12.10",
+      "matplotlib": "3.10.8",
+      "catalog_version": "3.5.0",
+      "inputs": [
+        {
+          "path": "supplement/no2-so2/data/catalog/sources_NO2_2019-2025.geojson",
+          "sha256": "9910884bed1376a8e34e293ab27895fd487256ff9dbeda8c585fae1a18edc9b2"
+        },
+        {
+          "path": "supplement/no2-so2/data/catalog/sources_SO2_2019-2025.geojson",
+          "sha256": "1a60ced28af4607e720d3a13e70ab183f43a70b3ce957857951f07aa764bf743"
+        },
+        {
+          "path": "supplement/no2-so2/data/checks/reference_chance_v350.json",
+          "sha256": "4f90e015c50b273efc11b7a9cf10b4726b41b2afc2896cccb892328058f0fa54"
+        },
+        {
+          "path": "docs/v3/catalog_v350/plain_only_v350.json",
+          "sha256": "4dee8282d5c7621c338a251a3b58a8c139924dfa9604b103ee0dd2e820ad565a"
+        },
+        {
+          "path": "docs/v3/catalog_v350/plain_membership_v350.json",
+          "sha256": "dfbdb82c6f7274be1ed3ff108380bb60a9d62ad2a94c87c21f72d0e8abc74726"
+        },
+        {
+          "path": "docs/v3/catalog_v350/plain_ob_bay_water_v350.geojson",
+          "sha256": "50b4dbe17565c7de7d65eab0c57a47ec3411d4c21bd046d0d15a8c9b8619a19a"
+        },
+        {
+          "path": "supplement/data/zapsib_boundary.geojson",
+          "sha256": "7c020c1f3d7d96afcaff25bbd6a6391be374aefd4a1fdfd03c39dba72fee25f2"
+        },
+        {
+          "path": "data/map_layers/admin1.geojson",
+          "sha256": "ce9d619eba8bdc9f7e72601dcc3aa9fe9a0e871be4142312e40d53a5dfd4b104"
+        },
+        {
+          "path": "data/map_layers/rivers.geojson",
+          "sha256": "c1066c831f2e9c771737b1bf7fc9d167690102166703815b33055236448904b4"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "article/v3_paper/figures/fig2_sources_map_300dpi.png",
+          "sha256": "6be6f1a0a0dfac84c9a2370240ba71f4f684609c35060d863c2217a27b0b8be3"
+        },
+        {
+          "path": "article/v3_paper/figures/fig2_sources_map_300dpi.svg",
+          "sha256": "d83a361aa81dec747fd63ef272988f8dfc3f3f0cf20a13fd0ce6a16f53d5d36d"
+        }
+      ],
+      "checks": [
+        {
+          "check": "площадь равнины, млн км² (против reference_chance_v350.json)",
+          "value": 2.9178,
+          "control": 2.9178,
+          "tol": 0.05835648637993325,
+          "ok": true
+        },
+        {
+          "check": "площадь области расчёта, млн км² (против reference_chance_v350.json)",
+          "value": 5.6937,
+          "control": 5.6938,
+          "tol": 0.11387682300759731,
+          "ok": true
+        },
+        {
+          "check": "NO2: подписей с классом поля не по таблице принадлежности",
+          "value": [],
+          "control": [],
+          "ok": true
+        },
+        {
+          "check": "NO2: полей равнины (plain_only_v350.json)",
+          "value": 151,
+          "control": 151,
+          "ok": true
+        },
+        {
+          "check": "NO2: основных полей равнины",
+          "value": 88,
+          "control": 88,
+          "ok": true
+        },
+        {
+          "check": "NO2: малых полей равнины",
+          "value": 63,
+          "control": 63,
+          "ok": true
+        },
+        {
+          "check": "NO2: уверенных полей равнины",
+          "value": 132,
+          "control": 132,
+          "ok": true
+        },
+        {
+          "check": "NO2: вероятных полей равнины",
+          "value": 19,
+          "control": 19,
+          "ok": true
+        },
+        {
+          "check": "NO2: полей во всей области расчёта",
+          "value": 243,
+          "control": 243,
+          "ok": true
+        },
+        {
+          "check": "NO2: класс каталога по центроиду, внутри равнины",
+          "value": 137,
+          "control": 137,
+          "ok": true
+        },
+        {
+          "check": "NO2: класс каталога, в буфере",
+          "value": 103,
+          "control": 103,
+          "ok": true
+        },
+        {
+          "check": "NO2: класс каталога, у внешнего эталона",
+          "value": 3,
+          "control": 3,
+          "ok": true
+        },
+        {
+          "check": "NO2: полей равнины по правилу статьи",
+          "value": 151,
+          "control": 151,
+          "ok": true
+        },
+        {
+          "check": "NO2: полей окружения (буфер и внешний эталон)",
+          "value": 92,
+          "control": 92,
+          "ok": true
+        },
+        {
+          "check": "NO2: полей равнины с классом каталога «внешний эталон»",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "SO2: подписей с классом поля не по таблице принадлежности",
+          "value": [],
+          "control": [],
+          "ok": true
+        },
+        {
+          "check": "SO2: полей равнины (plain_only_v350.json)",
+          "value": 111,
+          "control": 111,
+          "ok": true
+        },
+        {
+          "check": "SO2: основных полей равнины",
+          "value": 25,
+          "control": 25,
+          "ok": true
+        },
+        {
+          "check": "SO2: малых полей равнины",
+          "value": 86,
+          "control": 86,
+          "ok": true
+        },
+        {
+          "check": "SO2: уверенных полей равнины",
+          "value": 87,
+          "control": 87,
+          "ok": true
+        },
+        {
+          "check": "SO2: вероятных полей равнины",
+          "value": 24,
+          "control": 24,
+          "ok": true
+        },
+        {
+          "check": "SO2: полей во всей области расчёта",
+          "value": 297,
+          "control": 297,
+          "ok": true
+        },
+        {
+          "check": "SO2: класс каталога по центроиду, внутри равнины",
+          "value": 109,
+          "control": 109,
+          "ok": true
+        },
+        {
+          "check": "SO2: класс каталога, в буфере",
+          "value": 184,
+          "control": 184,
+          "ok": true
+        },
+        {
+          "check": "SO2: класс каталога, у внешнего эталона",
+          "value": 4,
+          "control": 4,
+          "ok": true
+        },
+        {
+          "check": "SO2: полей равнины по правилу статьи",
+          "value": 111,
+          "control": 111,
+          "ok": true
+        },
+        {
+          "check": "SO2: полей окружения (буфер и внешний эталон)",
+          "value": 186,
+          "control": 186,
+          "ok": true
+        },
+        {
+          "check": "SO2: полей равнины с классом каталога «внешний эталон»",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        }
+      ],
+      "checks_failed": 0,
+      "not_from_git_head": [
+        "src/py/v3/fig_v3_2_sources_map.py"
+      ],
+      "scope": "поля равнины цветом (не менее трети площади поля внутри равнины с акваторией Обской губы, решение автора 2026-12-05); поля буфера и внешнего эталона серой заливкой как окружение",
+      "legend_counts": {
+        "NO2": {
+          "main_conf": 85,
+          "main_prob": 3,
+          "small_conf": 47,
+          "small_prob": 16
+        },
+        "SO2": {
+          "main_conf": 18,
+          "main_prob": 7,
+          "small_conf": 69,
+          "small_prob": 17
+        }
+      },
+      "surrounding_fields": {
+        "NO2": 92,
+        "SO2": 186
+      },
+      "labels": {
+        "NO2": [
+          "Сабетта (plain): NO2-F043",
+          "Новый Уренгой (plain): NO2-F014",
+          "Сургут (plain): NO2-F009",
+          "Омск (plain): NO2-F008",
+          "Челябинск (plain): NO2-F004",
+          "Экибастуз, Павлодар-Аксу (plain): NO2-F002",
+          "Красноярск (plain): NO2-F012",
+          "Екатеринбург (plain): NO2-F003",
+          "Новосибирск (plain): NO2-F006",
+          "Норильск (surround): NO2-F013",
+          "Кузбасс (surround): NO2-F001"
+        ],
+        "SO2": [
+          "Омск (plain): SO2-F047, SO2-F055, SO2-F066, SO2-F076, SO2-F077",
+          "Челябинск (plain): SO2-F017",
+          "Экибастуз (plain): SO2-F004",
+          "Павлодар-Аксу (plain): SO2-F009",
+          "Ачинск (plain): SO2-F027",
+          "Норильск (surround): SO2-F001",
+          "Екатеринбург (surround): SO2-F007",
+          "Новокузнецк (surround): SO2-F008"
+        ]
+      },
+      "plain_json_role": "только сверка (не вход рисунка)",
+      "area_km2_local": {
+        "plain": 2917824,
+        "domain": 5693661
+      },
+      "basemap": "локальные слои без сети: GAUL 2015 level 1, HydroSHEDS, zapsib_boundary; проекция +proj=aea +lat_0=62 +lon_0=76 +lat_1=52 +lat_2=70 +datum=WGS84 +units=m +no_defs"
+    },
+    "fig3_seasonal_cycle": {
+      "figure": 3,
+      "script": "src/py/v3/fig_v3_3_seasonal.py",
+      "script_sha256": "5c2172c59b89fef3eb708362bc374e664517b49b5ca4f9a341379cfa84df7fd2",
+      "common_module_sha256": "f51037812bca5179a8ad873873b478bd88cbc73c07b97f661fde10127c97e745",
+      "command": "python src/py/v3/fig_v3_3_seasonal.py",
+      "run_date": "2026-12-05",
+      "git_head_at_run": "6ebbeb3",
+      "python": "3.12.10",
+      "matplotlib": "3.10.8",
+      "catalog_version": "3.5.0",
+      "inputs": [
+        {
+          "path": "supplement/no2-so2/data/series/monthly_NO2_2019-2025.csv",
+          "sha256": "4deb7e52160767112cf894fd778b34d328d924779aeb785e7f5e96a26d72089a"
+        },
+        {
+          "path": "supplement/no2-so2/data/series/monthly_SO2_2019-2025.csv",
+          "sha256": "86437708a6a42ee29ba4ea142c9868d4398276e514c4e22bca010f6a41829b56"
+        },
+        {
+          "path": "supplement/no2-so2/data/catalog/catalog_NO2_2019-2025.csv",
+          "sha256": "3e21a533982255ca360271581f6fae58ba55c55dc02dfe9cfd1444c702f40097"
+        },
+        {
+          "path": "supplement/no2-so2/data/catalog/catalog_SO2_2019-2025.csv",
+          "sha256": "5563c99cffb8c9cab16a6121778b8f1149c8d713664da719e81746953300649f"
+        },
+        {
+          "path": "docs/v3/catalog_v350/seasonal_cycle.json",
+          "sha256": "c8e8bc5baa5eb6c2a1faf2c6c9a0c482b4d47c41b7bae4f0ac3368b43bcef7ef"
+        },
+        {
+          "path": "docs/v3/catalog_v350/plain_only_v350.json",
+          "sha256": "4dee8282d5c7621c338a251a3b58a8c139924dfa9604b103ee0dd2e820ad565a"
+        },
+        {
+          "path": "docs/v3/catalog_v350/plain_membership_v350.json",
+          "sha256": "dfbdb82c6f7274be1ed3ff108380bb60a9d62ad2a94c87c21f72d0e8abc74726"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "article/v3_paper/figures/fig3_seasonal_cycle_300dpi.png",
+          "sha256": "8c013ff25375087fb4a84e0215666af5b5d5953406c795929b9b133b8d9801bb"
+        },
+        {
+          "path": "article/v3_paper/figures/fig3_seasonal_cycle_300dpi.svg",
+          "sha256": "20af83570fbf06563dde0fb1a33fd9c7e2b891523dd3f19d248cac37cd9794a5"
+        }
+      ],
+      "checks": [
+        {
+          "check": "NO2, все поля области расчёта: ячеек «тип, месяц», расходящихся с seasonal_cycle.json",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "SO2, все поля области расчёта: ячеек «тип, месяц», расходящихся с seasonal_cycle.json",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "NO2, поля равнины: ячеек «тип, месяц», расходящихся с plain_only_v350.json",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "SO2, поля равнины: ячеек «тип, месяц», расходящихся с plain_only_v350.json",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "NO2: число типов, представленных внутри равнины",
+          "value": 6,
+          "control": 6,
+          "ok": true
+        },
+        {
+          "check": "SO2: типы из шести и более полей равнины",
+          "value": [
+            "energy",
+            "mixed",
+            "unattributed"
+          ],
+          "control": [
+            "energy",
+            "mixed",
+            "unattributed"
+          ],
+          "ok": true
+        },
+        {
+          "check": "типов каталога без строки легенды",
+          "value": [],
+          "control": [],
+          "ok": true
+        },
+        {
+          "check": "типов без цвета на панелях а и б",
+          "value": [],
+          "control": [],
+          "ok": true
+        },
+        {
+          "check": "NO2: число полей по типам (plain_only_v350.json)",
+          "value": {
+            "city": 11,
+            "energy": 18,
+            "flare": 30,
+            "metallurgy": 1,
+            "mixed": 28,
+            "unattributed": 63
+          },
+          "control": {
+            "city": 11,
+            "energy": 18,
+            "flare": 30,
+            "metallurgy": 1,
+            "mixed": 28,
+            "unattributed": 63
+          },
+          "ok": true
+        },
+        {
+          "check": "SO2: число полей по типам (plain_only_v350.json)",
+          "value": {
+            "city": 3,
+            "energy": 10,
+            "flare": 2,
+            "metallurgy": 4,
+            "mixed": 9,
+            "unattributed": 83
+          },
+          "control": {
+            "city": 3,
+            "energy": 10,
+            "flare": 2,
+            "metallurgy": 4,
+            "mixed": 9,
+            "unattributed": 83
+          },
+          "ok": true
+        },
+        {
+          "check": "NO2: сумма чисел полей в легенде",
+          "value": 151,
+          "control": 151,
+          "ok": true
+        },
+        {
+          "check": "SO2: сумма чисел полей в легенде",
+          "value": 111,
+          "control": 111,
+          "ok": true
+        },
+        {
+          "check": "типизированных полей равнины в легенде (NO2, SO2)",
+          "value": [
+            88,
+            28
+          ],
+          "control": [
+            88,
+            28
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: энергетика, февраль",
+          "value": 3.3,
+          "control": 3.3,
+          "ok": true
+        },
+        {
+          "check": "NO2: энергетика, июнь-август (мин, макс)",
+          "value": [
+            1.1,
+            1.3
+          ],
+          "control": [
+            1.1,
+            1.3
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: город, февраль",
+          "value": 2.6,
+          "control": 2.6,
+          "ok": true
+        },
+        {
+          "check": "NO2: город, июнь-август (мин, макс)",
+          "value": [
+            0.5,
+            0.6
+          ],
+          "control": [
+            0.5,
+            0.6
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: факельный узел, март",
+          "value": 2.8,
+          "control": 2.8,
+          "ok": true
+        },
+        {
+          "check": "NO2: факельный узел, июнь-август (мин, макс)",
+          "value": [
+            0.6,
+            0.8
+          ],
+          "control": [
+            0.6,
+            0.8
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: металлургия (одно поле), январь, март, апрель",
+          "value": [
+            2.5,
+            2.5,
+            2.6
+          ],
+          "control": [
+            2.5,
+            2.5,
+            2.6
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: типы с максимумом вне февраля-марта (тип: месяц)",
+          "value": {
+            "metallurgy": 4
+          },
+          "control": {
+            "metallurgy": 4
+          },
+          "ok": true
+        },
+        {
+          "check": "SO2: медианы z по типам от 6 полей, март-октябрь (мин, макс)",
+          "value": [
+            0.4,
+            0.8
+          ],
+          "control": [
+            0.4,
+            0.8
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: месяцев ноябрь-февраль с данными",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "SO2: процессор 02.07 у всех наблюдённых месяцев Норильска 2025 г.",
+          "value": true,
+          "control": true,
+          "ok": true
+        },
+        {
+          "check": "SO2: процессор 02.07 не встречается у Норильска до 2025 г.",
+          "value": true,
+          "control": true,
+          "ok": true
+        },
+        {
+          "check": "SO2: наблюдённые месяцы Норильска только июнь-август",
+          "value": [
+            6,
+            7,
+            8
+          ],
+          "control": [
+            6,
+            7,
+            8
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: Норильск, медиана 2019-2024 гг., июнь-август",
+          "value": [
+            195.7,
+            222.1,
+            244.6
+          ],
+          "control": [
+            195.7,
+            222.1,
+            244.6
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: Норильск, 2025 г., июнь-август",
+          "value": [
+            81.7,
+            132.1,
+            183.2
+          ],
+          "control": [
+            81.7,
+            132.1,
+            183.2
+          ],
+          "ok": true
+        }
+      ],
+      "checks_failed": 0,
+      "scope": "панели а и б: поля равнины по правилу статьи (plain_membership_v350.json); панель в: Норильск, внешний эталон (решение автора 2026-12-04)",
+      "rule": "медиана по полям типа от медианы z поля в месяце; поле при наблюдении не меньше чем в 3 годах; SO₂: типы от 6 полей",
+      "types_no2": {
+        "energy": 18,
+        "city": 11,
+        "mixed": 28,
+        "flare": 30,
+        "metallurgy": 1,
+        "unattributed": 63
+      },
+      "types_so2": {
+        "energy": 10,
+        "mixed": 9,
+        "unattributed": 83
+      },
+      "norilsk": {
+        "median_2019_2024": {
+          "6": 195.7,
+          "7": 222.1,
+          "8": 244.6
+        },
+        "season_2025": {
+          "6": 81.7,
+          "7": 132.1,
+          "8": 183.2
+        },
+        "years_per_month_2019_2024": {
+          "6": 6,
+          "7": 6,
+          "8": 6
+        }
+      },
+      "seasonal_json_role": "только сверка (не вход рисунка)",
+      "plain_json_role": "только сверка (не вход рисунка)"
+    },
+    "fig4_episodes_map": {
+      "figure": 4,
+      "script": "src/py/v3/fig_v3_4_episodes_map.py",
+      "script_sha256": "1bf3d42e5816b7e420b82ec891d5467362827ef6895589d887d4f20268e23a72",
+      "common_module_sha256": "f51037812bca5179a8ad873873b478bd88cbc73c07b97f661fde10127c97e745",
+      "command": "python src/py/v3/fig_v3_4_episodes_map.py",
+      "run_date": "2026-12-05",
+      "git_head_at_run": "6ebbeb3",
+      "python": "3.12.10",
+      "matplotlib": "3.10.8",
+      "catalog_version": "3.5.0",
+      "inputs": [
+        {
+          "path": "supplement/no2-so2/data/episodes/episodes_NO2_2019-2025.csv",
+          "sha256": "eb04e721b8412aee614ec09ea4d5e918b7f37a7a98ad31269e6c6f229c1f14be"
+        },
+        {
+          "path": "supplement/no2-so2/data/episodes/episodes_SO2_2019-2025.csv",
+          "sha256": "b47bcc838736160532bfa2d7f7307eff80dae096572a338a05e089190bf9930a"
+        },
+        {
+          "path": "supplement/no2-so2/data/catalog/sources_NO2_2019-2025.geojson",
+          "sha256": "9910884bed1376a8e34e293ab27895fd487256ff9dbeda8c585fae1a18edc9b2"
+        },
+        {
+          "path": "supplement/no2-so2/data/catalog/sources_SO2_2019-2025.geojson",
+          "sha256": "1a60ced28af4607e720d3a13e70ab183f43a70b3ce957857951f07aa764bf743"
+        },
+        {
+          "path": "docs/v3/catalog_v350/plain_only_v350.json",
+          "sha256": "4dee8282d5c7621c338a251a3b58a8c139924dfa9604b103ee0dd2e820ad565a"
+        },
+        {
+          "path": "docs/v3/catalog_v350/plain_membership_v350.json",
+          "sha256": "dfbdb82c6f7274be1ed3ff108380bb60a9d62ad2a94c87c21f72d0e8abc74726"
+        },
+        {
+          "path": "docs/v3/catalog_v350/plain_ob_bay_water_v350.geojson",
+          "sha256": "50b4dbe17565c7de7d65eab0c57a47ec3411d4c21bd046d0d15a8c9b8619a19a"
+        },
+        {
+          "path": "supplement/data/zapsib_boundary.geojson",
+          "sha256": "7c020c1f3d7d96afcaff25bbd6a6391be374aefd4a1fdfd03c39dba72fee25f2"
+        },
+        {
+          "path": "data/map_layers/admin1.geojson",
+          "sha256": "ce9d619eba8bdc9f7e72601dcc3aa9fe9a0e871be4142312e40d53a5dfd4b104"
+        },
+        {
+          "path": "data/map_layers/rivers.geojson",
+          "sha256": "c1066c831f2e9c771737b1bf7fc9d167690102166703815b33055236448904b4"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "article/v3_paper/figures/fig4_episodes_map_300dpi.png",
+          "sha256": "b6508d5e5effee0b562b2898ccd778211d8d6190a3fa56b8f7b27dd735887dec"
+        },
+        {
+          "path": "article/v3_paper/figures/fig4_episodes_map_300dpi.svg",
+          "sha256": "8c5631eb7b7696a62a479e6276d564a6e18c26883905a75ce90f89d08ccbf887"
+        }
+      ],
+      "checks": [
+        {
+          "check": "NO2: записей у источников",
+          "value": 133,
+          "control": 133,
+          "ok": true
+        },
+        {
+          "check": "NO2: событий",
+          "value": 122,
+          "control": 122,
+          "ok": true
+        },
+        {
+          "check": "NO2: событий в выборке без помех",
+          "value": 52,
+          "control": 52,
+          "ok": true
+        },
+        {
+          "check": "NO2: событий с неоднородной квотой",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "NO2: событий у полей равнины",
+          "value": 49,
+          "control": 49,
+          "ok": true
+        },
+        {
+          "check": "NO2: все события в одном ярусе",
+          "value": true,
+          "control": true,
+          "ok": true
+        },
+        {
+          "check": "NO2: записей Норильска",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "NO2: медиана z_rule по записям",
+          "value": 21.4,
+          "control": 21.4,
+          "ok": true
+        },
+        {
+          "check": "SO2: записей у источников",
+          "value": 56,
+          "control": 56,
+          "ok": true
+        },
+        {
+          "check": "SO2: записей яруса «надёжные» (acceptance_tier)",
+          "value": 12,
+          "control": 12,
+          "ok": true
+        },
+        {
+          "check": "SO2: записей только «кандидаты» (acceptance_tier)",
+          "value": 44,
+          "control": 44,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий «надёжные»",
+          "value": 10,
+          "control": 10,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий «надёжные» без помех",
+          "value": 8,
+          "control": 8,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий яруса «кандидаты» с надёжными",
+          "value": 46,
+          "control": 46,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий яруса «кандидаты» с надёжными без помех",
+          "value": 40,
+          "control": 40,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий с неоднородной квотой",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "SO2: записей с неопределённой квотой (вне выборки)",
+          "value": 4,
+          "control": 4,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий с неопределённой квотой (вне выборки)",
+          "value": 2,
+          "control": 2,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий у полей равнины",
+          "value": 18,
+          "control": 18,
+          "ok": true
+        },
+        {
+          "check": "SO2: из них «надёжные»",
+          "value": 4,
+          "control": 4,
+          "ok": true
+        },
+        {
+          "check": "SO2: записей Норильска",
+          "value": 4,
+          "control": 4,
+          "ok": true
+        },
+        {
+          "check": "SO2: из них надёжных",
+          "value": 3,
+          "control": 3,
+          "ok": true
+        },
+        {
+          "check": "SO2: записей Норильска с флагом выборки без помех (на рисунке не показан)",
+          "value": 3,
+          "control": 3,
+          "ok": true
+        },
+        {
+          "check": "SO2: медиана z_rule, записи «надёжные»",
+          "value": 23.7,
+          "control": 23.7,
+          "ok": true
+        },
+        {
+          "check": "SO2: медиана z_rule, записи только «кандидаты»",
+          "value": 13.7,
+          "control": 13.7,
+          "ok": true
+        },
+        {
+          "check": "SO2: правило отбора записей «надёжные» не ниже Z=20",
+          "value": true,
+          "control": true,
+          "ok": true
+        },
+        {
+          "check": "NO2: правило отбора записей не ниже Z=17",
+          "value": true,
+          "control": true,
+          "ok": true
+        },
+        {
+          "check": "NO2: событий у полей равнины (plain_only_v350.json)",
+          "value": 49,
+          "control": 49,
+          "ok": true
+        },
+        {
+          "check": "NO2: из них в выборке без помех",
+          "value": 19,
+          "control": 19,
+          "ok": true
+        },
+        {
+          "check": "NO2: записей у полей равнины",
+          "value": 52,
+          "control": 52,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий у полей равнины (plain_only_v350.json)",
+          "value": 18,
+          "control": 18,
+          "ok": true
+        },
+        {
+          "check": "SO2: из них «надёжные»",
+          "value": 4,
+          "control": 4,
+          "ok": true
+        },
+        {
+          "check": "SO2: из них только «кандидаты»",
+          "value": 14,
+          "control": 14,
+          "ok": true
+        },
+        {
+          "check": "SO2: «надёжные» у полей равнины без помех",
+          "value": 3,
+          "control": 3,
+          "ok": true
+        },
+        {
+          "check": "SO2: только «кандидаты» у полей равнины без помех",
+          "value": 12,
+          "control": 12,
+          "ok": true
+        },
+        {
+          "check": "SO2: событий у полей равнины с неопределённой квотой",
+          "value": 2,
+          "control": 2,
+          "ok": true
+        },
+        {
+          "check": "SO2: записей у полей равнины",
+          "value": 20,
+          "control": 20,
+          "ok": true
+        },
+        {
+          "check": "событий только у полей буфера (NO2, SO2)",
+          "value": [
+            73,
+            28
+          ],
+          "control": [
+            73,
+            28
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: полей равнины на фоне",
+          "value": 151,
+          "control": 151,
+          "ok": true
+        },
+        {
+          "check": "NO2: полей буфера и внешнего эталона на фоне",
+          "value": 92,
+          "control": 92,
+          "ok": true
+        },
+        {
+          "check": "SO2: полей равнины на фоне",
+          "value": 111,
+          "control": 111,
+          "ok": true
+        },
+        {
+          "check": "SO2: полей буфера и внешнего эталона на фоне",
+          "value": 186,
+          "control": 186,
+          "ok": true
+        }
+      ],
+      "checks_failed": 0,
+      "scope": "цветом события у полей равнины (поле относится к равнине, если внутри неё с акваторией Обской губы лежит не менее трети его площади, решение автора 2026-12-05); события только у полей буфера серым знаком как окружение",
+      "event_rule": "событие = записи одного пролёта в пределах 25 км (event_id); «надёжные», если надёжна хотя бы одна запись; без помех, если все записи в квоте; у полей равнины, если хотя бы одна запись относится к полю равнины; знак в среднем центроиде групп записей",
+      "counts_inside": {
+        "NO2": {
+          "events": 49,
+          "quota": 19
+        },
+        "SO2": {
+          "events": 18,
+          "quota": 15,
+          "reliable": 4,
+          "reliable_quota": 3,
+          "candidate_only": 14,
+          "candidate_only_quota": 12,
+          "quota_undefined_events": 2
+        }
+      },
+      "counts_whole_domain": {
+        "NO2": {
+          "events": 122,
+          "buffer_only": 73
+        },
+        "SO2": {
+          "events": 46,
+          "buffer_only": 28,
+          "norilsk_records": 4,
+          "norilsk_reliable": 3
+        }
+      },
+      "fields_background": {
+        "NO2": {
+          "inside": 151,
+          "around": 92
+        },
+        "SO2": {
+          "inside": 111,
+          "around": 186
+        }
+      },
+      "plain_json_role": "только сверка (не вход рисунка)",
+      "basemap": "та же, что у рис. 2: локальные слои без сети; проекция +proj=aea +lat_0=62 +lon_0=76 +lat_1=52 +lat_2=70 +datum=WGS84 +units=m +no_defs"
+    },
+    "fig5_reference_match": {
+      "figure": 5,
+      "script": "src/py/v3/fig_v3_5_reference.py",
+      "script_sha256": "f8635bba5b404db0317034b4057d13c792259b3042051b9c02d0cf406ee5e23e",
+      "common_module_sha256": "0a3614f5f1ffbcf34085a8f4eead187bbeb2d0cd4a9e5644d7863aed4f47c16c",
+      "command": "python src/py/v3/fig_v3_5_reference.py",
+      "run_date": "2026-12-04",
+      "git_head_at_run": "8aa6aff",
+      "python": "3.12.10",
+      "matplotlib": "3.10.8",
+      "catalog_version": "3.5.0",
+      "inputs": [
+        {
+          "path": "supplement/no2-so2/data/checks/reference_comparison.json",
+          "sha256": "6da8711f12d0bce1dad16597c46c5397f62aaa536ce79e1e39a50d99ab436d48"
+        },
+        {
+          "path": "supplement/no2-so2/data/checks/reference_chance_v350.json",
+          "sha256": "4f90e015c50b273efc11b7a9cf10b4726b41b2afc2896cccb892328058f0fa54"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "article/v3_paper/figures/fig5_reference_match_300dpi.png",
+          "sha256": "395f2443d5a4293169f0f5323aa63eec9a7361efe5685f683d8e3b277caec0d3"
+        },
+        {
+          "path": "article/v3_paper/figures/fig5_reference_match_300dpi.svg",
+          "sha256": "90ade88fba2bad415929907ff0604267336c0940ff7433b7e7d8e8df54964838"
+        }
+      ],
+      "checks": [
+        {
+          "check": "NO2: исходов вне четырёх классов",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "NO2: внешних источников в области",
+          "value": 38,
+          "control": 38,
+          "ok": true
+        },
+        {
+          "check": "NO2: найдено",
+          "value": 38,
+          "control": 38,
+          "ok": true
+        },
+        {
+          "check": "NO2: внутри полигона",
+          "value": 38,
+          "control": 38,
+          "ok": true
+        },
+        {
+          "check": "NO2: не далее 25 км",
+          "value": 25,
+          "control": 25,
+          "ok": true
+        },
+        {
+          "check": "NO2: не найдено, группа из 1-3 ячеек в 15 км",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "NO2: найденное совпадает с reference_chance_v350.json",
+          "value": [
+            38,
+            25,
+            38
+          ],
+          "control": [
+            38,
+            25,
+            38
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: верхний квартиль, найдено из всех",
+          "value": [
+            10,
+            10
+          ],
+          "control": [
+            10,
+            10
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: исходов вне четырёх классов",
+          "value": 0,
+          "control": 0,
+          "ok": true
+        },
+        {
+          "check": "SO2: внешних источников в области",
+          "value": 24,
+          "control": 24,
+          "ok": true
+        },
+        {
+          "check": "SO2: найдено",
+          "value": 16,
+          "control": 16,
+          "ok": true
+        },
+        {
+          "check": "SO2: внутри полигона",
+          "value": 12,
+          "control": 12,
+          "ok": true
+        },
+        {
+          "check": "SO2: не далее 25 км",
+          "value": 16,
+          "control": 16,
+          "ok": true
+        },
+        {
+          "check": "SO2: не найдено, группа из 1-3 ячеек в 15 км",
+          "value": 8,
+          "control": 8,
+          "ok": true
+        },
+        {
+          "check": "SO2: найденное совпадает с reference_chance_v350.json",
+          "value": [
+            12,
+            16,
+            16
+          ],
+          "control": [
+            12,
+            16,
+            16
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: верхний квартиль, найдено из всех",
+          "value": [
+            6,
+            6
+          ],
+          "control": [
+            6,
+            6
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: внутри равнины и в буфере",
+          "value": [
+            17,
+            21
+          ],
+          "control": [
+            17,
+            21
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: не далее 50 км",
+          "value": 32,
+          "control": 32,
+          "ok": true
+        },
+        {
+          "check": "NO2: только внутри полигона (дальше 25 км)",
+          "value": 13,
+          "control": 13,
+          "ok": true
+        },
+        {
+          "check": "NO2: из них не далее 25 км от пика подъядра",
+          "value": 10,
+          "control": 10,
+          "ok": true
+        },
+        {
+          "check": "SO2: внутри равнины, найдено из всех",
+          "value": [
+            4,
+            6
+          ],
+          "control": [
+            4,
+            6
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: доля найденных, %",
+          "value": 67,
+          "control": 67,
+          "ok": true
+        },
+        {
+          "check": "SO2: ненайденные только в двух нижних квартилях",
+          "value": true,
+          "control": true,
+          "ok": true
+        },
+        {
+          "check": "SO2: наибольшая эмиссия ненайденных не выше 37,2 кт/год",
+          "value": true,
+          "control": true,
+          "ok": true
+        },
+        {
+          "check": "SO2: медиана эмиссии ненайденных и найденных, кт/год",
+          "value": [
+            18.0,
+            66.9
+          ],
+          "control": [
+            18.0,
+            66.9
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: wmax групп у ненайденных (мин, макс)",
+          "value": [
+            1.86,
+            2.63
+          ],
+          "control": [
+            1.86,
+            2.63
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: размер группы у ненайденных от 1 до 3 ячеек",
+          "value": true,
+          "control": true,
+          "ok": true
+        },
+        {
+          "check": "SO2: Троицкая ГРЭС (Troitsk) среди ненайденных, кт/год",
+          "value": [
+            2.5
+          ],
+          "control": [
+            2.5
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: случайный уровень найденных, % (среднее, 5%, 95%)",
+          "value": [
+            16.7,
+            5.7,
+            28.6
+          ],
+          "control": [
+            16.7,
+            5.7,
+            28.6
+          ],
+          "ok": true
+        },
+        {
+          "check": "SO2: случайный уровень найденных, % (среднее, 5%, 95%)",
+          "value": [
+            8.9,
+            0.0,
+            21.7
+          ],
+          "control": [
+            8.9,
+            0.0,
+            21.7
+          ],
+          "ok": true
+        },
+        {
+          "check": "NO2: случайный уровень, полигоны и 25 км, %",
+          "value": [
+            9.7,
+            18.9,
+            11.0,
+            2.9,
+            21.6
+          ],
+          "control": [
+            9.7,
+            18.9,
+            11.0,
+            2.9,
+            21.6
+          ],
+          "ok": true
+        },
+        {
+          "check": "доли площади полигонов и зон приёмки, % (NO2, SO2)",
+          "value": [
+            5.0,
+            10.9,
+            1.1,
+            6.5
+          ],
+          "control": [
+            5.0,
+            10.9,
+            1.1,
+            6.5
+          ],
+          "ok": true
+        },
+        {
+          "check": "полей без внешнего аналога (NO2, SO2)",
+          "value": [
+            217,
+            271
+          ],
+          "control": [
+            217,
+            271
+          ],
+          "ok": true
+        }
+      ],
+      "checks_failed": 0,
+      "baseline": "vs reference, не vs ground truth (CLAUDE.md §3.3)",
+      "outcome_rule": "poly25: match_polygon и match_25km; poly: только match_polygon; near25: только match_25km; miss: threshold_status near_threshold",
+      "rows": {
+        "NO2": {
+          "Q1 ≤ 6.17": {
+            "poly25": 4,
+            "poly": 6,
+            "near25": 0,
+            "miss": 0,
+            "n": 10
+          },
+          "Q2 6.17-9.86": {
+            "poly25": 7,
+            "poly": 2,
+            "near25": 0,
+            "miss": 0,
+            "n": 9
+          },
+          "Q3 9.86-20.1": {
+            "poly25": 5,
+            "poly": 4,
+            "near25": 0,
+            "miss": 0,
+            "n": 9
+          },
+          "Q4 > 20.1": {
+            "poly25": 9,
+            "poly": 1,
+            "near25": 0,
+            "miss": 0,
+            "n": 10
+          },
+          "all": {
+            "poly25": 25,
+            "poly": 13,
+            "near25": 0,
+            "miss": 0,
+            "n": 38
+          }
+        },
+        "SO2": {
+          "Q1 ≤ 24.7": {
+            "poly25": 0,
+            "poly": 0,
+            "near25": 2,
+            "miss": 4,
+            "n": 6
+          },
+          "Q2 24.7-37.2": {
+            "poly25": 1,
+            "poly": 0,
+            "near25": 1,
+            "miss": 4,
+            "n": 6
+          },
+          "Q3 37.2-96.1": {
+            "poly25": 5,
+            "poly": 0,
+            "near25": 1,
+            "miss": 0,
+            "n": 6
+          },
+          "Q4 > 96.1": {
+            "poly25": 6,
+            "poly": 0,
+            "near25": 0,
+            "miss": 0,
+            "n": 6
+          },
+          "all": {
+            "poly25": 12,
+            "poly": 0,
+            "near25": 4,
+            "miss": 8,
+            "n": 24
+          }
+        }
+      },
+      "chance_found": {
+        "NO2": {
+          "mean": 0.1669,
+          "p05": 0.0571,
+          "p95": 0.2857
+        },
+        "SO2": {
+          "mean": 0.0885,
+          "p05": 0.0,
+          "p95": 0.2174
+        }
+      }
+    }
+  },
+  "hash_basis": "sha256 скриптов (script_sha256, common_module_sha256) и входов (inputs) сняты с байтов, которые хранит git: git show HEAD:<путь> при коммите git_head_at_run; рабочая копия при core.autocrlf=true может отличаться переводом строки (CRLF), её байты не хешируются. Выходы (outputs) хешируются по записанным файлам: PNG двоичные, SVG и этот файл записаны с LF и хранятся в git с LF (.gitattributes: text eol=lf), поэтому совпадают с байтами в git. Если файла нет в HEAD или рабочая копия изменена, его путь указан в not_from_git_head, а хеш снят с рабочей копии."
+}

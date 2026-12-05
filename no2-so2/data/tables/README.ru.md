@@ -2,34 +2,34 @@
 
 [English version](README.en.md) · [Словарь данных](../DATA_DICTIONARY.ru.md) · [Методика](../../METHODS.ru.md)
 
-Табл. 1 статьи и дополнительные таблицы S1-S8 в машиночитаемом виде (в редакции статьи от 2026-12-03 бывшие табл. 2 и 3 вынесены в дополнительные материалы как S7 и S8) (CSV, UTF-8, разделитель запятая, десятичная точка). Все таблицы, кроме S6, строит скрипт [`code/py/supplement/build_tables_v3.py`](../../code/py/supplement/build_tables_v3.py) из файлов `data/catalog/`, `data/episodes/` и `data/checks/`; sha256 входов и выходов записаны в [`tables_provenance.json`](tables_provenance.json). Повторный запуск скрипта даёт те же байты. Доли в процентах (`*_pct`) округлены до 0,1; интервалы 95% (`ci95_lo_pct`, `ci95_hi_pct`) пуассоновские: для отношения отрицательных полей к положительным интервал Гарвуда по числу отрицательных полей, для эпизодов точный интервал.
+Табл. 1 статьи и дополнительные таблицы S1-S9 в машиночитаемом виде (бывшие табл. 2 и 3 статьи вынесены в дополнительные материалы как S7 и S8; результаты статьи даны только по полям равнины, состав каталога по всей области расчёта вынесен в табл. S9) (CSV, UTF-8, разделитель запятая, десятичная точка). Все таблицы, кроме S6, строит скрипт [`code/py/supplement/build_tables_v3.py`](../../code/py/supplement/build_tables_v3.py) из файлов `data/catalog/`, `data/episodes/` и `data/checks/`; поля равнины в табл. 1 отбираются по таблице принадлежности `data/checks/plain_membership_v350.csv`, а столбцы `inside_*` табл. S3, S5 и S8 считают поля по признаку каталога `position` (центроид внутри равнины), по которому подбирались пороги; sha256 входов и выходов записаны в [`tables_provenance.json`](tables_provenance.json). Повторный запуск скрипта даёт те же байты. Доли в процентах (`*_pct`) округлены до 0,1; интервалы 95% (`ci95_lo_pct`, `ci95_hi_pct`) пуассоновские: для отношения отрицательных полей к положительным интервал Гарвуда по числу отрицательных полей, для эпизодов точный интервал.
 
 ## Где таблицы используются в статье
 
 | Файл | Место в статье | Источник данных |
 |---|---|---|
-| [`table1_catalog_composition.csv`](table1_catalog_composition.csv) | табл. 1 (раздел «Результаты», состав каталога внутри равнины и во всей области расчёта) | `catalog/sources_*.geojson`, записи `level = field` |
+| [`table1_catalog_composition.csv`](table1_catalog_composition.csv) | табл. 1 статьи (раздел «Результаты», состав полей равнины: столбцы `*_inside_region`) и дополнительная табл. S9 (состав по всей области расчёта: столбцы `*_computation_domain`; раздел «Территория, данные и методика») | `catalog/sources_*.geojson`, записи `level = field`; `checks/plain_membership_v350.csv` |
 | [`tableS1_external_catalogues.csv`](tableS1_external_catalogues.csv) | раздел «Валидация», внешние каталоги: пособытийный результат, в том числе восемь ненайденных источников SO₂ с группой из 1-3 ячеек; случайный уровень совпадений в `checks/reference_chance_v350.json` | `checks/reference_comparison.json` |
 | [`tableS2_synthetic_signal.csv`](tableS2_synthetic_signal.csv) | раздел «Валидация», синтетический сигнал: полная таблица по амплитудам и площадкам | `checks/synthetic_v2_*_2021-2022.json` |
 | [`tableS3_sensitivity_threshold.csv`](tableS3_sensitivity_threshold.csv) | раздел «Валидация», чувствительность: сдвиг порога выделения и минимум ячеек | `checks/sensitivity_v350.json` |
 | [`tableS4_confidence_level_buffer.csv`](tableS4_confidence_level_buffer.csv) | раздел «Валидация», чувствительность: уровень уверенности t в буфере | `checks/sensitivity_v350.json` |
 | [`tableS5_so2_seam_shortening.csv`](tableS5_so2_seam_shortening.csv) | раздел «Валидация», каталоги SO₂ за 2019-2024 и 2020-2025 гг. | `checks/shortening_control_so2.json`, `checks/sensitivity_v350.json` |
 | [`tableS6_s_vs_mad.csv`](tableS6_s_vs_mad.csv) | раздел «Валидация», замена S на классическое медианное абсолютное отклонение | выборка четырёх месяцев на газ (в пакет не входит) |
-| [`tableS7_episode_threshold.csv`](tableS7_episode_threshold.csv) | дополнительные материалы, перебор Z эпизодов (раздел «Результаты»: «развёртка подбора Z приведена в дополнительных материалах, табл. S7»; до редакции 2026-12-03 табл. 2) | член `config.z_sweep` и `config.acceptance` файлов `episodes/episodes_*.geojson` |
+| [`tableS7_episode_threshold.csv`](tableS7_episode_threshold.csv) | дополнительные материалы, перебор Z эпизодов (раздел «Валидация»: «развёртка подбора Z приведена в дополнительных материалах, табл. S7»; до редакции 2026-12-03 табл. 2) | член `config.z_sweep` и `config.acceptance` файлов `episodes/episodes_*.geojson` |
 | [`tableS8_null_control.csv`](tableS8_null_control.csv) | дополнительные материалы, нулевой контроль (раздел «Валидация»: «полная развёртка по порогам дана в дополнительных материалах, табл. S8»; до редакции 2026-12-03 табл. 3) | `checks/null_control_*_2019-2025.json` |
 
 Сверка входа внешних каталогов (Beirle et al.: 1139 строк файла при 1139 заявленных; Fioletov et al.: 780 при 759, +2,8%) записана в `checks/reference_comparison.json`, блок `gases.{NO2,SO2}.reference.verification`, вместе с адресом и sha256 скачанного файла.
 
 ---
 
-## Таблица 1. Состав каталога
+## Таблицы 1 и S9. Состав каталога
 
-Первый столбец `Показатель` содержит код строки; затем по два столбца на газ: `NO2_inside_region` и `SO2_inside_region` (поля внутри равнины) и `NO2_computation_domain` и `SO2_computation_domain` (вся область расчёта: равнина, буфер и внешний эталон). Считаются только поля (без подъядер). Значения совпадают с табл. 1 статьи (редакция 2026-12-03); проверочный скрипт сверяет все ячейки.
+Первый столбец `Показатель` содержит код строки; затем по два столбца на газ: `NO2_inside_region` и `SO2_inside_region` (поля равнины) и `NO2_computation_domain` и `SO2_computation_domain` (вся область расчёта: равнина, буфер и внешний эталон). Считаются только поля (без подъядер). Столбцы `*_inside_region` дают табл. 1 статьи (в статье строки типов без полей равнины опущены): в них поля, у которых не менее трети площади лежит внутри равнины с акваторией Обской губы (`class_article = plain` в `checks/plain_membership_v350.csv`; [METHODS, раздел 1.1](../../METHODS.ru.md)). Имя столбцов совпадает с кодом признака `position`, но отбор идёт по таблице принадлежности. Столбцы `*_computation_domain` дают дополнительную табл. S9, их строки `fields_buffer` и `fields_external_reference` считаются по признаку `position` (центроид). Проверочный скрипт сверяет все ячейки.
 
 | `Показатель` | Смысл |
 |---|---|
 | `fields_total` | всего полей |
-| `fields_buffer`, `fields_external_reference` | из них в буфере 300 км и у внешнего эталона; в столбцах «внутри равнины» пусто |
+| `fields_buffer`, `fields_external_reference` | из них в буфере 300 км и у внешнего эталона по признаку `position`; в столбцах равнины пусто |
 | `tier_catalogue`, `tier_candidate` | основных (от 8 ячеек) и малых (4-7 ячеек) полей; коды признака `tier` |
 | `confident`, `probable` | по уверенности |
 | `type_energy` ... `type_unattributed` | по типу источника (`source_type`) |
@@ -84,8 +84,8 @@
 
 | Столбец | Смысл |
 |---|---|
-| `inside_positive`, `inside_positive_catalogue`, `inside_positive_candidate` | полей на равнине всего, основных и малых |
-| `inside_negative`, `inside_ratio_pct`, `inside_ci95_*` | отрицательных полей на равнине, отношение и интервал Гарвуда |
+| `inside_positive`, `inside_positive_catalogue`, `inside_positive_candidate` | полей с центроидом внутри равнины всего, основных и малых |
+| `inside_negative`, `inside_ratio_pct`, `inside_ci95_*` | отрицательных полей с центроидом внутри равнины, отношение и интервал Гарвуда |
 | `buffer_positive`, `buffer_negative`, `buffer_ratio_pct`, `buffer_ci95_*` | то же в буфере |
 | `base_fields` | полей базового каталога |
 | `mutual_matched`, `mutual_share_pct` | полей базового каталога, у которых есть поле варианта с взаимным перекрытием (пересечение не меньше половины площади каждого из двух полей), и их доля |
@@ -112,7 +112,7 @@
 |---|---|
 | `period`, `excluded_year` | период и исключённый год |
 | `fields_*`, `tier_*` | полей по положению и размеру (основные, малые) |
-| `inside_negative`, `inside_ratio_pct`, `inside_ci95_*` | нулевой контроль на равнине |
+| `inside_negative`, `inside_ratio_pct`, `inside_ci95_*` | нулевой контроль у полей с центроидом внутри равнины |
 | `mutual_matched_of_297`, `mutual_share_pct`, `any_overlap_*`, `mutual_share_{inside,buffer,catalogue}_pct` | полей каталога 2019-2025 гг., сохранившихся с взаимным перекрытием (и с любым пересечением), всего и по положению и ярусу |
 | `disappeared`, `disappeared_{inside,buffer,external,catalogue}` | выпавших полей каталога 2019-2025 гг. |
 | `fields_active_in_excluded_year`, `disappeared_of_active` | полей, активных в исключённом году, и выпавших среди них |
@@ -158,7 +158,7 @@
 | Столбец | Смысл |
 |---|---|
 | `gas`, `z_min`, `adopted` | газ, порог, принят ли порог (`true` у 2,8 для NO₂ и 1,8 для SO₂) |
-| `inside_positive`, `inside_negative` | полей на положительном и отрицательном растрах устойчивости внутри равнины |
+| `inside_positive`, `inside_negative` | полей с центроидом внутри равнины на положительном и отрицательном растрах устойчивости (отношение при отнесении по доле площади: `checks/plain_null_control_v350.json`) |
 | `inside_ratio_pct`, `inside_ci95_lo_pct`, `inside_ci95_hi_pct` | их отношение и интервал Гарвуда 95% |
 | `buffer_positive`, `buffer_negative`, `buffer_ratio_pct` | то же в буфере |
 | `external_positive`, `external_negative` | то же у внешнего эталона |

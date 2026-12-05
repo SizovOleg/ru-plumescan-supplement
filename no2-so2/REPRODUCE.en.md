@@ -24,15 +24,17 @@ import pandas as pd
 
 cat = pd.read_csv("data/catalog/catalog_NO2_2019-2025.csv")
 fields = cat[cat.level == "field"]                       # 243 clusters; the 30 subcores are dropped
-plain = fields[fields.position == "inside_region"]       # 137 clusters within the plain
-print(plain.tier.value_counts())                         # catalogue 84 (main), candidate 53 (small)
+member = pd.read_csv("data/checks/plain_membership_v350.csv")
+plain_ids = member[(member.gas == "NO2") & (member.class_article == "plain")].id
+plain = fields[fields.id.isin(plain_ids)]                # 151 plain clusters
+print(plain.tier.value_counts())                         # catalogue 88 (main), candidate 63 (small)
 
 ser = pd.read_csv("data/series/monthly_NO2_2019-2025.csv")
 f001 = ser[(ser.id == "NO2-F001") & (ser.observed)]      # observed months of cluster NO2-F001
 print(f001[["year", "month", "exc", "z", "bg", "bg_mad"]].head())
 ```
 
-Column, background and spread values in the files are in µmol/m². A month without observations is stored as a row with `observed = False` and empty enhancement values, not as zero.
+The plain clusters are selected by the membership table (at least one third of the cluster area inside the plain with the Ob Bay water area, [METHODS, section 1.1](METHODS.en.md)); the catalogue property `position` describes the centroid location. Column, background and spread values in the files are in µmol/m². A month without observations is stored as a row with `observed = False` and empty enhancement values, not as zero.
 
 ---
 
@@ -47,12 +49,15 @@ python no2-so2/code/py/supplement/verify_no2_so2.py
 (from the repository root; the script can be run from any directory). The checks are:
 
 1. sha256 of the data files against the values recorded in the paper's number registry, and the link between the catalogue and the null control report (sha256 in the GeoJSON header);
-2. the numbers of sections 3 and 4 of the paper recomputed from the files themselves: catalogue composition, attribution types and bases, series coverage, episodes and their tiers, comparison with external catalogues;
-3. Table 1 (five columns, every value against Table 1 of the manuscript) and Tables S1-S8 against the manuscript values and against `tables_provenance.json`; the CSV export of the catalogue against the GeoJSON;
+2. the paper's numbers for the whole computation domain (methods, validation, supplementary tables) recomputed from the files themselves: catalogue composition, attribution types and bases, series coverage, episodes and their tiers, comparison with external catalogues;
+3. the file of Tables 1 and S9 (five columns: clusters of the plain and the whole computation domain): the plain columns against the report [`data/checks/plain_only_v350.json`](data/checks/plain_only_v350.json) and against a recount from the GeoJSON and the membership table, the whole-domain columns and Tables S1-S8 against the manuscript values, all against `tables_provenance.json`; the CSV export of the catalogue against the GeoJSON;
 4. sha256 of the code against [`code/MANIFEST.json`](code/MANIFEST.json) and against the script sha256 values recorded in the check reports;
-5. the full sha256 of the frozen inputs (catalogue, series, episodes, plain outline, comparison report) and the review figures from `data/checks/review_checks_v350.json` and `data/checks/reference_chance_v350.json`.
+5. the full sha256 of the frozen inputs (catalogue, series, episodes, plain outline, comparison report) and the review figures from `data/checks/review_checks_v350.json` and `data/checks/reference_chance_v350.json`;
+6. the paper's numbers for clusters of the plain (Results and Table 1): the only reference is the report [`data/checks/plain_only_v350.json`](data/checks/plain_only_v350.json), and the code holds no plain numbers. Recomputed from the catalogue, series, episode and appeared-cluster files and compared with the report: the number of clusters and subcores, size and confidence, cells and area, the largest cluster, attribution types and bases, flags, active years, series coverage, the active season by year, appeared and disappeared clusters, episode events and records by tier, the interference-free sample, nearby fires, medians of the normalised value. Gas pairs and their chance expectation are checked for consistency with the recount and with `co_occurrence_v350.json`, and the whole-domain L2 version steps against `product_break_check.json`. The plain clusters are taken from the membership table [`data/checks/plain_membership_v350.csv`](data/checks/plain_membership_v350.csv). Also checked: the rule assigning clusters to the plain (the report's `scope` member), the sha256 of the report inputs against the package files and the provenance hashes against the catalogue;
+7. the membership table and the null control under the area-share assignment. Area shares cannot be recomputed without geometry packages, so consistency is checked: CSV against JSON over all rows and columns; every catalogue cluster in exactly one row, with position, size, type, cells, area and flags as in the catalogue; the cluster class against the rule (at least one third of the area with the bay, otherwise the catalogue class); the summary (plain clusters by gas, added and excluded clusters, clusters crossing the boundary, sensitivity to the share threshold) against a recount from the rows; the rule and the added clusters in the plain report against the table; the bay outline against the rule (area, radius, window, seed point). From the report [`data/checks/plain_null_control_v350.json`](data/checks/plain_null_control_v350.json): provenance and thresholds against the catalogue, raster sha256 and centroid-based cluster counts against the final control of the catalogue, positive cluster counts by area share against the membership table, ratios and 95% intervals (Garwood, recomputed without SciPy) against the cluster counts, the centroid-based threshold grid against the sweep in `null_control_*_2019-2025.json`, and the threshold choice by the 5% rule (`same_threshold_choice`);
+8. the figures in [`figures/`](figures/) against [`figures/figures_provenance.json`](figures/figures_provenance.json): sha256 of the PNG and SVG files, the scripts and the inputs present in the package (an input stored in the package with CRLF is compared with its LF bytes); the map base layers are not part of the package, and the check lists them separately.
 
-Expected result: `170 из 170 проверок пройдены` (170 of 170 checks passed), exit code 0.
+Expected result: `333 из 333 проверок пройдены` (333 of 333 checks passed), exit code 0.
 
 **Line endings.** Some data files were written by the pipeline with CRLF line endings, and their sha256 values in the paper refer to those bytes. The [`.gitattributes`](.gitattributes) file stops git from converting the data files, so a clone on any platform has the published bytes. Code and documents are stored with LF. Some reports recorded the sha256 of a script from its CRLF copy; check 4 accepts both variants and states which one matched.
 
@@ -67,7 +72,26 @@ python code/py/supplement/export_catalog_v3.py
 python code/py/supplement/build_tables_v3.py
 ```
 
-The first script exports the catalogue GeoJSON to `data/catalog/catalog_*.csv` (properties without geometry, lists and dictionaries as JSON strings). The second builds Table 1 and Tables S1-S5, S7 and S8 from the files in `data/catalog/`, `data/episodes/` and `data/checks/` and writes `tables_provenance.json` with the sha256 of the inputs and outputs. Table S6 is built only when the sample is given with the `--s-vs-mad` option; the sample is not part of the package, and without the option the published `tableS6_s_vs_mad.csv` is kept. A rerun produces the same bytes as in the package, which the verification in section 2 confirms.
+The first script exports the catalogue GeoJSON to `data/catalog/catalog_*.csv` (properties without geometry, lists and dictionaries as JSON strings). The second builds the file of Tables 1 and S9 and Tables S1-S5, S7 and S8 from the files in `data/catalog/`, `data/episodes/` and `data/checks/` and writes `tables_provenance.json` with the sha256 of the inputs and outputs. Table S6 is built only when the sample is given with the `--s-vs-mad` option; the sample is not part of the package, and without the option the published `tableS6_s_vs_mad.csv` is kept. A rerun produces the same bytes as in the package, which the verification in section 2 confirms.
+
+**Assignment to the plain and numbers for the plain clusters.** The script [`code/py/v3/plain_membership_v350.py`](code/py/v3/plain_membership_v350.py) builds the table assigning clusters to the plain and the Ob Bay water outline ([METHODS, section 1.1](METHODS.en.md)); the script [`code/py/v3/plain_only_v350.py`](code/py/v3/plain_only_v350.py) repeats the counters of the paper's number registry on the clusters assigned to the plain by this table. Earth Engine is not needed; the scripts need numpy, shapely and pyproj from [`code/requirements.txt`](code/requirements.txt) and the working directory of section 4.2 with the finished catalogue, series, episode and report files. They take no arguments and are run from the root of the working directory, the membership table first:
+
+```
+python src/py/v3/plain_membership_v350.py
+python src/py/v3/plain_only_v350.py
+```
+
+Inputs of the membership table: `docs/v3/catalog_v350/sources_*.geojson` and the plain outline `supplement/data/zapsib_boundary.geojson`; outputs `plain_membership_v350.json`, `.csv`, `.md` and `plain_ob_bay_water_v350.geojson` in `docs/v3/catalog_v350/` (in the package: [`data/checks/`](data/checks/)). Inputs of the plain numbers: `docs/v3/catalog_v350/` (`sources_*.geojson`, `monthly_*.csv`, `seasonal_cycle.json`, `product_break_check.json`, `co_occurrence_v350.json`, `appear_disappear_v350.json`, `review_checks_v350.json`, `plain_membership_v350.json`), `docs/v3/episodes_v350/episodes_*.{csv,geojson}`, `docs/v3/l2_processor_versions.json` and the plain outline; the output `plain_only_v350.md` and `.json` is written to `docs/v3/catalog_v350/` (in the package: [`data/checks/plain_only_v350.md`](data/checks/plain_only_v350.md) and [`data/checks/plain_only_v350.json`](data/checks/plain_only_v350.json)). Before writing, `plain_only_v350.py` repeats the same counters on all catalogue clusters and compares them with the finished reports `seasonal_cycle.json`, `product_break_check.json`, `co_occurrence_v350.json` and `review_checks_v350.json`; if they disagree, it stops and writes nothing. A rerun on the package files gives the same reports except for the run date (the `date` member of the JSON and the date in the md text).
+
+**Figures of the paper.** The figures in [`figures/`](figures/) are built by [`code/py/v3/fig_v3_2_sources_map.py`](code/py/v3/fig_v3_2_sources_map.py) (Fig. 1), [`fig_v3_3_seasonal.py`](code/py/v3/fig_v3_3_seasonal.py) (Fig. 2) and [`fig_v3_4_episodes_map.py`](code/py/v3/fig_v3_4_episodes_map.py) (Fig. 3) with the shared module [`fig_v3_common.py`](code/py/v3/fig_v3_common.py); they need matplotlib, pandas, geopandas and pyproj from [`code/requirements.txt`](code/requirements.txt) and the DejaVu Sans font. From the root of the working directory (section 4.2):
+
+```
+python src/py/v3/fig_v3_2_sources_map.py
+python src/py/v3/fig_v3_3_seasonal.py
+python src/py/v3/fig_v3_4_episodes_map.py
+```
+
+The scripts read the package data at `supplement/no2-so2/data/`, the membership table, the bay outline, the plain report and `seasonal_cycle.json` from `docs/v3/catalog_v350/`, the plain outline from `supplement/data/`, and the maps (Figs. 1 and 3) also the base layers `data/map_layers/admin1.geojson` and `rivers.geojson` (GAUL 2015 administrative units and HydroSHEDS rivers), which are not part of the package (section 4.4). The figures are written to `article/v3_paper/figures/`, where `figures_provenance.json` is updated: the command, the Python and matplotlib versions, the sha256 of the script and the inputs (in a git repository from the committed bytes, otherwise from the working copy, marked `not_from_git_head`), the sha256 of the outputs and the checks of the numbers in the figure against control values (`checks`). Fig. 2 can be built from the package alone.
 
 ---
 
@@ -92,8 +116,11 @@ The scripts locate their inputs relative to the root of the working directory (`
 | `src/py/v3/` | [`code/py/v3/`](code/py/v3/) of this part |
 | `src/py/rca/` | [`../code/py/rca/`](../code/py/rca/) of the methane part (module `detection_ch4`: annulus weight matrix and the 1.4826 factor) |
 | `supplement/data/zapsib_boundary.geojson` | [`../data/zapsib_boundary.geojson`](../data/zapsib_boundary.geojson) |
-| `docs/v3/catalog_v350/` | catalogue directory of version 3.5.0: persistence rasters, the catalogue, series and reports are written to and read from here; for steps that start from the finished catalogue, copy `data/catalog/sources_*.geojson` and `data/checks/*.json` here |
-| `docs/v3/episodes_v350/` | episode directory of version 3.5.0 |
+| `docs/v3/catalog_v350/` | catalogue directory of version 3.5.0: persistence rasters, the catalogue, series and reports are written to and read from here; for steps that start from the finished catalogue, copy `data/catalog/sources_*.geojson`, `data/series/monthly_*.csv`, `data/checks/*.json` and `data/checks/plain_ob_bay_water_v350.geojson` here |
+| `docs/v3/episodes_v350/` | episode directory of version 3.5.0; for steps that start from the finished episodes, copy `data/episodes/*` here |
+| `supplement/no2-so2/data/` | [`data/`](data/) of this part; read by the figure scripts |
+| `data/map_layers/` | base layers for the maps of Figs. 1 and 3 (`admin1.geojson`, `rivers.geojson`); not part of the package |
+| `docs/v3/l2_processor_versions.json` | [`data/checks/l2_processor_versions.json`](data/checks/l2_processor_versions.json): L2 processor versions by month; read by `mark_product_versions.py`, `product_break_check.py` and `plain_only_v350.py` |
 
 The commands below are run from the root of the working directory.
 
@@ -117,6 +144,7 @@ The commands below are run from the root of the working directory.
 | sensitivity package | `python src/py/v3/sensitivity_v350.py --gases NO2,SO2` | Tables S3, S4 |
 | spot checks from the review | `python src/py/v3/review_checks_v350.py` | `review_checks_v350.json`; needs the persistence rasters `pers_*` (section above) and the reports `null_control_*_check.json` |
 | chance level of matches with external catalogues | `python src/py/v3/reference_chance_v350.py` | `reference_chance_v350.json`; at zero shift the count must equal `reference_comparison.json` |
+| null control under the area-share assignment | `python src/py/v3/plain_null_control_v350.py --lower-grid` | `plain_null_control_v350.json` and `.md`; also needs `null_control_*_check.json` and the membership table `plain_membership_v350.json` |
 | comparison with external catalogues | `python src/py/v3/compare_reference_catalogs.py --period 2019-2025 --radii 25,50` | Table S1; the external catalogue files are downloaded to `data/refs/`: the supplement to the paper for Beirle et al., the file `Catalogue_SO2_2025.xls` from so2.gsfc.nasa.gov for Fioletov et al.; no registration is needed |
 
 **Monthly layers.** The collections `monthly_{NO2,SO2}_v350` are open. They are the input for the persistence rasters (`catalog_build.py --steps pers`, with `--negate` for the sign-inverted raster), the monthly series of the records (`--steps monthly`) and the synthetic experiment:
@@ -125,6 +153,8 @@ The commands below are run from the root of the working directory.
 python src/py/v3/synthetic_injection.py --gas NO2 --years 2021-2022 --amplitudes 0,3,6,12,24
 python src/py/v3/synthetic_injection.py --gas SO2 --years 2021-2022 --amplitudes 0,80,160,320,640,1280
 ```
+
+**L2 processor versions.** The monthly table of L2 processor versions is built by `python src/py/v3/l2_processor_versions.py` from the granule metadata of the open collections `COPERNICUS/S5P/OFFL/L3_NO2` and `L3_SO2` (read-only, no assets are created). The finished table is [`data/checks/l2_processor_versions.json`](data/checks/l2_processor_versions.json); from it `mark_product_versions.py` sets the series column `l2_processor` and the `product_break` member of the SO₂ catalogue.
 
 ### 4.4. What needs closed inputs
 
@@ -135,11 +165,11 @@ The following inputs are not part of the package, so the corresponding steps can
 | clean cell mask `industrial/clean_mask_v35` and the methane line registry `industrial/source_points` | monthly layer computation (`export_monthly.py`), the `clean` band of the persistence rasters | the monthly layers and persistence rasters are open in Earth Engine |
 | attribution facility registry (`docs/v3/registry/`) | `attribute.py` | catalogue properties `objects`, `source_type`, `attribution_basis` |
 | list of SO₂ regional bias areas | `flag_artefacts.py` | the `regional_bias` flag |
-| table of L2 processor versions from granule metadata | `mark_product_versions.py` | series column `l2_processor`, member `product_break` of the SO₂ catalogue |
 | monthly median levels for episodes (`episodes_v350/vm_*`) and the enrichment cache | `episodes_export.py`, `episodes_build.py` | episode files |
 | sample for Table S6 | `s_vs_mad_sample.py` | `tableS6_s_vs_mad.csv` |
+| map base layers `data/map_layers/admin1.geojson` and `rivers.geojson` (GAUL 2015 administrative units and HydroSHEDS rivers) | `fig_v3_2_sources_map.py`, `fig_v3_4_episodes_map.py` | Figs. 1 and 3 in `figures/` |
 
-The summary numbers of the paper were collected by `article_numbers_v350.py` from the catalogue, the episodes and intermediate reports; some of these reports (comparison of catalogue versions, seasonal cycle, product version check) are not part of the package. The verification in section 2 recomputes the numbers the text relies on from the package files.
+The summary numbers of the paper were collected by `article_numbers_v350.py` from the catalogue, the episodes and intermediate reports; of these, the comparison of catalogue versions is not part of the package, while the reports on the seasonal cycle, the product version change, gas pairs and appeared clusters are in `data/checks/`, because the numbers for the plain rest on them. The verification in section 2 recomputes the numbers the text relies on from the package files.
 
 ### 4.5. Full chain
 

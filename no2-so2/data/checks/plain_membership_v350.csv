@@ -1,0 +1,541 @@
+id,gas,name,tier,type,cells,area_km2,position_catalog,centroid_inside_plain,peak_inside_plain,share_plain,share_plain_with_bay,class_article,artefact_flags
+NO2-F001,NO2,KUZNETSK THERMAL POWER STATION,catalogue,mixed,4329,32738.1,buffer,False,False,0.0001,0.0001,buffer,
+NO2-F002,NO2,Экибастуз,catalogue,mixed,2972,22475.8,inside_region,True,True,0.7403,0.7403,plain,
+NO2-F003,NO2,Рефтинская ГРЭС,catalogue,mixed,1985,15011.6,buffer,False,False,0.4336,0.4336,plain,
+NO2-F004,NO2,Челябинск,catalogue,mixed,1755,13272.2,inside_region,True,True,0.7703,0.7703,plain,
+NO2-F005,NO2,Караганда-Темиртау,catalogue,mixed,1741,13166.3,buffer,False,False,0.0,0.0,buffer,
+NO2-F006,NO2,Новосибирск,catalogue,energy,1727,13060.4,buffer,False,True,0.6262,0.6262,plain,
+NO2-F007,NO2,Усть-Каменогорск,catalogue,mixed,1510,11419.4,buffer,False,False,0.0,0.0,buffer,terrain
+NO2-F008,NO2,Омск,catalogue,mixed,1446,10935.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F009,NO2,Сургут,catalogue,mixed,1375,10398.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F010,NO2,Абакан,catalogue,energy,1312,9922.0,buffer,False,False,0.0,0.0,buffer,terrain
+NO2-F011,NO2,Орск-Новотроицк,catalogue,mixed,1193,9022.1,buffer,False,False,0.0,0.0,buffer,
+NO2-F012,NO2,Красноярск,catalogue,mixed,1057,7993.6,inside_region,True,True,0.6532,0.6532,plain,
+NO2-F013,NO2,Норильск,catalogue,mixed,1057,7993.6,external_reference,False,False,0.0,0.0,external_reference,terrain
+NO2-F014,NO2,Новый Уренгой,catalogue,mixed,1045,7902.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F015,NO2,Ачинск,catalogue,mixed,943,7131.4,inside_region,True,True,0.5734,0.5734,plain,
+NO2-F016,NO2,Астана,catalogue,energy,928,7018.0,buffer,False,False,0.0,0.0,buffer,
+NO2-F017,NO2,Тюмень,catalogue,mixed,858,6488.6,inside_region,True,True,1.0,1.0,plain,
+NO2-F018,NO2,Пермь,catalogue,energy,701,5301.3,buffer,False,False,0.0,0.0,buffer,
+NO2-F019,NO2,Krasnoyarskaya GRES-2,catalogue,energy,674,5097.1,buffer,False,False,0.0,0.0,buffer,
+NO2-F020,NO2,Барнаул,catalogue,energy,642,4855.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F021,NO2,Магнитогорск,catalogue,metallurgy,523,3955.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F022,NO2,Нижневартовск,catalogue,mixed,497,3758.6,inside_region,True,True,1.0,1.0,plain,
+NO2-F023,NO2,Костанай,catalogue,energy,425,3214.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F024,NO2,Томск,catalogue,mixed,422,3191.4,inside_region,True,True,0.7485,0.7485,plain,
+NO2-F025,NO2,застройка 56.47E 53.88N,catalogue,city,394,2979.6,buffer,False,False,0.0,0.0,buffer,
+NO2-F026,NO2,Воркута,catalogue,mixed,385,2911.6,buffer,False,False,0.0,0.0,buffer,
+NO2-F027,NO2,Бийск,catalogue,energy,326,2465.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F028,NO2,viirs_0134,catalogue,flare,319,2412.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F029,NO2,Yavinskaya GRES,catalogue,energy,308,2329.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F030,NO2,Курган,catalogue,energy,251,1898.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F031,NO2,"Краснотурьинск, Богословский алюминиевый завод",catalogue,mixed,229,1731.8,inside_region,True,False,0.6518,0.6518,plain,
+NO2-F032,NO2,Семей,catalogue,energy,200,1512.5,inside_region,True,True,0.8132,0.8132,plain,
+NO2-F033,NO2,viirs_0216,catalogue,flare,192,1452.0,inside_region,True,True,1.0,1.0,plain,
+NO2-F034,NO2,viirs_0043,catalogue,flare,185,1399.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F035,NO2,Петропавловск,catalogue,energy,182,1376.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F036,NO2,"Нижний Тагил, НТМК (ЕВРАЗ)",catalogue,metallurgy,178,1346.1,buffer,False,False,0.0,0.0,buffer,
+NO2-F037,NO2,viirs_0032,catalogue,flare,149,1126.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F038,NO2,viirs_0004,catalogue,mixed,146,1104.1,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F039,NO2,viirs_0368,catalogue,mixed,141,1066.3,inside_region,True,True,1.0,1.0,plain,
+NO2-F040,NO2,viirs_0155,catalogue,mixed,141,1066.3,inside_region,True,True,1.0,1.0,plain,
+NO2-F041,NO2,viirs_0021,catalogue,mixed,139,1051.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F042,NO2,Куюмбинское нефтегазоконденсатное месторождение (Эвенкия),catalogue,gas_field,132,998.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F043,NO2,viirs_0011,catalogue,flare,124,937.8,buffer,False,False,0.3496,1.0,plain,water_ice
+NO2-F044,NO2,Кокшетау,catalogue,energy,104,786.5,buffer,False,False,0.0,0.0,buffer,
+NO2-F045,NO2,Горно-Алтайск,catalogue,city,100,756.2,buffer,False,False,0.0318,0.0318,buffer,terrain
+NO2-F046,NO2,93.00E 60.00N,catalogue,unattributed,99,748.7,buffer,False,False,0.0,0.0,buffer,
+NO2-F047,NO2,застройка 59.00E 55.05N,catalogue,city,98,741.1,buffer,False,False,0.0,0.0,buffer,
+NO2-F048,NO2,"Михеевский ГОК (медь, РМК)",catalogue,city,93,703.3,inside_region,True,True,1.0,1.0,plain,
+NO2-F049,NO2,Berezovskaya GRES,catalogue,energy,81,612.6,buffer,False,False,0.0,0.0,buffer,
+NO2-F050,NO2,застройка 92.50E 58.22N,catalogue,city,79,597.4,inside_region,True,True,0.8934,0.8934,plain,
+NO2-F051,NO2,Sosnogorsk TPP,catalogue,energy,73,552.1,buffer,False,False,0.0,0.0,buffer,
+NO2-F052,NO2,"Барабинская ТЭЦ (Куйбышев, Новосибирская обл.)",catalogue,energy,60,453.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F053,NO2,68.07E 63.83N,catalogue,unattributed,56,423.5,inside_region,True,True,1.0,1.0,plain,
+NO2-F054,NO2,viirs_0013,catalogue,flare,55,415.9,inside_region,True,False,0.6984,1.0,plain,water_ice
+NO2-F055,NO2,viirs_0258,catalogue,flare,53,400.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F056,NO2,66.05E 62.50N,catalogue,unattributed,52,393.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F057,NO2,viirs_0072,catalogue,flare,51,385.7,inside_region,True,True,1.0,1.0,plain,
+NO2-F058,NO2,73.62E 65.39N,catalogue,unattributed,50,378.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F059,NO2,81.53E 49.81N,catalogue,unattributed,48,363.0,buffer,False,False,0.0,0.0,buffer,
+NO2-F060,NO2,viirs_0059,catalogue,flare,46,347.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F061,NO2,застройка 98.01E 55.93N,catalogue,city,45,340.3,buffer,False,False,0.0,0.0,buffer,
+NO2-F062,NO2,57.44E 66.14N,catalogue,unattributed,43,325.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F063,NO2,viirs_0252,catalogue,flare,39,294.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F064,NO2,Семей (смежное поле),catalogue,energy,39,294.9,buffer,False,False,0.436,0.436,plain,
+NO2-F065,NO2,Pechorskaya,catalogue,energy,37,279.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F066,NO2,viirs_0034,catalogue,flare,37,279.8,inside_region,True,False,0.7942,1.0,plain,water_ice
+NO2-F067,NO2,72.48E 64.69N,catalogue,unattributed,37,279.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F068,NO2,viirs_0215,catalogue,flare,35,264.7,inside_region,True,True,1.0,1.0,plain,
+NO2-F069,NO2,Рубцовск,catalogue,energy,35,264.7,inside_region,True,True,1.0,1.0,plain,
+NO2-F070,NO2,69.56E 64.02N,catalogue,unattributed,34,257.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F071,NO2,Алтай-Кокс (Заринск),catalogue,metallurgy,33,249.6,inside_region,True,True,1.0,1.0,plain,
+NO2-F072,NO2,"застройка, Sverdlovskaya Oblast",catalogue,city,33,249.6,buffer,False,False,0.0,0.0,buffer,
+NO2-F073,NO2,Абаза (город и Абаканский железный рудник),catalogue,city,30,226.9,buffer,False,False,0.0,0.0,buffer,terrain
+NO2-F074,NO2,Няганская ГРЭС,catalogue,energy,29,219.3,inside_region,True,True,1.0,1.0,plain,
+NO2-F075,NO2,Ноябрьск,catalogue,flare,29,219.3,inside_region,True,True,1.0,1.0,plain,
+NO2-F076,NO2,застройка 57.81E 58.30N,catalogue,city,27,204.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F077,NO2,viirs_0024,catalogue,flare,27,204.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F078,NO2,Пермь (смежное поле),catalogue,energy,25,189.1,buffer,False,False,0.0,0.0,buffer,
+NO2-F079,NO2,70.08E 60.86N,catalogue,unattributed,24,181.5,inside_region,True,True,1.0,1.0,plain,
+NO2-F080,NO2,58.40E 58.38N,catalogue,unattributed,24,181.5,buffer,False,False,0.0,0.0,buffer,
+NO2-F081,NO2,57.01E 54.84N,catalogue,unattributed,24,181.5,buffer,False,False,0.0,0.0,buffer,
+NO2-F082,NO2,Ишим,catalogue,city,23,173.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F083,NO2,62.08E 61.06N,catalogue,unattributed,23,173.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F084,NO2,viirs_0296,catalogue,flare,22,166.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F085,NO2,72.11E 52.49N,catalogue,unattributed,21,158.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F086,NO2,"застройка, Chelyabinskaya Oblast",catalogue,city,21,158.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F087,NO2,"застройка, Severo-kazachstanskaya",catalogue,city,20,151.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F088,NO2,Усть-Каменогорск (смежное поле),catalogue,mixed,20,151.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F089,NO2,71.17E 64.26N,catalogue,unattributed,20,151.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F090,NO2,86.02E 57.07N,catalogue,unattributed,18,136.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F091,NO2,Семей (смежное поле),catalogue,energy,18,136.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F092,NO2,Экибастуз (смежное поле),catalogue,mixed,17,128.6,buffer,False,False,0.0,0.0,buffer,
+NO2-F093,NO2,Sosnogorsk TPP (смежное поле),catalogue,energy,16,121.0,buffer,False,False,0.0,0.0,buffer,
+NO2-F094,NO2,64.86E 61.91N,catalogue,unattributed,15,113.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F095,NO2,62.96E 53.39N,catalogue,unattributed,15,113.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F096,NO2,viirs_0278,catalogue,flare,14,105.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F097,NO2,застройка 86.14E 56.99N,catalogue,city,14,105.9,inside_region,True,True,0.9792,0.9792,plain,
+NO2-F098,NO2,77.78E 61.30N,catalogue,unattributed,14,105.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F099,NO2,79.24E 50.70N,catalogue,unattributed,14,105.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F100,NO2,87.72E 68.02N,catalogue,unattributed,13,98.3,buffer,False,False,0.0,0.0,buffer,water_ice
+NO2-F101,NO2,viirs_0374,catalogue,flare,13,98.3,inside_region,True,True,1.0,1.0,plain,
+NO2-F102,NO2,77.37E 53.31N,catalogue,unattributed,13,98.3,inside_region,True,True,1.0,1.0,plain,
+NO2-F103,NO2,66.18E 66.40N,catalogue,unattributed,11,83.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F104,NO2,62.32E 66.56N,catalogue,unattributed,11,83.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F105,NO2,застройка 63.34E 61.31N,catalogue,city,11,83.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F106,NO2,79.53E 50.75N,catalogue,unattributed,11,83.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F107,NO2,застройка 72.17E 61.62N,catalogue,city,11,83.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F108,NO2,Красноярск (смежное поле),catalogue,mixed,10,75.6,buffer,False,False,0.0,0.0,buffer,
+NO2-F109,NO2,72.89E 53.89N,catalogue,unattributed,10,75.6,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F110,NO2,Бийск (смежное поле),catalogue,energy,10,75.6,inside_region,True,True,1.0,1.0,plain,
+NO2-F111,NO2,застройка 82.78E 52.50N,catalogue,city,10,75.6,inside_region,True,True,1.0,1.0,plain,
+NO2-F112,NO2,Нижневартовск (смежное поле),catalogue,mixed,10,75.6,inside_region,True,True,1.0,1.0,plain,
+NO2-F113,NO2,73.86E 66.47N,catalogue,unattributed,10,75.6,inside_region,True,True,1.0,1.0,plain,
+NO2-F114,NO2,viirs_0265,catalogue,flare,9,68.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F115,NO2,66.95E 63.27N,catalogue,unattributed,9,68.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F116,NO2,90.01E 61.63N,catalogue,unattributed,9,68.1,inside_region,True,True,0.456,0.456,plain,
+NO2-F117,NO2,67.79E 61.64N,catalogue,unattributed,9,68.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F118,NO2,"застройка, Kemerovskaya Oblast",catalogue,city,9,68.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F119,NO2,Томск (смежное поле),catalogue,mixed,9,68.1,buffer,False,False,0.0,0.0,buffer,
+NO2-F120,NO2,"Усинск, нефтепромысел (Лукойл-Коми)",catalogue,gas_field,9,68.1,buffer,False,False,0.0,0.0,buffer,
+NO2-F121,NO2,viirs_0215 (смежное поле),catalogue,flare,9,68.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F122,NO2,Яровое,catalogue,energy,9,68.1,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F123,NO2,77.54E 51.60N,catalogue,unattributed,9,68.1,inside_region,True,True,1.0,1.0,plain,
+NO2-F124,NO2,viirs_0253,catalogue,flare,8,60.5,inside_region,True,True,1.0,1.0,plain,
+NO2-F125,NO2,65.76E 66.17N,catalogue,unattributed,8,60.5,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F126,NO2,Экибастуз (смежное поле),catalogue,mixed,8,60.5,buffer,False,False,0.0,0.0,buffer,
+NO2-F127,NO2,90.21E 54.03N,catalogue,unattributed,8,60.5,buffer,False,False,0.0,0.0,buffer,terrain
+NO2-F128,NO2,застройка 83.57E 53.82N,catalogue,city,8,60.5,inside_region,True,True,1.0,1.0,plain,
+NO2-F129,NO2,60.38E 60.60N,catalogue,unattributed,8,60.5,inside_region,True,False,0.5707,0.5707,plain,
+NO2-F130,NO2,застройка 64.14E 52.37N,catalogue,city,8,60.5,inside_region,True,True,1.0,1.0,plain,
+NO2-F131,NO2,63.85E 52.37N,catalogue,unattributed,8,60.5,inside_region,True,True,1.0,1.0,plain,
+NO2-F132,NO2,застройка 60.38E 54.97N,catalogue,city,8,60.5,buffer,False,False,0.0,0.0,buffer,
+NO2-F133,NO2,77.95E 53.36N,catalogue,unattributed,8,60.5,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F134,NO2,76.30E 51.03N,catalogue,unattributed,8,60.5,buffer,False,False,0.0,0.0,buffer,
+NO2-F135,NO2,viirs_0018,candidate,flare,7,52.9,buffer,False,False,0.47,0.47,plain,
+NO2-F136,NO2,92.45E 53.81N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+NO2-F137,NO2,68.90E 61.21N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F138,NO2,71.28E 54.06N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F139,NO2,60.66E 66.03N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+NO2-F140,NO2,Новосибирск (смежное поле),candidate,energy,7,52.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F141,NO2,Новый Уренгой (смежное поле),candidate,mixed,7,52.9,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F142,NO2,Челябинск (смежное поле),candidate,mixed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+NO2-F143,NO2,56.22E 59.29N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+NO2-F144,NO2,64.20E 50.32N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+NO2-F145,NO2,застройка 80.43E 47.96N,candidate,city,7,52.9,buffer,False,False,0.0,0.0,buffer,
+NO2-F146,NO2,застройка 75.70E 50.79N,candidate,city,6,45.4,buffer,False,False,0.0,0.0,buffer,
+NO2-F147,NO2,Krasnoyarskaya GRES-2 (смежное поле),candidate,energy,6,45.4,buffer,False,False,0.0,0.0,buffer,
+NO2-F148,NO2,65.92E 66.25N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F149,NO2,91.72E 56.60N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F150,NO2,viirs_0182,candidate,flare,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F151,NO2,Норильск (смежное поле),candidate,mixed,6,45.4,external_reference,False,False,0.0,0.0,external_reference,water_ice
+NO2-F152,NO2,68.89E 58.07N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F153,NO2,86.67E 56.00N,candidate,unattributed,6,45.4,buffer,False,True,0.3346,0.3346,plain,
+NO2-F154,NO2,KUZNETSK THERMAL POWER STATION (смежное поле),candidate,mixed,6,45.4,inside_region,True,True,0.8327,0.8327,plain,
+NO2-F155,NO2,"застройка, Kemerovskaya Oblast",candidate,city,6,45.4,buffer,False,False,0.0633,0.0633,buffer,
+NO2-F156,NO2,застройка 86.13E 50.74N,candidate,city,6,45.4,buffer,False,False,0.0,0.0,buffer,terrain
+NO2-F157,NO2,viirs_0198,candidate,flare,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F158,NO2,60.53E 60.66N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F159,NO2,Новый Уренгой (смежное поле),candidate,mixed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F160,NO2,72.87E 71.78N,candidate,unattributed,6,45.4,buffer,False,False,0.0,1.0,plain,water_ice
+NO2-F161,NO2,Yavinskaya GRES (смежное поле),candidate,energy,6,45.4,buffer,False,False,0.0,0.0,buffer,
+NO2-F162,NO2,viirs_0304,candidate,flare,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F163,NO2,57.37E 58.32N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+NO2-F164,NO2,Магнитогорск (смежное поле),candidate,metallurgy,6,45.4,buffer,False,False,0.0,0.0,buffer,
+NO2-F165,NO2,Экибастуз (смежное поле),candidate,mixed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F166,NO2,застройка 58.67E 52.71N,candidate,city,6,45.4,buffer,False,False,0.0,0.0,buffer,
+NO2-F167,NO2,77.76E 51.72N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F168,NO2,73.38E 60.70N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+NO2-F169,NO2,застройка 97.20E 56.17N,candidate,city,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F170,NO2,viirs_0278,candidate,flare,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F171,NO2,Krasnoyarskaya GRES-2 (смежное поле),candidate,energy,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F172,NO2,93.46E 58.13N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F173,NO2,92.93E 60.31N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F174,NO2,Экибастуз (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F175,NO2,65.95E 65.11N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F176,NO2,Ачинск (смежное поле),candidate,mixed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F177,NO2,68.41E 61.14N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F178,NO2,59.79E 68.69N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,water_ice
+NO2-F179,NO2,Астана (смежное поле),candidate,energy,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F180,NO2,68.44E 58.55N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F181,NO2,86.93E 55.59N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F182,NO2,viirs_0368 (смежное поле),candidate,mixed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F183,NO2,70.59E 53.90N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F184,NO2,59.67E 65.60N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,terrain
+NO2-F185,NO2,57.35E 66.47N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F186,NO2,застройка 68.35E 51.81N,candidate,city,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F187,NO2,77.26E 67.48N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F188,NO2,Рефтинская ГРЭС (смежное поле),candidate,mixed,5,37.8,inside_region,True,True,0.6002,0.6002,plain,
+NO2-F189,NO2,73.17E 72.12N,candidate,unattributed,5,37.8,buffer,False,False,0.0,1.0,plain,water_ice
+NO2-F190,NO2,78.13E 61.41N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F191,NO2,64.40E 51.63N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F192,NO2,Кулунда,candidate,city,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F193,NO2,62.20E 49.79N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F194,NO2,62.15E 49.58N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F195,NO2,застройка 57.26E 55.00N,candidate,city,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F196,NO2,59.50E 50.85N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+NO2-F197,NO2,Экибастуз (смежное поле),candidate,mixed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+NO2-F198,NO2,76.65E 51.38N,candidate,unattributed,5,37.8,inside_region,True,True,0.5832,0.5832,plain,
+NO2-F199,NO2,Красноярск (смежное поле),candidate,mixed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F200,NO2,viirs_0253,candidate,flare,4,30.2,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F201,NO2,застройка 92.69E 53.89N,candidate,city,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F202,NO2,92.02E 56.55N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F203,NO2,65.02E 65.82N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F204,NO2,Омск (смежное поле),candidate,mixed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F205,NO2,64.66E 65.38N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F206,NO2,Норильск (смежное поле),candidate,mixed,4,30.2,external_reference,False,False,0.0,0.0,external_reference,
+NO2-F207,NO2,viirs_0286,candidate,flare,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F208,NO2,67.48E 61.55N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F209,NO2,88.40E 66.64N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F210,NO2,65.60E 62.66N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F211,NO2,72.69E 51.64N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F212,NO2,68.82E 58.50N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F213,NO2,KUZNETSK THERMAL POWER STATION (смежное поле),candidate,mixed,4,30.2,buffer,False,False,0.0,0.0,buffer,terrain
+NO2-F214,NO2,87.58E 56.10N,candidate,unattributed,4,30.2,buffer,False,True,0.4446,0.4446,plain,
+NO2-F215,NO2,60.39E 65.94N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F216,NO2,83.70E 67.30N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F217,NO2,80.40E 73.19N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,water_ice
+NO2-F218,NO2,Астана (смежное поле),candidate,energy,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F219,NO2,66.92E 57.33N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F220,NO2,viirs_0058,candidate,flare,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F221,NO2,Новосибирск (смежное поле),candidate,energy,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F222,NO2,Барнаул (смежное поле),candidate,energy,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F223,NO2,77.97E 67.90N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,water_ice
+NO2-F224,NO2,Рефтинская ГРЭС (смежное поле),candidate,mixed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F225,NO2,64.17E 53.54N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F226,NO2,73.19E 71.85N,candidate,unattributed,4,30.2,buffer,False,False,0.0,1.0,plain,water_ice
+NO2-F227,NO2,81.47E 54.12N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F228,NO2,81.31E 54.07N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F229,NO2,Усть-Каменогорск (смежное поле),candidate,mixed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F230,NO2,viirs_0013 (смежное поле),candidate,flare,4,30.2,buffer,False,False,0.0,1.0,plain,water_ice
+NO2-F231,NO2,72.76E 71.62N,candidate,unattributed,4,30.2,buffer,False,False,0.0,1.0,plain,water_ice
+NO2-F232,NO2,72.58E 71.55N,candidate,unattributed,4,30.2,buffer,False,False,0.0,1.0,plain,water_ice
+NO2-F233,NO2,77.91E 61.01N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F234,NO2,57.51E 58.90N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F235,NO2,Пермь (смежное поле),candidate,energy,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F236,NO2,72.48E 66.72N,candidate,unattributed,4,30.2,buffer,False,False,0.0,1.0,plain,water_ice
+NO2-F237,NO2,Славгород,candidate,energy,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F238,NO2,застройка 58.20E 54.76N,candidate,city,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F239,NO2,56.84E 54.90N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+NO2-F240,NO2,viirs_0033,candidate,flare,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F241,NO2,Экибастуз (смежное поле),candidate,mixed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F242,NO2,74.66E 55.84N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+NO2-F243,NO2,76.46E 51.20N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F001,SO2,Норильск,catalogue,mixed,2344,17726.5,external_reference,False,False,0.0011,0.0011,external_reference,high_sza
+SO2-F002,SO2,Усть-Каменогорск,catalogue,mixed,1862,14081.4,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F003,SO2,застройка 68.35E 51.81N,catalogue,city,625,4726.6,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F004,SO2,Экибастуз,catalogue,energy,267,2019.2,inside_region,True,True,0.6052,0.6052,plain,
+SO2-F005,SO2,Воркута,catalogue,mixed,199,1504.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F006,SO2,Норильск (смежное поле),catalogue,mixed,139,1051.2,buffer,False,False,0.0,0.0,buffer,water_ice
+SO2-F007,SO2,Рефтинская ГРЭС,catalogue,energy,135,1020.9,buffer,False,False,0.1966,0.1966,buffer,
+SO2-F008,SO2,Новокузнецк,catalogue,mixed,132,998.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F009,SO2,Павлодар-Аксу,catalogue,mixed,92,695.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F010,SO2,Красноуральский медеплавильный комбинат «Святогор» (УГМК),catalogue,metallurgy,75,567.2,buffer,False,False,0.2909,0.2909,buffer,
+SO2-F011,SO2,68.49E 53.02N,catalogue,unattributed,70,529.4,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F012,SO2,Караганда-Темиртау,catalogue,metallurgy,66,499.1,buffer,False,False,0.0,0.0,buffer,
+SO2-F013,SO2,застройка 75.31E 53.54N,catalogue,city,45,340.3,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F014,SO2,Медногорский медно-серный комбинат (УГМК),catalogue,metallurgy,44,332.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F015,SO2,57.54E 65.47N,catalogue,unattributed,42,317.6,buffer,False,False,0.0,0.0,buffer,
+SO2-F016,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,40,302.5,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F017,SO2,Челябинск,catalogue,mixed,39,294.9,inside_region,True,True,0.8306,0.8306,plain,
+SO2-F018,SO2,"Кировградский медеплавильный завод (ППМ, филиал АО «Уралэлектромедь», УГМК)",catalogue,metallurgy,39,294.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F019,SO2,Рефтинская ГРЭС (смежное поле),catalogue,energy,37,279.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F020,SO2,Воркута (смежное поле),catalogue,mixed,36,272.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F021,SO2,75.48E 53.81N,catalogue,unattributed,34,257.1,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F022,SO2,"Баяндыское нефтяное месторождение, УПН (ЛУКОЙЛ-Коми)",catalogue,gas_field,32,242.0,buffer,False,False,0.0,0.0,buffer,
+SO2-F023,SO2,"Кировградский медеплавильный завод (ППМ, филиал АО «Уралэлектромедь», УГМК) (смежное поле)",catalogue,metallurgy,31,234.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F024,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,27,204.2,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F025,SO2,88.10E 67.84N,catalogue,unattributed,26,196.6,buffer,False,False,0.0,0.0,buffer,water_ice
+SO2-F026,SO2,застройка 72.87E 49.63N,catalogue,city,25,189.1,buffer,False,False,0.0,0.0,buffer,
+SO2-F027,SO2,Ачинск,catalogue,metallurgy,23,173.9,inside_region,True,False,0.6019,0.6019,plain,
+SO2-F028,SO2,61.45E 57.76N,catalogue,unattributed,23,173.9,buffer,False,False,0.1069,0.1069,buffer,
+SO2-F029,SO2,68.15E 52.63N,catalogue,unattributed,23,173.9,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F030,SO2,83.99E 51.02N,catalogue,unattributed,22,166.4,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F031,SO2,Шахта Распадская,catalogue,coal,20,151.2,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F032,SO2,90.38E 56.70N,catalogue,unattributed,20,151.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F033,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,19,143.7,buffer,False,False,0.0,0.0,buffer,
+SO2-F034,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,17,128.6,buffer,False,False,0.0,0.0,buffer,
+SO2-F035,SO2,75.77E 53.61N,catalogue,unattributed,17,128.6,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F036,SO2,83.70E 51.12N,catalogue,unattributed,16,121.0,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F037,SO2,Воркута (смежное поле),catalogue,mixed,16,121.0,buffer,False,False,0.0,0.0,buffer,
+SO2-F038,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,16,121.0,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F039,SO2,68.83E 53.20N,catalogue,unattributed,15,113.4,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F040,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,14,105.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F041,SO2,68.43E 53.28N,catalogue,unattributed,14,105.9,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F042,SO2,Норильск (смежное поле),catalogue,mixed,14,105.9,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F043,SO2,67.94E 52.02N,catalogue,unattributed,13,98.3,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F044,SO2,92.38E 56.77N,catalogue,unattributed,13,98.3,inside_region,True,True,1.0,1.0,plain,
+SO2-F045,SO2,90.75E 56.70N,catalogue,unattributed,13,98.3,inside_region,True,True,1.0,1.0,plain,
+SO2-F046,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,12,90.8,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F047,SO2,Омск,catalogue,energy,12,90.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F048,SO2,застройка 60.72E 58.08N,catalogue,city,12,90.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F049,SO2,Томь-Усинская ГРЭС,catalogue,energy,11,83.2,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F050,SO2,76.15E 51.61N,catalogue,unattributed,11,83.2,buffer,False,False,0.002,0.002,buffer,
+SO2-F051,SO2,Норильск (смежное поле),catalogue,mixed,11,83.2,inside_region,True,True,0.6586,0.6586,plain,water_ice;high_sza
+SO2-F052,SO2,Караганда-Темиртау (смежное поле),catalogue,metallurgy,11,83.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F053,SO2,75.10E 53.09N,catalogue,unattributed,11,83.2,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F054,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,11,83.2,buffer,False,False,0.0,0.0,buffer,terrain;water_ice
+SO2-F055,SO2,Омск,catalogue,unattributed,11,83.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F056,SO2,61.17E 58.08N,catalogue,unattributed,11,83.2,buffer,False,False,0.1657,0.1657,buffer,
+SO2-F057,SO2,61.07E 57.82N,catalogue,unattributed,11,83.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F058,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,11,83.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F059,SO2,61.04E 57.23N,catalogue,unattributed,11,83.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F060,SO2,68.40E 53.16N,catalogue,unattributed,11,83.2,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F061,SO2,68.12E 52.91N,catalogue,unattributed,11,83.2,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F062,SO2,84.05E 50.12N,catalogue,unattributed,10,75.6,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F063,SO2,83.48E 51.10N,catalogue,unattributed,10,75.6,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F064,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,10,75.6,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F065,SO2,90.53E 56.56N,catalogue,unattributed,10,75.6,inside_region,True,True,1.0,1.0,plain,
+SO2-F066,SO2,Омск,catalogue,mixed,10,75.6,inside_region,True,True,1.0,1.0,plain,
+SO2-F067,SO2,57.64E 65.29N,catalogue,unattributed,10,75.6,buffer,False,False,0.0,0.0,buffer,
+SO2-F068,SO2,68.23E 52.76N,catalogue,unattributed,10,75.6,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F069,SO2,75.30E 54.21N,catalogue,unattributed,9,68.1,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F070,SO2,86.46E 68.77N,catalogue,unattributed,9,68.1,buffer,False,False,0.0,0.0,buffer,water_ice;high_sza
+SO2-F071,SO2,Караганда-Темиртау,catalogue,energy,9,68.1,buffer,False,False,0.0,0.0,buffer,
+SO2-F072,SO2,Экибастуз (смежное поле),catalogue,energy,9,68.1,inside_region,True,True,1.0,1.0,plain,
+SO2-F073,SO2,83.17E 53.78N,catalogue,unattributed,9,68.1,inside_region,True,True,1.0,1.0,plain,
+SO2-F074,SO2,75.11E 53.32N,catalogue,unattributed,9,68.1,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F075,SO2,83.04E 51.13N,catalogue,unattributed,9,68.1,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F076,SO2,Омск,catalogue,mixed,9,68.1,inside_region,True,True,1.0,1.0,plain,
+SO2-F077,SO2,Омск,catalogue,mixed,9,68.1,inside_region,True,True,1.0,1.0,plain,
+SO2-F078,SO2,Норильск (смежное поле),catalogue,mixed,9,68.1,buffer,False,False,0.0,0.0,buffer,
+SO2-F079,SO2,88.68E 67.92N,catalogue,unattributed,9,68.1,buffer,False,False,0.0,0.0,buffer,
+SO2-F080,SO2,88.10E 67.72N,catalogue,unattributed,9,68.1,buffer,False,False,0.0,0.0,buffer,
+SO2-F081,SO2,61.12E 56.94N,catalogue,unattributed,9,68.1,buffer,False,False,0.0,0.0,buffer,
+SO2-F082,SO2,84.35E 50.54N,catalogue,unattributed,9,68.1,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F083,SO2,60.63E 57.14N,catalogue,unattributed,9,68.1,buffer,False,False,0.0,0.0,buffer,
+SO2-F084,SO2,68.75E 51.69N,catalogue,unattributed,9,68.1,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F085,SO2,застройка 68.35E 51.81N,catalogue,city,8,60.5,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F086,SO2,Новосибирск,catalogue,city,8,60.5,buffer,False,False,0.0851,0.0851,buffer,
+SO2-F087,SO2,Шахта Распадская (смежное поле),catalogue,coal,8,60.5,buffer,False,False,0.0,0.0,buffer,
+SO2-F088,SO2,Экибастуз (смежное поле),catalogue,energy,8,60.5,buffer,False,False,0.0,0.0,buffer,
+SO2-F089,SO2,Разрез Юньягинский (Воркутауголь),catalogue,coal,8,60.5,buffer,False,False,0.0,0.0,buffer,
+SO2-F090,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,8,60.5,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F091,SO2,Рефтинская ГРЭС (смежное поле),catalogue,energy,8,60.5,inside_region,True,True,1.0,1.0,plain,
+SO2-F092,SO2,90.08E 56.54N,catalogue,unattributed,8,60.5,inside_region,True,True,1.0,1.0,plain,
+SO2-F093,SO2,57.45E 65.63N,catalogue,unattributed,8,60.5,buffer,False,False,0.0,0.0,buffer,
+SO2-F094,SO2,65.58E 57.78N,catalogue,unattributed,8,60.5,inside_region,True,True,1.0,1.0,plain,
+SO2-F095,SO2,87.82E 68.30N,catalogue,unattributed,8,60.5,buffer,False,False,0.0,0.0,buffer,
+SO2-F096,SO2,застройка 68.11E 53.29N,catalogue,city,8,60.5,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F097,SO2,Усть-Каменогорск (смежное поле),catalogue,mixed,8,60.5,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F098,SO2,Норильск (смежное поле),catalogue,mixed,8,60.5,external_reference,False,False,0.0,0.0,external_reference,high_sza
+SO2-F099,SO2,Караганда-Темиртау (смежное поле),candidate,metallurgy,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F100,SO2,75.16E 53.83N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F101,SO2,75.35E 53.28N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F102,SO2,67.08E 52.89N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F103,SO2,Новосибирск,candidate,energy,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F104,SO2,92.46E 56.66N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F105,SO2,86.96E 53.53N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F106,SO2,82.51E 55.88N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F107,SO2,91.00E 56.64N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F108,SO2,Рефтинская ГРЭС (смежное поле),candidate,energy,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F109,SO2,75.18E 51.17N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F110,SO2,Ачинск (смежное поле),candidate,metallurgy,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F111,SO2,61.61E 57.49N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F112,SO2,56.69E 58.19N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F113,SO2,90.07E 56.78N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F114,SO2,Норильск (смежное поле),candidate,mixed,7,52.9,external_reference,False,False,0.0,0.0,external_reference,high_sza
+SO2-F115,SO2,73.61E 60.92N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F116,SO2,Воркута (смежное поле),candidate,mixed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F117,SO2,60.33E 57.96N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F118,SO2,Рефтинская ГРЭС (смежное поле),candidate,energy,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F119,SO2,Павлодар-Аксу (смежное поле),candidate,mixed,7,52.9,inside_region,True,True,1.0,1.0,plain,
+SO2-F120,SO2,81.94E 48.69N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F121,SO2,87.54E 68.23N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,water_ice
+SO2-F122,SO2,Екатеринбург,candidate,energy,7,52.9,buffer,False,False,0.0,0.0,buffer,
+SO2-F123,SO2,75.53E 54.02N,candidate,unattributed,7,52.9,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F124,SO2,68.02E 52.78N,candidate,unattributed,7,52.9,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F125,SO2,75.36E 54.05N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F126,SO2,67.93E 52.40N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F127,SO2,Барнаул,candidate,city,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F128,SO2,61.00E 55.71N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F129,SO2,68.57E 57.83N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,water_ice
+SO2-F130,SO2,56.55E 54.58N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F131,SO2,61.71E 54.62N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F132,SO2,Усть-Каменогорск (смежное поле),candidate,mixed,6,45.4,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F133,SO2,82.44E 55.29N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F134,SO2,61.79E 58.13N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F135,SO2,Краснобродский угольный разрез,candidate,coal,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F136,SO2,75.99E 60.10N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F137,SO2,застройка 86.25E 55.61N,candidate,city,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F138,SO2,56.64E 66.72N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F139,SO2,83.12E 48.82N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F140,SO2,60.87E 58.38N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F141,SO2,83.05E 48.72N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F142,SO2,60.83E 58.25N,candidate,unattributed,6,45.4,buffer,False,False,0.3739,0.3739,plain,
+SO2-F143,SO2,73.64E 54.70N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F144,SO2,82.80E 48.79N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F145,SO2,61.27E 57.53N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F146,SO2,69.33E 52.26N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F147,SO2,89.03E 67.95N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F148,SO2,60.90E 57.42N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F149,SO2,Pechorskaya,candidate,energy,6,45.4,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F150,SO2,61.30E 53.92N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F151,SO2,72.77E 55.21N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F152,SO2,61.14E 56.83N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F153,SO2,75.92E 53.37N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F154,SO2,88.19E 53.13N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,
+SO2-F155,SO2,61.95E 55.50N,candidate,unattributed,6,45.4,inside_region,True,True,1.0,1.0,plain,
+SO2-F156,SO2,84.10E 50.81N,candidate,unattributed,6,45.4,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F157,SO2,75.66E 53.28N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F158,SO2,61.64E 55.46N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F159,SO2,64.33E 69.06N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F160,SO2,75.99E 52.03N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F161,SO2,Орск-Новотроицк,candidate,energy,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F162,SO2,Усть-Каменогорск (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F163,SO2,Челябинск (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0011,0.0011,buffer,
+SO2-F164,SO2,67.73E 51.75N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F165,SO2,Екатеринбург,candidate,energy,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F166,SO2,93.06E 59.53N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F167,SO2,92.69E 56.76N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F168,SO2,застройка 72.61E 49.71N,candidate,city,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F169,SO2,82.58E 55.99N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F170,SO2,Воркута (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F171,SO2,Воркута (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F172,SO2,86.85E 54.34N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F173,SO2,82.59E 55.30N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F174,SO2,Усть-Каменогорск (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F175,SO2,76.33E 60.52N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F176,SO2,Серовский завод ферросплавов,candidate,metallurgy,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F177,SO2,Разрез Юньягинский (Воркутауголь) (смежное поле),candidate,coal,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F178,SO2,75.86E 60.50N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F179,SO2,Кемерово,candidate,energy,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F180,SO2,Воркута (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F181,SO2,60.61E 58.86N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F182,SO2,viirs_0220,candidate,flare,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F183,SO2,61.34E 58.00N,candidate,unattributed,5,37.8,buffer,False,False,0.4289,0.4289,plain,
+SO2-F184,SO2,Ачинск,candidate,metallurgy,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F185,SO2,90.15E 56.69N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F186,SO2,Экибастуз (смежное поле),candidate,energy,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F187,SO2,Норильск (смежное поле),candidate,mixed,5,37.8,external_reference,False,False,0.0,0.0,external_reference,terrain;high_sza
+SO2-F188,SO2,69.22E 52.16N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F189,SO2,Усть-Каменогорск (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F190,SO2,60.82E 54.53N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F191,SO2,Усть-Каменогорск (смежное поле),candidate,mixed,5,37.8,buffer,False,False,0.0,0.0,buffer,
+SO2-F192,SO2,69.14E 51.96N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F193,SO2,87.81E 67.74N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,water_ice
+SO2-F194,SO2,83.96E 53.65N,candidate,unattributed,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F195,SO2,86.72E 70.33N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F196,SO2,67.85E 53.15N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F197,SO2,Барнаул,candidate,energy,5,37.8,inside_region,True,True,1.0,1.0,plain,
+SO2-F198,SO2,84.04E 51.23N,candidate,unattributed,5,37.8,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F199,SO2,86.46E 70.33N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F200,SO2,83.19E 55.75N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F201,SO2,87.95E 53.48N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F202,SO2,73.63E 50.22N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F203,SO2,97.03E 56.76N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F204,SO2,61.45E 55.87N,candidate,unattributed,4,30.2,inside_region,True,False,0.6454,0.6454,plain,
+SO2-F205,SO2,83.23E 55.30N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F206,SO2,86.51E 68.12N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,water_ice
+SO2-F207,SO2,застройка 83.57E 53.82N,candidate,city,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F208,SO2,76.40E 51.69N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F209,SO2,65.79E 62.61N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F210,SO2,79.85E 54.99N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F211,SO2,83.11E 55.47N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F212,SO2,75.12E 54.32N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F213,SO2,68.08E 51.86N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F214,SO2,83.84E 51.36N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F215,SO2,83.35E 53.77N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F216,SO2,86.16E 68.14N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F217,SO2,67.76E 52.17N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F218,SO2,61.33E 55.55N,candidate,unattributed,4,30.2,buffer,False,False,0.0108,0.0108,buffer,
+SO2-F219,SO2,Медногорский медно-серный комбинат (УГМК) (смежное поле),candidate,metallurgy,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F220,SO2,Медногорский медно-серный комбинат (УГМК) (смежное поле),candidate,metallurgy,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F221,SO2,75.12E 53.54N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F222,SO2,75.20E 53.38N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F223,SO2,61.17E 55.37N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F224,SO2,82.74E 55.49N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F225,SO2,Талдинский угольный разрез,candidate,coal,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F226,SO2,75.82E 51.47N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F227,SO2,75.87E 51.41N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F228,SO2,86.94E 55.54N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F229,SO2,75.76E 51.55N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F230,SO2,86.80E 55.96N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F231,SO2,87.03E 53.38N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F232,SO2,74.97E 53.47N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F233,SO2,Воркута (смежное поле),candidate,mixed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F234,SO2,61.47E 54.62N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F235,SO2,91.93E 55.86N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F236,SO2,Воркута (смежное поле),candidate,mixed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F237,SO2,76.20E 60.08N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F238,SO2,82.87E 53.09N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F239,SO2,76.35E 59.71N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F240,SO2,76.39E 59.55N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F241,SO2,75.91E 60.40N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F242,SO2,Кемерово (смежное поле),candidate,energy,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F243,SO2,83.43E 49.22N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F244,SO2,73.85E 55.14N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F245,SO2,75.40E 51.42N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F246,SO2,73.64E 55.45N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F247,SO2,62.01E 57.59N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F248,SO2,90.88E 56.37N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F249,SO2,Ачинск,candidate,refining,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F250,SO2,62.41E 56.95N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F251,SO2,Кемерово,candidate,energy,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F252,SO2,90.48E 56.96N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F253,SO2,Рефтинская ГРЭС (смежное поле),candidate,energy,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F254,SO2,57.07E 66.29N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F255,SO2,56.09E 58.73N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,water_ice
+SO2-F256,SO2,90.34E 57.09N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F257,SO2,Омск,candidate,energy,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F258,SO2,57.59E 65.89N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F259,SO2,90.30E 56.49N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F260,SO2,74.85E 51.81N,candidate,unattributed,4,30.2,buffer,False,False,0.0005,0.0005,buffer,
+SO2-F261,SO2,viirs_0310,candidate,flare,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F262,SO2,57.62E 65.69N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F263,SO2,82.87E 48.70N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F264,SO2,71.84E 73.79N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,water_ice;high_sza
+SO2-F265,SO2,90.02E 56.86N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F266,SO2,60.61E 58.33N,candidate,unattributed,4,30.2,inside_region,True,True,0.656,0.656,plain,
+SO2-F267,SO2,Томск,candidate,mixed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F268,SO2,Омск (смежное поле),candidate,energy,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F269,SO2,Норильск (смежное поле),candidate,mixed,4,30.2,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F270,SO2,77.80E 64.74N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,high_sza
+SO2-F271,SO2,63.85E 67.20N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F272,SO2,54.14E 63.26N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F273,SO2,82.05E 50.45N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F274,SO2,65.83E 69.84N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,water_ice;high_sza
+SO2-F275,SO2,59.87E 53.71N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F276,SO2,60.77E 57.72N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F277,SO2,57.64E 65.01N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,high_sza
+SO2-F278,SO2,81.74E 50.41N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F279,SO2,Павлодар-Аксу (смежное поле),candidate,mixed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F280,SO2,88.04E 67.58N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F281,SO2,60.78E 57.32N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F282,SO2,56.93E 65.28N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F283,SO2,87.76E 68.43N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F284,SO2,87.85E 67.50N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,snow
+SO2-F285,SO2,83.98E 54.00N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F286,SO2,Усть-Каменогорск (смежное поле),candidate,mixed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F287,SO2,Магнитогорск,candidate,metallurgy,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F288,SO2,87.64E 67.92N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,water_ice
+SO2-F289,SO2,75.97E 53.76N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,regional_bias
+SO2-F290,SO2,87.54E 67.44N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F291,SO2,76.17E 52.72N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F292,SO2,68.89E 51.61N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,regional_bias
+SO2-F293,SO2,87.27E 67.61N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,water_ice
+SO2-F294,SO2,76.47E 51.90N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,
+SO2-F295,SO2,Екатеринбург,candidate,energy,4,30.2,buffer,False,False,0.0,0.0,buffer,
+SO2-F296,SO2,84.21E 50.20N,candidate,unattributed,4,30.2,buffer,False,False,0.0,0.0,buffer,terrain
+SO2-F297,SO2,75.89E 53.27N,candidate,unattributed,4,30.2,inside_region,True,True,1.0,1.0,plain,regional_bias

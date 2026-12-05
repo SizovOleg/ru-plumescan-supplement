@@ -1,0 +1,2561 @@
+{
+ "date": "2026-09-26",
+ "region_box": [
+  60.0,
+  50.0,
+  95.0,
+  75.0
+ ],
+ "years": [
+  2019,
+  2025
+ ],
+ "properties": [
+  "PROCESSOR_VERSION",
+  "ALGORITHM_VERSION"
+ ],
+ "gases": {
+  "NO2": {
+   "collection": "COPERNICUS/S5P/OFFL/L3_NO2",
+   "n_granules": 35933,
+   "n_rows": 35933,
+   "n_without_version": 0,
+   "n_orbits_duplicated": 0,
+   "months": {
+    "2019-01": {
+     "n": 440,
+     "processor": {
+      "1.2.2": 440
+     },
+     "algorithm": {
+      "1.0.0": 440
+     },
+     "dominant_processor": "1.2.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.0.0"
+    },
+    "2019-02": {
+     "n": 396,
+     "processor": {
+      "1.2.2": 396
+     },
+     "algorithm": {
+      "1.0.0": 396
+     },
+     "dominant_processor": "1.2.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.0.0"
+    },
+    "2019-03": {
+     "n": 440,
+     "processor": {
+      "1.2.2": 280,
+      "1.3.0": 160
+     },
+     "algorithm": {
+      "1.0.0": 280,
+      "1.3.0": 160
+     },
+     "dominant_processor": "1.2.2",
+     "dominant_share": 0.636,
+     "dominant_algorithm": "1.0.0"
+    },
+    "2019-04": {
+     "n": 417,
+     "processor": {
+      "1.3.0": 313,
+      "1.3.1": 104
+     },
+     "algorithm": {
+      "1.3.0": 417
+     },
+     "dominant_processor": "1.3.0",
+     "dominant_share": 0.751,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2019-05": {
+     "n": 440,
+     "processor": {
+      "1.3.1": 440
+     },
+     "algorithm": {
+      "1.3.0": 440
+     },
+     "dominant_processor": "1.3.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2019-06": {
+     "n": 425,
+     "processor": {
+      "1.3.1": 364,
+      "1.3.2": 61
+     },
+     "algorithm": {
+      "1.3.0": 425
+     },
+     "dominant_processor": "1.3.1",
+     "dominant_share": 0.856,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2019-07": {
+     "n": 437,
+     "processor": {
+      "1.3.2": 437
+     },
+     "algorithm": {
+      "1.3.0": 437
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2019-08": {
+     "n": 440,
+     "processor": {
+      "1.3.2": 440
+     },
+     "algorithm": {
+      "1.3.0": 440
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2019-09": {
+     "n": 425,
+     "processor": {
+      "1.3.2": 425
+     },
+     "algorithm": {
+      "1.3.0": 425
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2019-10": {
+     "n": 439,
+     "processor": {
+      "1.3.2": 439
+     },
+     "algorithm": {
+      "1.3.0": 439
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2019-11": {
+     "n": 424,
+     "processor": {
+      "1.3.2": 424
+     },
+     "algorithm": {
+      "1.3.0": 424
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2019-12": {
+     "n": 440,
+     "processor": {
+      "1.3.2": 440
+     },
+     "algorithm": {
+      "1.3.0": 440
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-01": {
+     "n": 439,
+     "processor": {
+      "1.3.2": 439
+     },
+     "algorithm": {
+      "1.3.0": 439
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-02": {
+     "n": 407,
+     "processor": {
+      "1.3.2": 407
+     },
+     "algorithm": {
+      "1.3.0": 407
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-03": {
+     "n": 440,
+     "processor": {
+      "1.3.2": 440
+     },
+     "algorithm": {
+      "1.3.0": 440
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-04": {
+     "n": 425,
+     "processor": {
+      "1.3.2": 425
+     },
+     "algorithm": {
+      "1.3.0": 425
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-05": {
+     "n": 438,
+     "processor": {
+      "1.3.2": 438
+     },
+     "algorithm": {
+      "1.3.0": 438
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-06": {
+     "n": 425,
+     "processor": {
+      "1.3.2": 425
+     },
+     "algorithm": {
+      "1.3.0": 425
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-07": {
+     "n": 439,
+     "processor": {
+      "1.3.2": 439
+     },
+     "algorithm": {
+      "1.3.0": 439
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-08": {
+     "n": 437,
+     "processor": {
+      "1.3.2": 437
+     },
+     "algorithm": {
+      "1.3.0": 437
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-09": {
+     "n": 425,
+     "processor": {
+      "1.3.2": 425
+     },
+     "algorithm": {
+      "1.3.0": 425
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-10": {
+     "n": 440,
+     "processor": {
+      "1.3.2": 440
+     },
+     "algorithm": {
+      "1.3.0": 440
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-11": {
+     "n": 425,
+     "processor": {
+      "1.3.2": 398,
+      "1.4.0": 27
+     },
+     "algorithm": {
+      "1.3.0": 398,
+      "1.4.0": 27
+     },
+     "dominant_processor": "1.3.2",
+     "dominant_share": 0.936,
+     "dominant_algorithm": "1.3.0"
+    },
+    "2020-12": {
+     "n": 438,
+     "processor": {
+      "1.4.0": 438
+     },
+     "algorithm": {
+      "1.4.0": 438
+     },
+     "dominant_processor": "1.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.4.0"
+    },
+    "2021-01": {
+     "n": 437,
+     "processor": {
+      "1.4.0": 437
+     },
+     "algorithm": {
+      "1.4.0": 437
+     },
+     "dominant_processor": "1.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.4.0"
+    },
+    "2021-02": {
+     "n": 397,
+     "processor": {
+      "1.4.0": 397
+     },
+     "algorithm": {
+      "1.4.0": 397
+     },
+     "dominant_processor": "1.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.4.0"
+    },
+    "2021-03": {
+     "n": 440,
+     "processor": {
+      "1.4.0": 440
+     },
+     "algorithm": {
+      "1.4.0": 440
+     },
+     "dominant_processor": "1.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.4.0"
+    },
+    "2021-04": {
+     "n": 424,
+     "processor": {
+      "1.4.0": 424
+     },
+     "algorithm": {
+      "1.4.0": 424
+     },
+     "dominant_processor": "1.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.4.0"
+    },
+    "2021-05": {
+     "n": 437,
+     "processor": {
+      "1.4.0": 437
+     },
+     "algorithm": {
+      "1.4.0": 437
+     },
+     "dominant_processor": "1.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.4.0"
+    },
+    "2021-06": {
+     "n": 425,
+     "processor": {
+      "1.4.0": 425
+     },
+     "algorithm": {
+      "1.4.0": 425
+     },
+     "dominant_processor": "1.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.4.0"
+    },
+    "2021-07": {
+     "n": 440,
+     "processor": {
+      "1.4.0": 11,
+      "2.2.0": 429
+     },
+     "algorithm": {
+      "1.4.0": 11,
+      "1.5.0": 429
+     },
+     "dominant_processor": "2.2.0",
+     "dominant_share": 0.975,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2021-08": {
+     "n": 440,
+     "processor": {
+      "2.2.0": 440
+     },
+     "algorithm": {
+      "1.5.0": 440
+     },
+     "dominant_processor": "2.2.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2021-09": {
+     "n": 426,
+     "processor": {
+      "2.2.0": 426
+     },
+     "algorithm": {
+      "1.5.0": 426
+     },
+     "dominant_processor": "2.2.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2021-10": {
+     "n": 438,
+     "processor": {
+      "2.2.0": 438
+     },
+     "algorithm": {
+      "1.5.0": 438
+     },
+     "dominant_processor": "2.2.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2021-11": {
+     "n": 426,
+     "processor": {
+      "2.2.0": 196,
+      "2.3.1": 230
+     },
+     "algorithm": {
+      "1.5.0": 426
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 0.54,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2021-12": {
+     "n": 438,
+     "processor": {
+      "2.3.1": 438
+     },
+     "algorithm": {
+      "1.5.0": 438
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2022-01": {
+     "n": 433,
+     "processor": {
+      "2.3.1": 433
+     },
+     "algorithm": {
+      "1.5.0": 433
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2022-02": {
+     "n": 394,
+     "processor": {
+      "2.3.1": 394
+     },
+     "algorithm": {
+      "1.5.0": 394
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2022-03": {
+     "n": 440,
+     "processor": {
+      "2.3.1": 440
+     },
+     "algorithm": {
+      "1.5.0": 440
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2022-04": {
+     "n": 424,
+     "processor": {
+      "2.3.1": 424
+     },
+     "algorithm": {
+      "1.5.0": 424
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2022-05": {
+     "n": 426,
+     "processor": {
+      "2.3.1": 426
+     },
+     "algorithm": {
+      "1.5.0": 426
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2022-06": {
+     "n": 426,
+     "processor": {
+      "2.3.1": 426
+     },
+     "algorithm": {
+      "1.5.0": 426
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2022-07": {
+     "n": 439,
+     "processor": {
+      "2.3.1": 229,
+      "2.4.0": 210
+     },
+     "algorithm": {
+      "1.5.0": 229,
+      "1.6.0": 210
+     },
+     "dominant_processor": "2.3.1",
+     "dominant_share": 0.522,
+     "dominant_algorithm": "1.5.0"
+    },
+    "2022-08": {
+     "n": 440,
+     "processor": {
+      "2.4.0": 440
+     },
+     "algorithm": {
+      "1.6.0": 440
+     },
+     "dominant_processor": "2.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2022-09": {
+     "n": 426,
+     "processor": {
+      "2.4.0": 426
+     },
+     "algorithm": {
+      "1.6.0": 426
+     },
+     "dominant_processor": "2.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2022-10": {
+     "n": 440,
+     "processor": {
+      "2.4.0": 440
+     },
+     "algorithm": {
+      "1.6.0": 440
+     },
+     "dominant_processor": "2.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2022-11": {
+     "n": 425,
+     "processor": {
+      "2.4.0": 425
+     },
+     "algorithm": {
+      "1.6.0": 425
+     },
+     "dominant_processor": "2.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2022-12": {
+     "n": 439,
+     "processor": {
+      "2.4.0": 439
+     },
+     "algorithm": {
+      "1.6.0": 439
+     },
+     "dominant_processor": "2.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-01": {
+     "n": 440,
+     "processor": {
+      "2.4.0": 440
+     },
+     "algorithm": {
+      "1.6.0": 440
+     },
+     "dominant_processor": "2.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-02": {
+     "n": 397,
+     "processor": {
+      "2.4.0": 397
+     },
+     "algorithm": {
+      "1.6.0": 397
+     },
+     "dominant_processor": "2.4.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-03": {
+     "n": 440,
+     "processor": {
+      "2.4.0": 158,
+      "2.5.0": 282
+     },
+     "algorithm": {
+      "1.6.0": 440
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 0.641,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-04": {
+     "n": 426,
+     "processor": {
+      "2.5.0": 426
+     },
+     "algorithm": {
+      "1.6.0": 426
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-05": {
+     "n": 401,
+     "processor": {
+      "2.5.0": 401
+     },
+     "algorithm": {
+      "1.6.0": 401
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-06": {
+     "n": 392,
+     "processor": {
+      "2.5.0": 392
+     },
+     "algorithm": {
+      "1.6.0": 392
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-07": {
+     "n": 414,
+     "processor": {
+      "2.5.0": 414
+     },
+     "algorithm": {
+      "1.6.0": 414
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-08": {
+     "n": 439,
+     "processor": {
+      "2.5.0": 439
+     },
+     "algorithm": {
+      "1.6.0": 439
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-09": {
+     "n": 425,
+     "processor": {
+      "2.5.0": 425
+     },
+     "algorithm": {
+      "1.6.0": 425
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-10": {
+     "n": 440,
+     "processor": {
+      "2.5.0": 440
+     },
+     "algorithm": {
+      "1.6.0": 440
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-11": {
+     "n": 425,
+     "processor": {
+      "2.5.0": 355,
+      "2.6.0": 70
+     },
+     "algorithm": {
+      "1.6.0": 425
+     },
+     "dominant_processor": "2.5.0",
+     "dominant_share": 0.835,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2023-12": {
+     "n": 438,
+     "processor": {
+      "2.6.0": 438
+     },
+     "algorithm": {
+      "1.6.0": 438
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-01": {
+     "n": 432,
+     "processor": {
+      "2.6.0": 432
+     },
+     "algorithm": {
+      "1.6.0": 432
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-02": {
+     "n": 407,
+     "processor": {
+      "2.6.0": 407
+     },
+     "algorithm": {
+      "1.6.0": 407
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-03": {
+     "n": 433,
+     "processor": {
+      "2.6.0": 433
+     },
+     "algorithm": {
+      "1.6.0": 433
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-04": {
+     "n": 425,
+     "processor": {
+      "2.6.0": 425
+     },
+     "algorithm": {
+      "1.6.0": 425
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-05": {
+     "n": 439,
+     "processor": {
+      "2.6.0": 439
+     },
+     "algorithm": {
+      "1.6.0": 439
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-06": {
+     "n": 426,
+     "processor": {
+      "2.6.0": 426
+     },
+     "algorithm": {
+      "1.6.0": 426
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-07": {
+     "n": 438,
+     "processor": {
+      "2.6.0": 438
+     },
+     "algorithm": {
+      "1.6.0": 438
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-08": {
+     "n": 436,
+     "processor": {
+      "2.6.0": 436
+     },
+     "algorithm": {
+      "1.6.0": 436
+     },
+     "dominant_processor": "2.6.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-09": {
+     "n": 424,
+     "processor": {
+      "2.6.0": 102,
+      "2.7.1": 322
+     },
+     "algorithm": {
+      "1.6.0": 424
+     },
+     "dominant_processor": "2.7.1",
+     "dominant_share": 0.759,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-10": {
+     "n": 440,
+     "processor": {
+      "2.7.1": 440
+     },
+     "algorithm": {
+      "1.6.0": 440
+     },
+     "dominant_processor": "2.7.1",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-11": {
+     "n": 426,
+     "processor": {
+      "2.7.1": 215,
+      "2.8.0": 211
+     },
+     "algorithm": {
+      "1.6.0": 215,
+      "1.7.0": 211
+     },
+     "dominant_processor": "2.7.1",
+     "dominant_share": 0.505,
+     "dominant_algorithm": "1.6.0"
+    },
+    "2024-12": {
+     "n": 438,
+     "processor": {
+      "2.8.0": 438
+     },
+     "algorithm": {
+      "1.7.0": 438
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-01": {
+     "n": 440,
+     "processor": {
+      "2.8.0": 440
+     },
+     "algorithm": {
+      "1.7.0": 440
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-02": {
+     "n": 397,
+     "processor": {
+      "2.8.0": 397
+     },
+     "algorithm": {
+      "1.7.0": 397
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-03": {
+     "n": 439,
+     "processor": {
+      "2.8.0": 439
+     },
+     "algorithm": {
+      "1.7.0": 439
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-04": {
+     "n": 426,
+     "processor": {
+      "2.8.0": 426
+     },
+     "algorithm": {
+      "1.7.0": 426
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-05": {
+     "n": 438,
+     "processor": {
+      "2.8.0": 438
+     },
+     "algorithm": {
+      "1.7.0": 438
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-06": {
+     "n": 426,
+     "processor": {
+      "2.8.0": 426
+     },
+     "algorithm": {
+      "1.7.0": 426
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-07": {
+     "n": 440,
+     "processor": {
+      "2.8.0": 440
+     },
+     "algorithm": {
+      "1.7.0": 440
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-08": {
+     "n": 439,
+     "processor": {
+      "2.8.0": 439
+     },
+     "algorithm": {
+      "1.7.0": 439
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-09": {
+     "n": 422,
+     "processor": {
+      "2.8.0": 422
+     },
+     "algorithm": {
+      "1.7.0": 422
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-10": {
+     "n": 338,
+     "processor": {
+      "2.8.0": 338
+     },
+     "algorithm": {
+      "1.7.0": 338
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-11": {
+     "n": 386,
+     "processor": {
+      "02.09.01": 122,
+      "2.8.0": 264
+     },
+     "algorithm": {
+      "1.7.0": 264,
+      "1.8.0": 122
+     },
+     "dominant_processor": "2.8.0",
+     "dominant_share": 0.684,
+     "dominant_algorithm": "1.7.0"
+    },
+    "2025-12": {
+     "n": 440,
+     "processor": {
+      "02.09.01": 439,
+      "03.00.DV": 1
+     },
+     "algorithm": {
+      "1.8.0": 440
+     },
+     "dominant_processor": "02.09.01",
+     "dominant_share": 0.998,
+     "dominant_algorithm": "1.8.0"
+    }
+   },
+   "versions": {
+    "1.2.2": {
+     "first_utc": "2019-01-01 00:17",
+     "last_utc": "2019-03-20 16:15",
+     "n": 1116,
+     "algorithm": {
+      "1.0.0": 1116
+     }
+    },
+    "1.3.0": {
+     "first_utc": "2019-03-20 17:57",
+     "last_utc": "2019-04-23 15:41",
+     "n": 473,
+     "algorithm": {
+      "1.3.0": 473
+     }
+    },
+    "1.3.1": {
+     "first_utc": "2019-04-23 17:22",
+     "last_utc": "2019-06-26 15:43",
+     "n": 908,
+     "algorithm": {
+      "1.3.0": 908
+     }
+    },
+    "1.3.2": {
+     "first_utc": "2019-06-26 17:25",
+     "last_utc": "2020-11-29 02:11",
+     "n": 7379,
+     "algorithm": {
+      "1.3.0": 7379
+     }
+    },
+    "1.4.0": {
+     "first_utc": "2020-11-29 03:53",
+     "last_utc": "2021-07-01 17:24",
+     "n": 3036,
+     "algorithm": {
+      "1.4.0": 3036
+     }
+    },
+    "2.2.0": {
+     "first_utc": "2021-07-01 19:06",
+     "last_utc": "2021-11-14 18:04",
+     "n": 1929,
+     "algorithm": {
+      "1.5.0": 1929
+     }
+    },
+    "2.3.1": {
+     "first_utc": "2021-11-14 19:45",
+     "last_utc": "2022-07-17 03:08",
+     "n": 3440,
+     "algorithm": {
+      "1.5.0": 3440
+     }
+    },
+    "2.4.0": {
+     "first_utc": "2022-07-17 04:50",
+     "last_utc": "2023-03-12 01:59",
+     "n": 3375,
+     "algorithm": {
+      "1.6.0": 3375
+     }
+    },
+    "2.5.0": {
+     "first_utc": "2023-03-12 03:41",
+     "last_utc": "2023-11-26 00:56",
+     "n": 3574,
+     "algorithm": {
+      "1.6.0": 3574
+     }
+    },
+    "2.6.0": {
+     "first_utc": "2023-11-26 02:37",
+     "last_utc": "2024-09-08 03:03",
+     "n": 4046,
+     "algorithm": {
+      "1.6.0": 4046
+     }
+    },
+    "2.7.1": {
+     "first_utc": "2024-09-08 04:45",
+     "last_utc": "2024-11-16 03:02",
+     "n": 977,
+     "algorithm": {
+      "1.6.0": 977
+     }
+    },
+    "2.8.0": {
+     "first_utc": "2024-11-16 04:44",
+     "last_utc": "2025-11-22 07:14",
+     "n": 5118,
+     "algorithm": {
+      "1.7.0": 5118
+     }
+    },
+    "02.09.01": {
+     "first_utc": "2025-11-22 08:56",
+     "last_utc": "2025-12-31 23:38",
+     "n": 561,
+     "algorithm": {
+      "1.8.0": 561
+     }
+    },
+    "03.00.DV": {
+     "first_utc": "2025-12-21 01:25",
+     "last_utc": "2025-12-21 01:25",
+     "n": 1,
+     "algorithm": {
+      "1.8.0": 1
+     }
+    }
+   },
+   "changes": [
+    {
+     "from": "1.2.2",
+     "to": "1.3.0",
+     "last_old_utc": "2019-03-20 16:15",
+     "first_new_utc": "2019-03-20 17:57",
+     "orbit": 7425,
+     "algorithm_from": "1.0.0",
+     "algorithm_to": "1.3.0"
+    },
+    {
+     "from": "1.3.0",
+     "to": "1.3.1",
+     "last_old_utc": "2019-04-23 15:41",
+     "first_new_utc": "2019-04-23 17:22",
+     "orbit": 7907,
+     "algorithm_from": "1.3.0",
+     "algorithm_to": "1.3.0"
+    },
+    {
+     "from": "1.3.1",
+     "to": "1.3.2",
+     "last_old_utc": "2019-06-26 15:43",
+     "first_new_utc": "2019-06-26 17:25",
+     "orbit": 8815,
+     "algorithm_from": "1.3.0",
+     "algorithm_to": "1.3.0"
+    },
+    {
+     "from": "1.3.2",
+     "to": "1.4.0",
+     "last_old_utc": "2020-11-29 02:11",
+     "first_new_utc": "2020-11-29 03:53",
+     "orbit": 16213,
+     "algorithm_from": "1.3.0",
+     "algorithm_to": "1.4.0"
+    },
+    {
+     "from": "1.4.0",
+     "to": "2.2.0",
+     "last_old_utc": "2021-07-01 17:24",
+     "first_new_utc": "2021-07-01 19:06",
+     "orbit": 19258,
+     "algorithm_from": "1.4.0",
+     "algorithm_to": "1.5.0"
+    },
+    {
+     "from": "2.2.0",
+     "to": "2.3.1",
+     "last_old_utc": "2021-11-14 18:04",
+     "first_new_utc": "2021-11-14 19:45",
+     "orbit": 21188,
+     "algorithm_from": "1.5.0",
+     "algorithm_to": "1.5.0"
+    },
+    {
+     "from": "2.3.1",
+     "to": "2.4.0",
+     "last_old_utc": "2022-07-17 03:08",
+     "first_new_utc": "2022-07-17 04:50",
+     "orbit": 24655,
+     "algorithm_from": "1.5.0",
+     "algorithm_to": "1.6.0"
+    },
+    {
+     "from": "2.4.0",
+     "to": "2.5.0",
+     "last_old_utc": "2023-03-12 01:59",
+     "first_new_utc": "2023-03-12 03:41",
+     "orbit": 28031,
+     "algorithm_from": "1.6.0",
+     "algorithm_to": "1.6.0"
+    },
+    {
+     "from": "2.5.0",
+     "to": "2.6.0",
+     "last_old_utc": "2023-11-26 00:56",
+     "first_new_utc": "2023-11-26 02:37",
+     "orbit": 31705,
+     "algorithm_from": "1.6.0",
+     "algorithm_to": "1.6.0"
+    },
+    {
+     "from": "2.6.0",
+     "to": "2.7.1",
+     "last_old_utc": "2024-09-08 03:03",
+     "first_new_utc": "2024-09-08 04:45",
+     "orbit": 35778,
+     "algorithm_from": "1.6.0",
+     "algorithm_to": "1.6.0"
+    },
+    {
+     "from": "2.7.1",
+     "to": "2.8.0",
+     "last_old_utc": "2024-11-16 03:02",
+     "first_new_utc": "2024-11-16 04:44",
+     "orbit": 36757,
+     "algorithm_from": "1.6.0",
+     "algorithm_to": "1.7.0"
+    },
+    {
+     "from": "2.8.0",
+     "to": "02.09.01",
+     "last_old_utc": "2025-11-22 07:14",
+     "first_new_utc": "2025-11-22 08:56",
+     "orbit": 42023,
+     "algorithm_from": "1.7.0",
+     "algorithm_to": "1.8.0"
+    },
+    {
+     "from": "02.09.01",
+     "to": "03.00.DV",
+     "last_old_utc": "2025-12-20 23:44",
+     "first_new_utc": "2025-12-21 01:25",
+     "orbit": 42430,
+     "algorithm_from": "1.8.0",
+     "algorithm_to": "1.8.0"
+    },
+    {
+     "from": "03.00.DV",
+     "to": "02.09.01",
+     "last_old_utc": "2025-12-21 01:25",
+     "first_new_utc": "2025-12-21 03:07",
+     "orbit": 42431,
+     "algorithm_from": "1.8.0",
+     "algorithm_to": "1.8.0"
+    }
+   ]
+  },
+  "SO2": {
+   "collection": "COPERNICUS/S5P/OFFL/L3_SO2",
+   "n_granules": 36162,
+   "n_rows": 36162,
+   "n_without_version": 0,
+   "n_orbits_duplicated": 1,
+   "months": {
+    "2019-01": {
+     "n": 439,
+     "processor": {
+      "01.01.05": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "01.01.05",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-02": {
+     "n": 396,
+     "processor": {
+      "01.01.05": 396
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 396
+     },
+     "dominant_processor": "01.01.05",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-03": {
+     "n": 438,
+     "processor": {
+      "01.01.05": 395,
+      "01.01.06": 43
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "01.01.05",
+     "dominant_share": 0.902,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-04": {
+     "n": 414,
+     "processor": {
+      "01.01.06": 310,
+      "01.01.07": 104
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 414
+     },
+     "dominant_processor": "01.01.06",
+     "dominant_share": 0.749,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-05": {
+     "n": 440,
+     "processor": {
+      "01.01.07": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-06": {
+     "n": 425,
+     "processor": {
+      "01.01.07": 425
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 425
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-07": {
+     "n": 437,
+     "processor": {
+      "01.01.07": 437
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 437
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-08": {
+     "n": 440,
+     "processor": {
+      "01.01.07": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-09": {
+     "n": 424,
+     "processor": {
+      "01.01.07": 424
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 424
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-10": {
+     "n": 439,
+     "processor": {
+      "01.01.07": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-11": {
+     "n": 424,
+     "processor": {
+      "01.01.07": 424
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 424
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2019-12": {
+     "n": 441,
+     "processor": {
+      "01.01.07": 441
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 441
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-01": {
+     "n": 440,
+     "processor": {
+      "01.01.07": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-02": {
+     "n": 409,
+     "processor": {
+      "01.01.07": 409
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 409
+     },
+     "dominant_processor": "01.01.07",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-03": {
+     "n": 440,
+     "processor": {
+      "01.01.07": 94,
+      "01.01.08": 346
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "01.01.08",
+     "dominant_share": 0.786,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-04": {
+     "n": 425,
+     "processor": {
+      "01.01.08": 425
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 425
+     },
+     "dominant_processor": "01.01.08",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-05": {
+     "n": 436,
+     "processor": {
+      "01.01.08": 436
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 436
+     },
+     "dominant_processor": "01.01.08",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-06": {
+     "n": 426,
+     "processor": {
+      "01.01.08": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "01.01.08",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-07": {
+     "n": 439,
+     "processor": {
+      "01.01.08": 170,
+      "02.01.03": 269
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "02.01.03",
+     "dominant_share": 0.613,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-08": {
+     "n": 436,
+     "processor": {
+      "02.01.03": 436
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 436
+     },
+     "dominant_processor": "02.01.03",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-09": {
+     "n": 424,
+     "processor": {
+      "02.01.03": 424
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 424
+     },
+     "dominant_processor": "02.01.03",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-10": {
+     "n": 439,
+     "processor": {
+      "02.01.03": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "02.01.03",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-11": {
+     "n": 424,
+     "processor": {
+      "02.01.03": 397,
+      "02.01.04": 27
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 424
+     },
+     "dominant_processor": "02.01.03",
+     "dominant_share": 0.936,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2020-12": {
+     "n": 438,
+     "processor": {
+      "02.01.04": 438
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "02.01.04",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-01": {
+     "n": 435,
+     "processor": {
+      "02.01.04": 435
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 435
+     },
+     "dominant_processor": "02.01.04",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-02": {
+     "n": 397,
+     "processor": {
+      "02.01.04": 397
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 397
+     },
+     "dominant_processor": "02.01.04",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-03": {
+     "n": 439,
+     "processor": {
+      "02.01.04": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "02.01.04",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-04": {
+     "n": 424,
+     "processor": {
+      "02.01.04": 424
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 424
+     },
+     "dominant_processor": "02.01.04",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-05": {
+     "n": 438,
+     "processor": {
+      "02.01.04": 438
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "02.01.04",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-06": {
+     "n": 425,
+     "processor": {
+      "02.01.04": 425
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 425
+     },
+     "dominant_processor": "02.01.04",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-07": {
+     "n": 440,
+     "processor": {
+      "02.01.04": 11,
+      "02.02.01": 429
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.02.01",
+     "dominant_share": 0.975,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-08": {
+     "n": 440,
+     "processor": {
+      "02.02.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.02.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-09": {
+     "n": 426,
+     "processor": {
+      "02.02.01": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.02.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-10": {
+     "n": 439,
+     "processor": {
+      "02.02.01": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "02.02.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-11": {
+     "n": 426,
+     "processor": {
+      "02.02.01": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.02.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2021-12": {
+     "n": 437,
+     "processor": {
+      "02.02.01": 437
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 437
+     },
+     "dominant_processor": "02.02.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-01": {
+     "n": 431,
+     "processor": {
+      "02.02.01": 431
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 431
+     },
+     "dominant_processor": "02.02.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-02": {
+     "n": 393,
+     "processor": {
+      "02.02.01": 393
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 393
+     },
+     "dominant_processor": "02.02.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-03": {
+     "n": 440,
+     "processor": {
+      "02.02.01": 73,
+      "02.03.00": 367
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.03.00",
+     "dominant_share": 0.834,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-04": {
+     "n": 424,
+     "processor": {
+      "02.03.00": 424
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 424
+     },
+     "dominant_processor": "02.03.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-05": {
+     "n": 438,
+     "processor": {
+      "02.03.00": 438
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "02.03.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-06": {
+     "n": 426,
+     "processor": {
+      "02.03.00": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.03.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-07": {
+     "n": 439,
+     "processor": {
+      "02.03.00": 229,
+      "02.04.01": 210
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "02.03.00",
+     "dominant_share": 0.522,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-08": {
+     "n": 440,
+     "processor": {
+      "02.04.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-09": {
+     "n": 426,
+     "processor": {
+      "02.04.01": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-10": {
+     "n": 440,
+     "processor": {
+      "02.04.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-11": {
+     "n": 424,
+     "processor": {
+      "02.04.01": 424
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 424
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2022-12": {
+     "n": 439,
+     "processor": {
+      "02.04.01": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-01": {
+     "n": 440,
+     "processor": {
+      "02.04.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-02": {
+     "n": 397,
+     "processor": {
+      "02.04.01": 397
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 397
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-03": {
+     "n": 440,
+     "processor": {
+      "02.04.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-04": {
+     "n": 426,
+     "processor": {
+      "02.04.01": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-05": {
+     "n": 438,
+     "processor": {
+      "02.04.01": 438
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-06": {
+     "n": 426,
+     "processor": {
+      "02.04.01": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.04.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-07": {
+     "n": 437,
+     "processor": {
+      "02.04.01": 211,
+      "02.05.00": 226
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 437
+     },
+     "dominant_processor": "02.05.00",
+     "dominant_share": 0.517,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-08": {
+     "n": 439,
+     "processor": {
+      "02.05.00": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "02.05.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-09": {
+     "n": 425,
+     "processor": {
+      "02.05.00": 425
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 425
+     },
+     "dominant_processor": "02.05.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-10": {
+     "n": 440,
+     "processor": {
+      "02.05.00": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.05.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-11": {
+     "n": 422,
+     "processor": {
+      "02.05.00": 353,
+      "02.06.01": 69
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 422
+     },
+     "dominant_processor": "02.05.00",
+     "dominant_share": 0.836,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2023-12": {
+     "n": 436,
+     "processor": {
+      "02.06.01": 436
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 436
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-01": {
+     "n": 434,
+     "processor": {
+      "02.06.01": 434
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 434
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-02": {
+     "n": 410,
+     "processor": {
+      "02.06.01": 410
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 410
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-03": {
+     "n": 433,
+     "processor": {
+      "02.06.01": 433
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 433
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-04": {
+     "n": 425,
+     "processor": {
+      "02.06.01": 425
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 425
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-05": {
+     "n": 440,
+     "processor": {
+      "02.06.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-06": {
+     "n": 426,
+     "processor": {
+      "02.06.01": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-07": {
+     "n": 438,
+     "processor": {
+      "02.06.01": 438
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-08": {
+     "n": 436,
+     "processor": {
+      "02.06.01": 436
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 436
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-09": {
+     "n": 423,
+     "processor": {
+      "02.06.01": 423
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 423
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-10": {
+     "n": 440,
+     "processor": {
+      "02.06.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-11": {
+     "n": 425,
+     "processor": {
+      "02.06.01": 214,
+      "02.07.00": 211
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 425
+     },
+     "dominant_processor": "02.06.01",
+     "dominant_share": 0.504,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2024-12": {
+     "n": 438,
+     "processor": {
+      "02.07.00": 438
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "02.07.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-01": {
+     "n": 440,
+     "processor": {
+      "02.07.00": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.07.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-02": {
+     "n": 397,
+     "processor": {
+      "02.07.00": 397
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 397
+     },
+     "dominant_processor": "02.07.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-03": {
+     "n": 438,
+     "processor": {
+      "02.07.00": 214,
+      "02.07.01": 224
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 0.511,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-04": {
+     "n": 426,
+     "processor": {
+      "02.07.01": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-05": {
+     "n": 438,
+     "processor": {
+      "02.07.01": 438
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 438
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-06": {
+     "n": 426,
+     "processor": {
+      "02.07.01": 426
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 426
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-07": {
+     "n": 440,
+     "processor": {
+      "02.07.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-08": {
+     "n": 440,
+     "processor": {
+      "02.07.01": 440
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 440
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-09": {
+     "n": 423,
+     "processor": {
+      "02.07.01": 423
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 423
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-10": {
+     "n": 439,
+     "processor": {
+      "02.07.01": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 439
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-11": {
+     "n": 423,
+     "processor": {
+      "02.07.01": 301,
+      "02.08.00": 122
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 301,
+      "UPAS-SO2-DOAS_LUT-5.2.0": 122
+     },
+     "dominant_processor": "02.07.01",
+     "dominant_share": 0.712,
+     "dominant_algorithm": "UPAS-SO2-DOAS-5.0.0"
+    },
+    "2025-12": {
+     "n": 439,
+     "processor": {
+      "02.08.00": 439
+     },
+     "algorithm": {
+      "UPAS-SO2-DOAS_LUT-5.2.0": 439
+     },
+     "dominant_processor": "02.08.00",
+     "dominant_share": 1.0,
+     "dominant_algorithm": "UPAS-SO2-DOAS_LUT-5.2.0"
+    }
+   },
+   "versions": {
+    "01.01.05": {
+     "first_utc": "2019-01-01 00:17",
+     "last_utc": "2019-03-28 22:11",
+     "n": 1230,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 1230
+     }
+    },
+    "01.01.06": {
+     "first_utc": "2019-03-28 23:53",
+     "last_utc": "2019-04-23 15:41",
+     "n": 353,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 353
+     }
+    },
+    "01.01.07": {
+     "first_utc": "2019-04-23 17:22",
+     "last_utc": "2020-03-07 14:13",
+     "n": 4517,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 4517
+     }
+    },
+    "01.01.08": {
+     "first_utc": "2020-03-07 15:55",
+     "last_utc": "2020-07-12 23:07",
+     "n": 1803,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 1803
+     }
+    },
+    "02.01.03": {
+     "first_utc": "2020-07-13 00:49",
+     "last_utc": "2020-11-29 02:11",
+     "n": 1965,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 1965
+     }
+    },
+    "02.01.04": {
+     "first_utc": "2020-11-29 03:53",
+     "last_utc": "2021-07-01 17:24",
+     "n": 3034,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 3034
+     }
+    },
+    "02.02.01": {
+     "first_utc": "2021-07-01 19:06",
+     "last_utc": "2022-03-06 02:55",
+     "n": 3494,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 3494
+     }
+    },
+    "02.03.00": {
+     "first_utc": "2022-03-06 04:36",
+     "last_utc": "2022-07-17 03:08",
+     "n": 1884,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 1884
+     }
+    },
+    "02.04.01": {
+     "first_utc": "2022-07-17 04:50",
+     "last_utc": "2023-07-16 01:03",
+     "n": 5157,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 5157
+     }
+    },
+    "02.05.00": {
+     "first_utc": "2023-07-16 02:45",
+     "last_utc": "2023-11-26 00:56",
+     "n": 1883,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 1883
+     }
+    },
+    "02.06.01": {
+     "first_utc": "2023-11-26 02:37",
+     "last_utc": "2024-11-16 01:21",
+     "n": 5024,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 5024
+     }
+    },
+    "02.07.00": {
+     "first_utc": "2024-11-16 04:44",
+     "last_utc": "2025-03-16 02:17",
+     "n": 1700,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 1700
+     }
+    },
+    "02.07.01": {
+     "first_utc": "2025-03-16 03:59",
+     "last_utc": "2025-11-22 07:14",
+     "n": 3557,
+     "algorithm": {
+      "UPAS-SO2-DOAS-5.0.0": 3557
+     }
+    },
+    "02.08.00": {
+     "first_utc": "2025-11-22 08:56",
+     "last_utc": "2025-12-31 23:38",
+     "n": 561,
+     "algorithm": {
+      "UPAS-SO2-DOAS_LUT-5.2.0": 561
+     }
+    }
+   },
+   "changes": [
+    {
+     "from": "01.01.05",
+     "to": "01.01.06",
+     "last_old_utc": "2019-03-28 22:11",
+     "first_new_utc": "2019-03-28 23:53",
+     "orbit": 7542,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "01.01.06",
+     "to": "01.01.07",
+     "last_old_utc": "2019-04-23 15:41",
+     "first_new_utc": "2019-04-23 17:22",
+     "orbit": 7907,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "01.01.07",
+     "to": "01.01.08",
+     "last_old_utc": "2020-03-07 14:13",
+     "first_new_utc": "2020-03-07 15:55",
+     "orbit": 12432,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "01.01.08",
+     "to": "02.01.03",
+     "last_old_utc": "2020-07-12 23:07",
+     "first_new_utc": "2020-07-13 00:49",
+     "orbit": 14239,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.01.03",
+     "to": "02.01.04",
+     "last_old_utc": "2020-11-29 02:11",
+     "first_new_utc": "2020-11-29 03:53",
+     "orbit": 16213,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.01.04",
+     "to": "02.02.01",
+     "last_old_utc": "2021-07-01 17:24",
+     "first_new_utc": "2021-07-01 19:06",
+     "orbit": 19258,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.02.01",
+     "to": "02.03.00",
+     "last_old_utc": "2022-03-06 02:55",
+     "first_new_utc": "2022-03-06 04:36",
+     "orbit": 22768,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.03.00",
+     "to": "02.04.01",
+     "last_old_utc": "2022-07-17 03:08",
+     "first_new_utc": "2022-07-17 04:50",
+     "orbit": 24655,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.04.01",
+     "to": "02.05.00",
+     "last_old_utc": "2023-07-16 01:03",
+     "first_new_utc": "2023-07-16 02:45",
+     "orbit": 29818,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.05.00",
+     "to": "02.06.01",
+     "last_old_utc": "2023-11-26 00:56",
+     "first_new_utc": "2023-11-26 02:37",
+     "orbit": 31705,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.06.01",
+     "to": "02.07.00",
+     "last_old_utc": "2024-11-16 01:21",
+     "first_new_utc": "2024-11-16 04:44",
+     "orbit": 36757,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.07.00",
+     "to": "02.07.01",
+     "last_old_utc": "2025-03-16 02:17",
+     "first_new_utc": "2025-03-16 03:59",
+     "orbit": 38459,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS-5.0.0"
+    },
+    {
+     "from": "02.07.01",
+     "to": "02.08.00",
+     "last_old_utc": "2025-11-22 07:14",
+     "first_new_utc": "2025-11-22 08:56",
+     "orbit": 42023,
+     "algorithm_from": "UPAS-SO2-DOAS-5.0.0",
+     "algorithm_to": "UPAS-SO2-DOAS_LUT-5.2.0"
+    }
+   ]
+  }
+ }
+}

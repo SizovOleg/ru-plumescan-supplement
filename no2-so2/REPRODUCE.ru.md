@@ -24,15 +24,17 @@ import pandas as pd
 
 cat = pd.read_csv("data/catalog/catalog_NO2_2019-2025.csv")
 fields = cat[cat.level == "field"]                       # 243 поля; 30 подъядер отбрасываются
-plain = fields[fields.position == "inside_region"]       # 137 полей на равнине
-print(plain.tier.value_counts())                         # catalogue 84 (основные), candidate 53 (малые)
+member = pd.read_csv("data/checks/plain_membership_v350.csv")
+plain_ids = member[(member.gas == "NO2") & (member.class_article == "plain")].id
+plain = fields[fields.id.isin(plain_ids)]                # 151 поле равнины
+print(plain.tier.value_counts())                         # catalogue 88 (основные), candidate 63 (малые)
 
 ser = pd.read_csv("data/series/monthly_NO2_2019-2025.csv")
 f001 = ser[(ser.id == "NO2-F001") & (ser.observed)]      # наблюдённые месяцы поля NO2-F001
 print(f001[["year", "month", "exc", "z", "bg", "bg_mad"]].head())
 ```
 
-Значения столба, фона и разброса в файлах выражены в мкмоль/м². Месяц без наблюдения хранится строкой с `observed = False` и пустыми значениями превышения, а не нулём.
+Поля равнины отбираются по таблице принадлежности (не менее трети площади поля внутри равнины с акваторией Обской губы, [METHODS, раздел 1.1](METHODS.ru.md)); признак `position` каталога описывает положение центроида. Значения столба, фона и разброса в файлах выражены в мкмоль/м². Месяц без наблюдения хранится строкой с `observed = False` и пустыми значениями превышения, а не нулём.
 
 ---
 
@@ -47,12 +49,15 @@ python no2-so2/code/py/supplement/verify_no2_so2.py
 (из корня репозитория; скрипт можно запускать из любого каталога). Проверки:
 
 1. sha256 файлов данных против значений, записанных в реестре чисел статьи, и связь каталога с отчётом нулевого контроля (sha256 в шапке GeoJSON);
-2. числа разделов 3 и 4 статьи, пересчитанные по самим файлам: состав каталога, типы и основания атрибуции, обеспеченность рядов, эпизоды и их ярусы, сопоставление с внешними каталогами;
-3. табл. 1 (пять столбцов, все значения против табл. 1 рукописи) и таблицы S1-S8 против значений рукописи и против `tables_provenance.json`; развёртка каталога в CSV против GeoJSON;
+2. числа статьи по всей области расчёта (методика, валидация, дополнительные таблицы), пересчитанные по самим файлам: состав каталога, типы и основания атрибуции, обеспеченность рядов, эпизоды и их ярусы, сопоставление с внешними каталогами;
+3. файл табл. 1 и S9 (пять столбцов: поля равнины и вся область расчёта): столбцы равнины против отчёта [`data/checks/plain_only_v350.json`](data/checks/plain_only_v350.json) и против пересчёта по GeoJSON и таблице принадлежности, столбцы всей области и таблицы S1-S8 против значений рукописи, все против `tables_provenance.json`; развёртка каталога в CSV против GeoJSON;
 4. sha256 кода против [`code/MANIFEST.json`](code/MANIFEST.json) и против sha256 скриптов, записанных в отчётах проверок;
-5. полные sha256 замороженных входов (каталог, ряды, эпизоды, контур равнины, отчёт сопоставления) и числа разбора рецензии из `data/checks/review_checks_v350.json` и `data/checks/reference_chance_v350.json`.
+5. полные sha256 замороженных входов (каталог, ряды, эпизоды, контур равнины, отчёт сопоставления) и числа разбора рецензии из `data/checks/review_checks_v350.json` и `data/checks/reference_chance_v350.json`;
+6. числа статьи по полям равнины (результаты и табл. 1): эталон только отчёт [`data/checks/plain_only_v350.json`](data/checks/plain_only_v350.json), чисел равнины в коде нет. По файлам каталога, рядов, эпизодов и отчёта появившихся полей пересчитываются и сверяются с отчётом число полей и подъядер, размер и уверенность, ячейки и площадь, крупнейшее поле, типы и основания атрибуции, флаги, годы активности, обеспеченность рядов, активный сезон по годам, появившиеся и исчезнувшие поля, события и записи эпизодов по ярусам, выборка без помех, пожар рядом, медианы нормированной величины. Пары газов и их случайное ожидание проверяются на согласованность с пересчётом и с `co_occurrence_v350.json`, ступени версий L2 по всей области сверяются с `product_break_check.json`. Поля равнины берутся из таблицы принадлежности [`data/checks/plain_membership_v350.csv`](data/checks/plain_membership_v350.csv). Сверяются также правило отнесения поля к равнине (член `scope` отчёта), sha256 входов отчёта с файлами пакета и хэши происхождения с каталогом;
+7. таблица принадлежности и нулевой контроль при отнесении по доле площади. Доли площади без геометрических пакетов не пересчитать, поэтому проверяется согласованность: CSV против JSON по всем строкам и столбцам; каждое поле каталога ровно одной строкой, положение, размер, тип, ячейки, площадь и флаги против каталога; класс поля против правила (не менее трети площади с акваторией, иначе класс каталога); сводка (поля равнины по газам, добавленные и исключённые поля, поля, пересекающие границу, чувствительность к порогу доли) против пересчёта по строкам; правило и состав добавленных полей в отчёте равнины против таблицы; контур акватории против правила (площадь, радиус, окно, затравка). По отчёту [`data/checks/plain_null_control_v350.json`](data/checks/plain_null_control_v350.json): провенанс и пороги против каталога, sha256 растров и числа полей по центроиду против заключительного контроля каталога, числа положительных полей по доле площади против таблицы принадлежности, отношения и интервалы 95% (Гарвуд, пересчёт без SciPy) против чисел полей, сетка порогов по центроиду против развёртки `null_control_*_2019-2025.json`, выбор порога по правилу 5% (`same_threshold_choice`);
+8. рисунки в [`figures/`](figures/) против [`figures/figures_provenance.json`](figures/figures_provenance.json): sha256 PNG и SVG, скриптов и входов, лежащих в пакете (вход, записанный в пакете с CRLF, сравнивается по байтам с LF); подложка карт в пакет не входит, и проверка называет её отдельно.
 
-Ожидаемый итог: `170 из 170 проверок пройдены`, код возврата 0.
+Ожидаемый итог: `333 из 333 проверок пройдены`, код возврата 0.
 
 **Окончания строк.** Часть файлов данных записана конвейером с окончаниями CRLF, и их sha256 приведены в статье для этих байтов. Файл [`.gitattributes`](.gitattributes) запрещает git преобразовывать файлы данных, поэтому при клонировании на любой платформе байты совпадают с опубликованными. Код и документы хранятся с LF. Часть отчётов записывала sha256 скрипта по его копии с CRLF; проверка 4 учитывает оба варианта и называет, какой совпал.
 
@@ -67,7 +72,26 @@ python code/py/supplement/export_catalog_v3.py
 python code/py/supplement/build_tables_v3.py
 ```
 
-Первый скрипт разворачивает GeoJSON каталога в `data/catalog/catalog_*.csv` (свойства без геометрии, списки и словари строкой JSON). Второй строит табл. 1 и таблицы S1-S5, S7 и S8 из файлов `data/catalog/`, `data/episodes/` и `data/checks/` и записывает `tables_provenance.json` с sha256 входов и выходов. Таблица S6 строится только при указании выборки ключом `--s-vs-mad`; выборка в пакет не входит, без ключа опубликованная `tableS6_s_vs_mad.csv` сохраняется. Повторный запуск даёт те же байты, что в пакете; проверка из раздела 2 это подтверждает.
+Первый скрипт разворачивает GeoJSON каталога в `data/catalog/catalog_*.csv` (свойства без геометрии, списки и словари строкой JSON). Второй строит файл табл. 1 и S9 и таблицы S1-S5, S7 и S8 из файлов `data/catalog/`, `data/episodes/` и `data/checks/` и записывает `tables_provenance.json` с sha256 входов и выходов. Таблица S6 строится только при указании выборки ключом `--s-vs-mad`; выборка в пакет не входит, без ключа опубликованная `tableS6_s_vs_mad.csv` сохраняется. Повторный запуск даёт те же байты, что в пакете; проверка из раздела 2 это подтверждает.
+
+**Отнесение полей к равнине и числа по полям равнины.** Скрипт [`code/py/v3/plain_membership_v350.py`](code/py/v3/plain_membership_v350.py) строит таблицу принадлежности полей равнине и контур акватории Обской губы ([METHODS, раздел 1.1](METHODS.ru.md)); скрипт [`code/py/v3/plain_only_v350.py`](code/py/v3/plain_only_v350.py) повторяет счётчики реестра чисел статьи на полях, отнесённых к равнине по этой таблице. Earth Engine не нужен; нужны пакеты numpy, shapely и pyproj из [`code/requirements.txt`](code/requirements.txt) и рабочий каталог из раздела 4.2 с готовыми файлами каталога, рядов, эпизодов и отчётов. Скрипты запускаются без аргументов из корня рабочего каталога, сначала таблица принадлежности:
+
+```
+python src/py/v3/plain_membership_v350.py
+python src/py/v3/plain_only_v350.py
+```
+
+Входы таблицы принадлежности: `docs/v3/catalog_v350/sources_*.geojson` и контур равнины `supplement/data/zapsib_boundary.geojson`; выходы `plain_membership_v350.json`, `.csv`, `.md` и `plain_ob_bay_water_v350.geojson` в `docs/v3/catalog_v350/` (в пакете [`data/checks/`](data/checks/)). Входы чисел по равнине: `docs/v3/catalog_v350/` (`sources_*.geojson`, `monthly_*.csv`, `seasonal_cycle.json`, `product_break_check.json`, `co_occurrence_v350.json`, `appear_disappear_v350.json`, `review_checks_v350.json`, `plain_membership_v350.json`), `docs/v3/episodes_v350/episodes_*.{csv,geojson}`, `docs/v3/l2_processor_versions.json` и контур равнины; выход `plain_only_v350.md` и `.json` пишется в `docs/v3/catalog_v350/` (в пакете [`data/checks/plain_only_v350.md`](data/checks/plain_only_v350.md) и [`data/checks/plain_only_v350.json`](data/checks/plain_only_v350.json)). Перед записью `plain_only_v350.py` повторяет те же счётчики на всех полях каталога и сверяет их с готовыми отчётами `seasonal_cycle.json`, `product_break_check.json`, `co_occurrence_v350.json` и `review_checks_v350.json`; при расхождении он останавливается и ничего не пишет. Повторный запуск по файлам пакета даёт те же отчёты, кроме даты запуска (член `date` в JSON и дата в тексте md).
+
+**Рисунки статьи.** Рисунки в [`figures/`](figures/) строят скрипты [`code/py/v3/fig_v3_2_sources_map.py`](code/py/v3/fig_v3_2_sources_map.py) (рис. 1), [`fig_v3_3_seasonal.py`](code/py/v3/fig_v3_3_seasonal.py) (рис. 2) и [`fig_v3_4_episodes_map.py`](code/py/v3/fig_v3_4_episodes_map.py) (рис. 3) с общим модулем [`fig_v3_common.py`](code/py/v3/fig_v3_common.py); нужны пакеты matplotlib, pandas, geopandas и pyproj из [`code/requirements.txt`](code/requirements.txt) и шрифт DejaVu Sans. Из корня рабочего каталога (раздел 4.2):
+
+```
+python src/py/v3/fig_v3_2_sources_map.py
+python src/py/v3/fig_v3_3_seasonal.py
+python src/py/v3/fig_v3_4_episodes_map.py
+```
+
+Скрипты читают данные пакета по пути `supplement/no2-so2/data/`, таблицу принадлежности, контур акватории, отчёт равнины и `seasonal_cycle.json` из `docs/v3/catalog_v350/`, контур равнины из `supplement/data/`, а карты (рис. 1 и 3) ещё и подложку `data/map_layers/admin1.geojson` и `rivers.geojson` (границы субъектов GAUL 2015 и реки HydroSHEDS), которая в пакет не входит (раздел 4.4). Рисунки пишутся в `article/v3_paper/figures/`, туда же дописывается `figures_provenance.json`: команда, версии Python и matplotlib, sha256 скрипта и входов (в git-репозитории по байтам коммита, иначе по рабочей копии с пометкой `not_from_git_head`), sha256 выходов и сверки чисел на рисунке с контрольными значениями (`checks`). Рис. 2 строится по одному пакету.
 
 ---
 
@@ -92,8 +116,11 @@ python code/py/supplement/build_tables_v3.py
 | `src/py/v3/` | [`code/py/v3/`](code/py/v3/) этой части |
 | `src/py/rca/` | [`../code/py/rca/`](../code/py/rca/) метановой части (модуль `detection_ch4`: матрица весов кольца и множитель 1,4826) |
 | `supplement/data/zapsib_boundary.geojson` | [`../data/zapsib_boundary.geojson`](../data/zapsib_boundary.geojson) |
-| `docs/v3/catalog_v350/` | каталог версии 3.5.0: сюда пишутся и отсюда читаются растры устойчивости, каталог, ряды, отчёты; для шагов, начинающихся с готового каталога, скопируйте сюда `data/catalog/sources_*.geojson` и `data/checks/*.json` |
-| `docs/v3/episodes_v350/` | каталог эпизодов версии 3.5.0 |
+| `docs/v3/catalog_v350/` | каталог версии 3.5.0: сюда пишутся и отсюда читаются растры устойчивости, каталог, ряды, отчёты; для шагов, начинающихся с готового каталога, скопируйте сюда `data/catalog/sources_*.geojson`, `data/series/monthly_*.csv`, `data/checks/*.json` и `data/checks/plain_ob_bay_water_v350.geojson` |
+| `docs/v3/episodes_v350/` | каталог эпизодов версии 3.5.0; для шагов с готовыми эпизодами скопируйте сюда `data/episodes/*` |
+| `supplement/no2-so2/data/` | [`data/`](data/) этой части; читают скрипты рисунков |
+| `data/map_layers/` | подложка карт рисунков 1 и 3 (`admin1.geojson`, `rivers.geojson`); в пакет не входит |
+| `docs/v3/l2_processor_versions.json` | [`data/checks/l2_processor_versions.json`](data/checks/l2_processor_versions.json): версии процессора L2 по месяцам; читают `mark_product_versions.py`, `product_break_check.py` и `plain_only_v350.py` |
 
 Команды ниже запускаются из корня рабочего каталога.
 
@@ -117,6 +144,7 @@ python code/py/supplement/build_tables_v3.py
 | пакет чувствительности | `python src/py/v3/sensitivity_v350.py --gases NO2,SO2` | табл. S3, S4 |
 | точечные замеры разбора рецензии | `python src/py/v3/review_checks_v350.py` | `review_checks_v350.json`; нужны растры устойчивости `pers_*` (раздел выше) и отчёты `null_control_*_check.json` |
 | случайный уровень совпадений с внешними каталогами | `python src/py/v3/reference_chance_v350.py` | `reference_chance_v350.json`; при нулевом сдвиге счёт обязан совпасть с `reference_comparison.json` |
+| нулевой контроль при отнесении по доле площади | `python src/py/v3/plain_null_control_v350.py --lower-grid` | `plain_null_control_v350.json` и `.md`; нужны также `null_control_*_check.json` и таблица принадлежности `plain_membership_v350.json` |
 | сопоставление с внешними каталогами | `python src/py/v3/compare_reference_catalogs.py --period 2019-2025 --radii 25,50` | табл. S1; файлы внешних каталогов скачиваются в `data/refs/`: для Beirle et al. приложение к статье, для Fioletov et al. файл `Catalogue_SO2_2025.xls` с сайта so2.gsfc.nasa.gov; регистрация не нужна |
 
 **Месячные слои.** Коллекции `monthly_{NO2,SO2}_v350` открыты. Из них рассчитываются растры устойчивости (`catalog_build.py --steps pers`, с ключом `--negate` отрицательный растр) и помесячные ряды записей (`--steps monthly`), а также синтетический эксперимент:
@@ -125,6 +153,8 @@ python code/py/supplement/build_tables_v3.py
 python src/py/v3/synthetic_injection.py --gas NO2 --years 2021-2022 --amplitudes 0,3,6,12,24
 python src/py/v3/synthetic_injection.py --gas SO2 --years 2021-2022 --amplitudes 0,80,160,320,640,1280
 ```
+
+**Версии процессора L2.** Таблицу версий процессора L2 по месяцам строит `python src/py/v3/l2_processor_versions.py` по метаданным гранул открытых коллекций `COPERNICUS/S5P/OFFL/L3_NO2` и `L3_SO2` (только чтение, ассеты не создаются). Готовая таблица лежит в [`data/checks/l2_processor_versions.json`](data/checks/l2_processor_versions.json); по ней `mark_product_versions.py` размечает столбец `l2_processor` рядов и член `product_break` каталога SO₂.
 
 ### 4.4. Что требует закрытых входов
 
@@ -135,11 +165,11 @@ python src/py/v3/synthetic_injection.py --gas SO2 --years 2021-2022 --amplitudes
 | маска чистых ячеек `industrial/clean_mask_v35` и реестр метановой линии `industrial/source_points` | расчёт месячных слоёв (`export_monthly.py`), полоса `clean` растров устойчивости | месячные слои и растры устойчивости открыты в Earth Engine |
 | реестр объектов атрибуции (`docs/v3/registry/`) | `attribute.py` | свойства `objects`, `source_type`, `attribution_basis` каталога |
 | перечень районов регионального смещения SO₂ | `flag_artefacts.py` | флаг `regional_bias` |
-| таблица версий процессора L2 по метаданным гранул | `mark_product_versions.py` | столбец `l2_processor` рядов, член `product_break` каталога SO₂ |
 | уровни месячной медианы для эпизодов (`episodes_v350/vm_*`) и кэш обогащения | `episodes_export.py`, `episodes_build.py` | файлы эпизодов |
 | выборка для табл. S6 | `s_vs_mad_sample.py` | `tableS6_s_vs_mad.csv` |
+| подложка карт `data/map_layers/admin1.geojson` и `rivers.geojson` (границы субъектов GAUL 2015 и реки HydroSHEDS) | `fig_v3_2_sources_map.py`, `fig_v3_4_episodes_map.py` | рисунки 1 и 3 в `figures/` |
 
-Сводные числа статьи собирал скрипт `article_numbers_v350.py` по каталогу, эпизодам и промежуточным отчётам; часть этих отчётов (сравнение версий каталога, сезонный ход, проверка смены версий продукта) в пакет не входит. Числа, на которые опирается текст, пересчитывает по файлам пакета проверка из раздела 2.
+Сводные числа статьи собирал скрипт `article_numbers_v350.py` по каталогу, эпизодам и промежуточным отчётам; из них в пакет не входит сравнение версий каталога, а отчёты сезонного хода, смены версий продукта, пар газов и появившихся полей лежат в `data/checks/`, потому что на них стоят числа по равнине. Числа, на которые опирается текст, пересчитывает по файлам пакета проверка из раздела 2.
 
 ### 4.5. Полная цепочка
 
