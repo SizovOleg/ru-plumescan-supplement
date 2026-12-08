@@ -1,8 +1,8 @@
 """Рис. 3 третьей статьи (в статье рис. 2): сезонный ход нормированного превышения NO₂ и SO₂ по типам
 источников у полей внутри Западно-Сибирской равнины и абсолютное превышение SO₂ у Норильска (внешний
-эталон) с выделением периода после перехода на алгоритм COBRA (подпись FIG_CAPTIONS[3] в
-`article/v3_paper/review/build_v3_docx.py`; первое упоминание в разделе «Обеспеченность, сезонная и
-межгодовая динамика» редакции «только по равнине» 2026-12-04, панель в упомянута в валидации).
+эталон) с выделением периода после перехода на алгоритм COBRA (подпись и первое упоминание: итоговая
+редакция `article/v3_paper/review/manuscript_v3_final_2026-12-07.md`, абзац «Обеспеченность,
+сезонная и межгодовая динамика»; панель в упомянута в валидации).
 
 Панели:
   а) NO₂, поля равнины (правило статьи: не менее трети площади поля внутри равнины с акваторией Обской
@@ -226,8 +226,8 @@ def main() -> int:
     month_axis(ax_a)
     ax_a.set_ylabel("медиана z по полям типа")
     ax_a.set_ylim(0, None)
-    ax_a.text(0.0, 1.03, f"а) {C.GAS_RU['NO2']}, поля равнины: превышение z", transform=ax_a.transAxes,
-              fontsize=8, fontweight="bold", ha="left", va="bottom")
+    ax_a.text(0.0, 1.03, "а)", transform=ax_a.transAxes,
+              fontsize=9.5, fontweight="bold", ha="left", va="bottom")
 
     for m0, m1 in ((0.5, 2.5), (10.5, 12.5)):
         ax_b.axvspan(m0, m1, color="#ececec", lw=0, zorder=0.5)
@@ -235,10 +235,8 @@ def main() -> int:
     month_axis(ax_b)
     ax_b.set_ylim(0, 1.2)
     ax_b.set_ylabel("медиана z по полям типа")
-    ax_b.text(0.0, 1.03, f"б) {C.GAS_RU['SO2']}, поля равнины: превышение z", transform=ax_b.transAxes,
-              fontsize=8, fontweight="bold", ha="left", va="bottom")
-    ax_b.text(0.5, 0.03, "z за 2019-2025 гг., сезон 2025 г. (COBRA) входит в медианы",
-              transform=ax_b.transAxes, fontsize=6.2, color=C.C_TEXT2, ha="center", va="bottom")
+    ax_b.text(0.0, 1.03, "б)", transform=ax_b.transAxes,
+              fontsize=9.5, fontweight="bold", ha="left", va="bottom")
 
     # в) Норильск
     xs = [6, 7, 8]
@@ -267,38 +265,35 @@ def main() -> int:
     ax_c.grid(axis="y", color=C.C_GRID, lw=0.5, zorder=0)
     ax_c.yaxis.set_major_formatter(C.comma_formatter())
     ax_c.set_ylabel("превышение x − M, мкмоль/м²")
-    ax_c.text(0.0, 1.03, f"в) {C.GAS_RU['SO2']}, Норильск (внешний эталон)", transform=ax_c.transAxes,
-              fontsize=8, fontweight="bold", ha="left", va="bottom")
+    ax_c.text(0.0, 1.03, "в)", transform=ax_c.transAxes,
+              fontsize=9.5, fontweight="bold", ha="left", va="bottom")
 
-    # легенда: типы с числом полей (NO₂; SO₂), затем знаки панели в
+    # легенда: только основные пояснения условных знаков (без чисел полей)
     h_types = []
     for ty in types_legend:
         label, color, marker, ls = TYPES[ty]
-        a, b = n_no2.get(ty, 0), n_so2.get(ty, 0)
-        shown_b = ty in types_so2
-        lab = f"{label} ({a}; {b})" if shown_b else f"{label} ({a}; {b}, на б не показан)"
         if color is None:
-            h_types.append(Line2D([], [], ls="none", label=lab))
+            h_types.append(Line2D([], [], ls="none", label=label))
             continue
         h_types.append(Line2D([], [], color=color, ls=ls, lw=1.1, marker=marker,
-                              ms=3.4 if ty != "unattributed" else 2.6, mfc=color, mec=color, label=lab))
+                              ms=3.4 if ty != "unattributed" else 2.6, mfc=color, mec=color, label=label))
     h_types.append(Line2D([], [], color="#666666", lw=0, marker="o", ms=3.4, mfc="white", mec="#666666",
-                          label="месяц представлен менее чем 3 полями"))
-    h_types.append(Patch(facecolor="#ececec", edgecolor="none", label="SO₂ не наблюдается (ноябрь-февраль)"))
-    leg1 = ax_l.legend(handles=h_types, loc="upper left", bbox_to_anchor=(0.0, 1.08), fontsize=6.5,
-                       frameon=False, handlelength=2.4, labelspacing=0.32, borderaxespad=0.0,
-                       title="типы источников на а и б (число полей равнины NO₂; SO₂)", title_fontsize=6.6,
+                          label="менее 3 полей в месяце"))
+    h_types.append(Patch(facecolor="#ececec", edgecolor="none", label="нет наблюдений SO₂"))
+    leg1 = ax_l.legend(handles=h_types, loc="upper left", bbox_to_anchor=(0.0, 1.05), fontsize=6.8,
+                       frameon=False, handlelength=2.4, labelspacing=0.35, borderaxespad=0.0,
+                       title="Типы источников (а, б)", title_fontsize=7.0,
                        alignment="left")
     ax_l.add_artist(leg1)
     h_c = [
-        Line2D([], [], color=C_YEARS, lw=0.6, marker="o", ms=2.0, label="отдельные годы 2019-2024"),
+        Line2D([], [], color=C_YEARS, lw=0.6, marker="o", ms=2.0, label="отдельные годы (2019-2024)"),
         Line2D([], [], color=C.C_TEXT, lw=1.5, marker="o", ms=4.0, label="медиана 2019-2024 гг."),
         Line2D([], [], color=C_SEAM, lw=1.5, marker="s", ms=4.0, ls=(0, (4, 1.5)),
-               label="2025 г., после перехода на алгоритм COBRA"),
+               label="2025 г. (алгоритм COBRA)"),
     ]
-    ax_l.legend(handles=h_c, loc="lower left", bbox_to_anchor=(0.0, -0.05), fontsize=6.5, frameon=False,
-                handlelength=2.4, labelspacing=0.32, borderaxespad=0.0,
-                title="панель в (Норильск вне равнины, к валидации)", title_fontsize=6.6, alignment="left")
+    ax_l.legend(handles=h_c, loc="lower left", bbox_to_anchor=(0.0, 0.0), fontsize=6.8, frameon=False,
+                handlelength=2.4, labelspacing=0.35, borderaxespad=0.0,
+                title="Норильск (в)", title_fontsize=7.0, alignment="left")
 
     outs = C.save(fig, STEM)
     plt.close(fig)

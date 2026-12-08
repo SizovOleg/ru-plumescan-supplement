@@ -24,7 +24,7 @@ This repository holds the data, source code and methodology description accompan
 
 ## Part 2: persistent NO₂ and SO₂ sources
 
-The [`no2-so2/`](no2-so2/README.en.md) directory holds the material for the NO₂ and SO₂ paper: a catalogue of persistent nitrogen dioxide and sulfur dioxide sources over the West Siberian Plain from TROPOMI data for 2019-2025 (algorithm version 3.5.0; 243 NO₂ clusters and 297 SO₂ clusters), monthly series, large-emission episodes, the paper's tables, the code and a package verification script. Methodology: [`no2-so2/METHODS.en.md`](no2-so2/METHODS.en.md). The part 2 layers are available in the same interactive map (gas selector in the panel). The rest of this page describes the methane part.
+The [`no2-so2/`](no2-so2/README.en.md) directory holds the material for the NO₂ and SO₂ paper: a catalogue of persistent nitrogen dioxide and sulfur dioxide sources over the West Siberian Plain from TROPOMI data for 2019-2025 (algorithm version 3.5.0; 243 NO₂ clusters and 297 SO₂ clusters), monthly series, large-emission episodes, Table 1 and the figures of the paper, the supplementary tables, the code and a package verification script. Methodology: [`no2-so2/METHODS.en.md`](no2-so2/METHODS.en.md). The part 2 layers are available in the same interactive map (gas selector in the panel). The rest of this page describes the methane part.
 
 ---
 

@@ -5,12 +5,12 @@
 1. sha256 файлов данных против значений, записанных в реестре чисел статьи (каталог,
    помесячные ряды, эпизоды, проверочные отчёты), и связь каталога с отчётом нулевого
    контроля через sha256 в шапке GeoJSON;
-2. числа рукописи по всей области расчёта (методика, валидация, дополнительные таблицы),
+2. числа реестра чисел статьи по всей области расчёта (методика, валидация, дополнительные таблицы),
    пересчитанные по самим данным: состав каталога, типы и
    основания атрибуции, обеспеченность рядов, эпизоды, сопоставление с внешними каталогами,
    синтетический сигнал, чувствительность;
 3. таблицы `data/tables/*.csv`: столбцы равнины табл. 1 против отчёта `checks/plain_only_v350.json`,
-   дополнительные таблицы S9 (вся область расчёта, тот же файл) и S1-S8 против значений рукописи, все
+   дополнительные таблицы S9 (вся область расчёта, тот же файл) и S1-S8 против значений реестра чисел статьи, все
    против `tables_provenance.json`; развёртку каталога в CSV против GeoJSON;
 4. sha256 кода против `code/MANIFEST.json` и против sha256 скриптов, записанных в отчётах
    (часть отчётов писалась на Windows по копии с CRLF, это учтено явно);
@@ -155,9 +155,9 @@ def check_catalog() -> None:
     }
     for gas, e in expected.items():
         props, fields = fields_of(gas)
-        check(f"{gas} записей (поля + подъядра)", len(props), e["records"])
+        check(f"{gas} записей (поля + сектора)", len(props), e["records"])
         check(f"{gas} полей", len(fields), e["fields"])
-        check(f"{gas} подъядер", sum(p["level"] == "subcore" for p in props), e["subcores"])
+        check(f"{gas} секторов", sum(p["level"] == "subcore" for p in props), e["subcores"])
         check(f"{gas} id уникальны", len({p["id"] for p in props}), e["records"])
         # признак `position` каталога (центроид поля); числа равнины для статьи сверяет раздел 6
         check(f"{gas} признак position (центроид): равнина / буфер / эталон",
@@ -245,7 +245,7 @@ def check_reference() -> None:
                sum(x["inside_polygon"] == "true" for x in r), sum(x["match_25km"] == "true" for x in r),
                sum(x["match_50km"] == "true" for x in r), sum(x["match_25km_with_subcores"] == "true" for x in r),
                rc["gases"][gas]["ours_unmatched_total"])
-        check(f"S1 {cat}: в области / найдено / группа 1-3 ячеек / в полигоне / 25 км / 50 км / 25 км с подъядрами / "
+        check(f"S1 {cat}: в области / найдено / группа 1-3 ячеек / в полигоне / 25 км / 50 км / 25 км с секторами / "
               f"полей без аналога", got, exp)
         q4 = [x for x in r if x["emission_quartile"].startswith("Q4")]
         check(f"S1 {cat}: верхний квартиль найден", (sum(x["status"] == "found" for x in q4), len(q4)),
@@ -343,7 +343,7 @@ def check_tables() -> None:
     t2 = [(r["gas"], r["z"], r["events"], r["events_in_quota"], r["negative_events_in_quota"], r["ratio_pct"],
            r["ci95_lo_pct"], r["ci95_hi_pct"], r["tier"])
           for r in read_csv(DATA / "tables" / "tableS7_episode_threshold.csv")]
-    check("S7 (перебор Z эпизодов) как в рукописи", t2, [
+    check("S7 (перебор Z эпизодов) как в реестре чисел", t2, [
         ("NO2", "18", "109", "47", "2", "4.3", "0.5", "15.4", ""),
         ("NO2", "17", "122", "52", "2", "3.8", "0.5", "13.9", "reliable+candidate"),
         ("NO2", "16", "135", "58", "4", "6.9", "1.9", "17.7", ""),
@@ -358,7 +358,7 @@ def check_tables() -> None:
     t3 = [(r["gas"], r["z_min"], r["inside_positive"], r["inside_negative"], r["inside_ratio_pct"],
            r["inside_ci95_lo_pct"], r["inside_ci95_hi_pct"], r["buffer_positive"], r["buffer_negative"])
           for r in read_csv(DATA / "tables" / "tableS8_null_control.csv")]
-    check("S8 (нулевой контроль) как в рукописи", t3, [
+    check("S8 (нулевой контроль) как в реестре чисел", t3, [
         ("NO2", "2.2", "300", "58", "19.3", "14.7", "25.0", "212", "160"),
         ("NO2", "2.4", "223", "26", "11.7", "7.6", "17.1", "161", "98"),
         ("NO2", "2.6", "171", "11", "6.4", "3.2", "11.5", "122", "54"),
@@ -605,14 +605,14 @@ def check_plain() -> None:
             check(f"равнина {gas}: {label} (пересчёт = отчёт)", recount, report)
 
         rc_("полей равнины, из всех", (len(ins), len(fields)), (g["fields"], g["fields_all"]))
-        rc_("подъядер у полей равнины", sum(p["level"] == "subcore" and p.get("parent") in ids for p in props),
+        rc_("секторов у полей равнины", sum(p["level"] == "subcore" and p.get("parent") in ids for p in props),
             g["subcores"])
         rc_("ярусы размера", dict(Counter(p["tier"] for p in ins)), g["tier"])
         rc_("уверенность", dict(Counter(p["confidence"] for p in ins)), g["confidence"])
         rc_("ячеек в полях", sum(p["cells"] for p in ins), g["cells"])
         rc_("площадь полей, тыс. км2", f"{sum(p['area_km2'] for p in ins) / 1000:.1f}", f"{g['area_km2'] / 1000:.1f}")
         top = max(ins, key=lambda p: p["cells"])
-        rc_("крупнейшее поле (id, ячеек, подъядер)", (top["id"], top["cells"], sum(p.get("parent") == top["id"]
+        rc_("крупнейшее поле (id, ячеек, секторов)", (top["id"], top["cells"], sum(p.get("parent") == top["id"]
                                                                                     for p in props)),
             (g["largest"][0]["id"], g["largest"][0]["cells"], g["largest"][0]["n_subcores"]))
         rc_("типы источников", dict(Counter(p["source_type"] for p in ins)), g["type"])
@@ -947,7 +947,7 @@ def check_plain_null_control() -> None:
 
 # --- 8. рисунки статьи --------------------------------------------------------------------------
 
-FIGURES = ("fig2_sources_map", "fig3_seasonal_cycle", "fig4_episodes_map")
+FIGURES = ("fig2_sources_map", "fig3_seasonal_cycle", "fig4_episodes_map", "fig5_reference_match")
 
 
 def figure_input_path(path: str) -> Path | None:

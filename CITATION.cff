@@ -51,8 +51,9 @@ abstract: >-
   and 297 SO2 clusters), built from monthly normalized column enhancements over
   a local annulus background and a persistence criterion of at least two years
   out of seven, with monthly series, large-emission episodes in tiers, the
-  paper's tables, the code and a verification script. The catalogue contains
-  column enhancements, not emission estimates.
+  paper's table and figures, the supplementary tables, the code and a
+  verification script. The catalogue contains column enhancements, not
+  emission estimates.
 references:
   - type: article
     authors:

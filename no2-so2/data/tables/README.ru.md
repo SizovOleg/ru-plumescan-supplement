@@ -2,21 +2,21 @@
 
 [English version](README.en.md) · [Словарь данных](../DATA_DICTIONARY.ru.md) · [Методика](../../METHODS.ru.md)
 
-Табл. 1 статьи и дополнительные таблицы S1-S9 в машиночитаемом виде (бывшие табл. 2 и 3 статьи вынесены в дополнительные материалы как S7 и S8; результаты статьи даны только по полям равнины, состав каталога по всей области расчёта вынесен в табл. S9) (CSV, UTF-8, разделитель запятая, десятичная точка). Все таблицы, кроме S6, строит скрипт [`code/py/supplement/build_tables_v3.py`](../../code/py/supplement/build_tables_v3.py) из файлов `data/catalog/`, `data/episodes/` и `data/checks/`; поля равнины в табл. 1 отбираются по таблице принадлежности `data/checks/plain_membership_v350.csv`, а столбцы `inside_*` табл. S3, S5 и S8 считают поля по признаку каталога `position` (центроид внутри равнины), по которому подбирались пороги; sha256 входов и выходов записаны в [`tables_provenance.json`](tables_provenance.json). Повторный запуск скрипта даёт те же байты. Доли в процентах (`*_pct`) округлены до 0,1; интервалы 95% (`ci95_lo_pct`, `ci95_hi_pct`) пуассоновские: для отношения отрицательных полей к положительным интервал Гарвуда по числу отрицательных полей, для эпизодов точный интервал.
+Табл. 1 статьи и дополнительные таблицы S1-S9 в машиночитаемом виде (CSV, UTF-8, разделитель запятая, десятичная точка). Результаты статьи даны по полям равнины (табл. 1), состав каталога по всей области расчёта дан в табл. S9. Из дополнительных таблиц текст статьи ссылается на табл. S1; таблицы S2-S9 приводят полные данные к числам статьи (разделы «Результаты исследования» и «Валидация каталога»). Все таблицы, кроме S6, строит скрипт [`code/py/supplement/build_tables_v3.py`](../../code/py/supplement/build_tables_v3.py) из файлов `data/catalog/`, `data/episodes/` и `data/checks/`; поля равнины в табл. 1 отбираются по таблице принадлежности `data/checks/plain_membership_v350.csv`, а столбцы `inside_*` табл. S3, S5 и S8 считают поля по признаку каталога `position` (центроид внутри равнины), по которому подбирались пороги; sha256 входов и выходов записаны в [`tables_provenance.json`](tables_provenance.json). Повторный запуск скрипта даёт те же байты. Доли в процентах (`*_pct`) округлены до 0,1; интервалы 95% (`ci95_lo_pct`, `ci95_hi_pct`) пуассоновские: для отношения отрицательных полей к положительным интервал Гарвуда по числу отрицательных полей, для эпизодов точный интервал.
 
-## Где таблицы используются в статье
+## Таблицы и разделы статьи
 
-| Файл | Место в статье | Источник данных |
+| Файл | Связь со статьёй | Источник данных |
 |---|---|---|
-| [`table1_catalog_composition.csv`](table1_catalog_composition.csv) | табл. 1 статьи (раздел «Результаты», состав полей равнины: столбцы `*_inside_region`) и дополнительная табл. S9 (состав по всей области расчёта: столбцы `*_computation_domain`; раздел «Территория, данные и методика») | `catalog/sources_*.geojson`, записи `level = field`; `checks/plain_membership_v350.csv` |
-| [`tableS1_external_catalogues.csv`](tableS1_external_catalogues.csv) | раздел «Валидация», внешние каталоги: пособытийный результат, в том числе восемь ненайденных источников SO₂ с группой из 1-3 ячеек; случайный уровень совпадений в `checks/reference_chance_v350.json` | `checks/reference_comparison.json` |
-| [`tableS2_synthetic_signal.csv`](tableS2_synthetic_signal.csv) | раздел «Валидация», синтетический сигнал: полная таблица по амплитудам и площадкам | `checks/synthetic_v2_*_2021-2022.json` |
-| [`tableS3_sensitivity_threshold.csv`](tableS3_sensitivity_threshold.csv) | раздел «Валидация», чувствительность: сдвиг порога выделения и минимум ячеек | `checks/sensitivity_v350.json` |
-| [`tableS4_confidence_level_buffer.csv`](tableS4_confidence_level_buffer.csv) | раздел «Валидация», чувствительность: уровень уверенности t в буфере | `checks/sensitivity_v350.json` |
-| [`tableS5_so2_seam_shortening.csv`](tableS5_so2_seam_shortening.csv) | раздел «Валидация», каталоги SO₂ за 2019-2024 и 2020-2025 гг. | `checks/shortening_control_so2.json`, `checks/sensitivity_v350.json` |
-| [`tableS6_s_vs_mad.csv`](tableS6_s_vs_mad.csv) | раздел «Валидация», замена S на классическое медианное абсолютное отклонение | выборка четырёх месяцев на газ (в пакет не входит) |
-| [`tableS7_episode_threshold.csv`](tableS7_episode_threshold.csv) | дополнительные материалы, перебор Z эпизодов (раздел «Валидация»: «развёртка подбора Z приведена в дополнительных материалах, табл. S7»; до редакции 2026-12-03 табл. 2) | член `config.z_sweep` и `config.acceptance` файлов `episodes/episodes_*.geojson` |
-| [`tableS8_null_control.csv`](tableS8_null_control.csv) | дополнительные материалы, нулевой контроль (раздел «Валидация»: «полная развёртка по порогам дана в дополнительных материалах, табл. S8»; до редакции 2026-12-03 табл. 3) | `checks/null_control_*_2019-2025.json` |
+| [`table1_catalog_composition.csv`](table1_catalog_composition.csv) | табл. 1 статьи (раздел «Результаты исследования», состав полей равнины: столбцы `*_inside_region`) и дополнительная табл. S9 (состав по всей области расчёта: столбцы `*_computation_domain`) | `catalog/sources_*.geojson`, записи `level = field`; `checks/plain_membership_v350.csv` |
+| [`tableS1_external_catalogues.csv`](tableS1_external_catalogues.csv) | табл. S1, на неё ссылается раздел «Валидация каталога» (внешние каталоги, рис. 4): результат по источникам, в том числе восемь ненайденных источников SO₂ с группой из 1-3 ячеек; случайный уровень совпадений в `checks/reference_chance_v350.json` | `checks/reference_comparison.json` |
+| [`tableS2_synthetic_signal.csv`](tableS2_synthetic_signal.csv) | к разделу «Валидация каталога», синтетический сигнал: полная таблица по амплитудам и площадкам | `checks/synthetic_v2_*_2021-2022.json` |
+| [`tableS3_sensitivity_threshold.csv`](tableS3_sensitivity_threshold.csv) | к разделу «Валидация каталога», чувствительность: сдвиг порога выделения и минимум ячеек | `checks/sensitivity_v350.json` |
+| [`tableS4_confidence_level_buffer.csv`](tableS4_confidence_level_buffer.csv) | к разделу «Валидация каталога», чувствительность: уровень уверенности t в буфере | `checks/sensitivity_v350.json` |
+| [`tableS5_so2_seam_shortening.csv`](tableS5_so2_seam_shortening.csv) | к разделу «Валидация каталога», каталоги SO₂ за 2019-2024 и 2020-2025 гг. | `checks/shortening_control_so2.json`, `checks/sensitivity_v350.json` |
+| [`tableS6_s_vs_mad.csv`](tableS6_s_vs_mad.csv) | к разделу «Валидация каталога», замена S на классическое медианное абсолютное отклонение | выборка четырёх месяцев на газ (в пакет не входит) |
+| [`tableS7_episode_threshold.csv`](tableS7_episode_threshold.csv) | к разделу «Валидация каталога», перебор Z эпизодов | член `config.z_sweep` и `config.acceptance` файлов `episodes/episodes_*.geojson` |
+| [`tableS8_null_control.csv`](tableS8_null_control.csv) | к разделу «Валидация каталога», полный перебор нулевого контроля по порогам | `checks/null_control_*_2019-2025.json` |
 
 Сверка входа внешних каталогов (Beirle et al.: 1139 строк файла при 1139 заявленных; Fioletov et al.: 780 при 759, +2,8%) записана в `checks/reference_comparison.json`, блок `gases.{NO2,SO2}.reference.verification`, вместе с адресом и sha256 скачанного файла.
 
@@ -24,7 +24,7 @@
 
 ## Таблицы 1 и S9. Состав каталога
 
-Первый столбец `Показатель` содержит код строки; затем по два столбца на газ: `NO2_inside_region` и `SO2_inside_region` (поля равнины) и `NO2_computation_domain` и `SO2_computation_domain` (вся область расчёта: равнина, буфер и внешний эталон). Считаются только поля (без подъядер). Столбцы `*_inside_region` дают табл. 1 статьи (в статье строки типов без полей равнины опущены): в них поля, у которых не менее трети площади лежит внутри равнины с акваторией Обской губы (`class_article = plain` в `checks/plain_membership_v350.csv`; [METHODS, раздел 1.1](../../METHODS.ru.md)). Имя столбцов совпадает с кодом признака `position`, но отбор идёт по таблице принадлежности. Столбцы `*_computation_domain` дают дополнительную табл. S9, их строки `fields_buffer` и `fields_external_reference` считаются по признаку `position` (центроид). Проверочный скрипт сверяет все ячейки.
+Первый столбец `Показатель` содержит код строки; затем по два столбца на газ: `NO2_inside_region` и `SO2_inside_region` (поля равнины) и `NO2_computation_domain` и `SO2_computation_domain` (вся область расчёта: равнина, буфер и внешний эталон). Считаются только поля (без секторов). Столбцы `*_inside_region` дают табл. 1 статьи (в статье строки типов без полей равнины опущены): в них поля, у которых не менее трети площади лежит внутри равнины с акваторией Обской губы с Тазовской губой (`class_article = plain` в `checks/plain_membership_v350.csv`; [METHODS, раздел 1.1](../../METHODS.ru.md)). Имя столбцов совпадает с кодом признака `position`, но отбор идёт по таблице принадлежности. Столбцы `*_computation_domain` дают дополнительную табл. S9, их строки `fields_buffer` и `fields_external_reference` считаются по признаку `position` (центроид). Проверочный скрипт сверяет все ячейки.
 
 | `Показатель` | Смысл |
 |---|---|
@@ -37,7 +37,7 @@
 
 ## Таблица S1. Сопоставление с внешними каталогами
 
-Строка на источник внешнего каталога в области расчёта: 38 источников Beirle et al. (2023, NOx) и 24 источника Fioletov et al. (2023, SO₂). Критерий: [METHODS, раздел 9](../../METHODS.ru.md).
+Строка на источник внешнего каталога в области расчёта: 38 источников Beirle et al. (2023, NOx) и 24 источника Fioletov et al. (2023, 2026; SO₂). Критерий: [METHODS, раздел 9](../../METHODS.ru.md).
 
 | Столбец | Смысл |
 |---|---|
@@ -48,11 +48,11 @@
 | `emission_kg_s` | эмиссия NOx по Beirle et al., кг/с; у SO₂ пусто |
 | `emission_quartile` | класс эмиссии (квартиль по источникам области) с границами, кт/год |
 | `position` | положение источника: `inside_region`, `buffer`, `external_reference` |
-| `status` | `found` (найден) или `near_threshold` (не найден, в 15 км группа из 1-3 ячеек ниже минимального размера поля; до редакции «у порога») |
+| `status` | `found` (найден) или `near_threshold` (не найден, в 15 км группа из 1-3 ячеек ниже минимального размера поля) |
 | `inside_polygon`, `inside_field_id` | точка источника внутри полигона поля и `id` этого поля |
 | `nearest_field_id`, `nearest_by`, `dist_centroid_or_peak_km` | ближайшее поле, по чему считалось расстояние (`centroid` или `peak`), расстояние, км |
 | `match_25km`, `match_50km` | найден при радиусе 25 км (основной) и 50 км (контрольный) |
-| `match_25km_with_subcores`, `inside_subcore_id`, `nearest_subcore_id`, `nearest_subcore_dist_km` | то же с учётом подъядер |
+| `match_25km_with_subcores`, `inside_subcore_id`, `nearest_subcore_id`, `nearest_subcore_dist_km` | то же с учётом секторов |
 | `window15km_wmax_max` | у источников со статусом `near_threshold`: наибольший wmax в 15 км от источника |
 | `window15km_largest_component_cells` | наибольшая связная группа ячеек с wmax не ниже z_min в этом окне |
 | `window15km_cells_above_zmin` | число таких ячеек в окне |
@@ -136,7 +136,7 @@
 
 Выборка, по которой построена таблица, в пакет не входит; скрипт расчёта: [`code/py/v3/s_vs_mad_sample.py`](../../code/py/v3/s_vs_mad_sample.py), сборка таблицы: `build_tables_v3.py --s-vs-mad <файл выборки>`.
 
-## Таблица S7. Подбор порога Z для эпизодов (до редакции статьи 2026-12-03 табл. 2)
+## Таблица S7. Подбор порога Z для эпизодов
 
 Строка на газ и значение Z.
 
@@ -151,9 +151,9 @@
 | `records`, `records_in_quota` | записей (пар «поле, пролёт») всего и в выборке без помех |
 | `tier` | ярус эпизодов, заданный этим Z: `reliable+candidate` (ярусы совпадают), `reliable`, `candidate`; пусто для остальных Z |
 
-## Таблица S8. Нулевой контроль (до редакции статьи 2026-12-03 табл. 3)
+## Таблица S8. Нулевой контроль
 
-Строка на газ и порог z_min. Единица счёта: поля от четырёх ячеек до водораздела, включая малые поля, без подъядер.
+Строка на газ и порог z_min. Единица счёта: поля от четырёх ячеек до водораздела, включая малые поля, без секторов.
 
 | Столбец | Смысл |
 |---|---|

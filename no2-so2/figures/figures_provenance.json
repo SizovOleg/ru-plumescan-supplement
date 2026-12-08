@@ -1,7 +1,7 @@
 {
   "catalog_version": "3.5.0",
-  "article": "article/v3_paper/review/manuscript_v3_plain_2026-12-04.md",
-  "captions": "article/v3_paper/review/build_v3_docx.py, FIG_CAPTIONS",
+  "article": "article/v3_paper/review/manuscript_v3_final_2026-12-07.md",
+  "captions": "подписи рисунков в тексте редакции (поле article); номер рисунка в статье: paper_figure",
   "figures": {
     "fig1_pipeline": {
       "figure": 1,
@@ -107,12 +107,13 @@
     },
     "fig2_sources_map": {
       "figure": 2,
+      "paper_figure": 1,
       "script": "src/py/v3/fig_v3_2_sources_map.py",
-      "script_sha256": "bb8836d78adf639b27358f09569095b1e0b9d87a776cf2d709b1a08cbbc9c012",
-      "common_module_sha256": "f51037812bca5179a8ad873873b478bd88cbc73c07b97f661fde10127c97e745",
+      "script_sha256": "9202d0f294154026ea3ee685450770a2ad87f2070f631350f7e9601b8d8b8788",
+      "common_module_sha256": "17dba9378cb93204a2904fe731f88f18047455bafd0a4d21a6d0d70e5a5a820c",
       "command": "python src/py/v3/fig_v3_2_sources_map.py",
-      "run_date": "2026-12-05",
-      "git_head_at_run": "9808e04",
+      "run_date": "2026-12-08",
+      "git_head_at_run": "4baa771",
       "python": "3.12.10",
       "matplotlib": "3.10.8",
       "catalog_version": "3.5.0",
@@ -157,11 +158,11 @@
       "outputs": [
         {
           "path": "article/v3_paper/figures/fig2_sources_map_300dpi.png",
-          "sha256": "6be6f1a0a0dfac84c9a2370240ba71f4f684609c35060d863c2217a27b0b8be3"
+          "sha256": "c866d40824cad65b3fbbfa612533f353addbeb1da354c510b5e8b0722dbf0702"
         },
         {
           "path": "article/v3_paper/figures/fig2_sources_map_300dpi.svg",
-          "sha256": "d83a361aa81dec747fd63ef272988f8dfc3f3f0cf20a13fd0ce6a16f53d5d36d"
+          "sha256": "acd03fa517e6252f77c006dda81ec6c086de3abc2479ee097133fe617a3a9a8b"
         }
       ],
       "checks": [
@@ -337,9 +338,6 @@
         }
       ],
       "checks_failed": 0,
-      "not_from_git_head": [
-        "src/py/v3/fig_v3_2_sources_map.py"
-      ],
       "scope": "поля равнины цветом (не менее трети площади поля внутри равнины с акваторией Обской губы, решение автора 2026-12-05); поля буфера и внешнего эталона серой заливкой как окружение",
       "legend_counts": {
         "NO2": {
@@ -393,12 +391,13 @@
     },
     "fig3_seasonal_cycle": {
       "figure": 3,
+      "paper_figure": 2,
       "script": "src/py/v3/fig_v3_3_seasonal.py",
-      "script_sha256": "5c2172c59b89fef3eb708362bc374e664517b49b5ca4f9a341379cfa84df7fd2",
-      "common_module_sha256": "f51037812bca5179a8ad873873b478bd88cbc73c07b97f661fde10127c97e745",
+      "script_sha256": "7f9cc4ad6dacaecf474374d77c9fb70b7269e88a2065778d074fcd54c3cc195a",
+      "common_module_sha256": "17dba9378cb93204a2904fe731f88f18047455bafd0a4d21a6d0d70e5a5a820c",
       "command": "python src/py/v3/fig_v3_3_seasonal.py",
-      "run_date": "2026-12-05",
-      "git_head_at_run": "6ebbeb3",
+      "run_date": "2026-12-08",
+      "git_head_at_run": "4baa771",
       "python": "3.12.10",
       "matplotlib": "3.10.8",
       "catalog_version": "3.5.0",
@@ -435,11 +434,11 @@
       "outputs": [
         {
           "path": "article/v3_paper/figures/fig3_seasonal_cycle_300dpi.png",
-          "sha256": "8c013ff25375087fb4a84e0215666af5b5d5953406c795929b9b133b8d9801bb"
+          "sha256": "9e899a8d7477c6c2fd567feeb4ced9b088e298cda6513b439763670679b86da7"
         },
         {
           "path": "article/v3_paper/figures/fig3_seasonal_cycle_300dpi.svg",
-          "sha256": "20af83570fbf06563dde0fb1a33fd9c7e2b891523dd3f19d248cac37cd9794a5"
+          "sha256": "f1bf2ad925560c187e88c82c2c0e0e12408f0d971bc1fb681bd4721ad3d03516"
         }
       ],
       "checks": [
@@ -752,12 +751,13 @@
     },
     "fig4_episodes_map": {
       "figure": 4,
+      "paper_figure": 3,
       "script": "src/py/v3/fig_v3_4_episodes_map.py",
-      "script_sha256": "1bf3d42e5816b7e420b82ec891d5467362827ef6895589d887d4f20268e23a72",
-      "common_module_sha256": "f51037812bca5179a8ad873873b478bd88cbc73c07b97f661fde10127c97e745",
+      "script_sha256": "2ad501d8503138a6c480d8f8119b35e34923d3b4469b6ca7dddc9329d42cc81e",
+      "common_module_sha256": "17dba9378cb93204a2904fe731f88f18047455bafd0a4d21a6d0d70e5a5a820c",
       "command": "python src/py/v3/fig_v3_4_episodes_map.py",
-      "run_date": "2026-12-05",
-      "git_head_at_run": "6ebbeb3",
+      "run_date": "2026-12-08",
+      "git_head_at_run": "4baa771",
       "python": "3.12.10",
       "matplotlib": "3.10.8",
       "catalog_version": "3.5.0",
@@ -806,11 +806,11 @@
       "outputs": [
         {
           "path": "article/v3_paper/figures/fig4_episodes_map_300dpi.png",
-          "sha256": "b6508d5e5effee0b562b2898ccd778211d8d6190a3fa56b8f7b27dd735887dec"
+          "sha256": "e042898e0fa7d1ad5a8739aac59dab1382079480125e8176f99bff00a8135c50"
         },
         {
           "path": "article/v3_paper/figures/fig4_episodes_map_300dpi.svg",
-          "sha256": "8c5631eb7b7696a62a479e6276d564a6e18c26883905a75ce90f89d08ccbf887"
+          "sha256": "624184616a08686e5df4dbaa7ade2b0b3beeca3553f1c74bf99a3fb52154bf6a"
         }
       ],
       "checks": [
@@ -1118,12 +1118,13 @@
     },
     "fig5_reference_match": {
       "figure": 5,
+      "paper_figure": 4,
       "script": "src/py/v3/fig_v3_5_reference.py",
-      "script_sha256": "f8635bba5b404db0317034b4057d13c792259b3042051b9c02d0cf406ee5e23e",
-      "common_module_sha256": "0a3614f5f1ffbcf34085a8f4eead187bbeb2d0cd4a9e5644d7863aed4f47c16c",
+      "script_sha256": "e73d69f4d2727baae7989cfccde00972845cfb6c76d0a13b30ebf75fdf562b1e",
+      "common_module_sha256": "17dba9378cb93204a2904fe731f88f18047455bafd0a4d21a6d0d70e5a5a820c",
       "command": "python src/py/v3/fig_v3_5_reference.py",
-      "run_date": "2026-12-04",
-      "git_head_at_run": "8aa6aff",
+      "run_date": "2026-12-08",
+      "git_head_at_run": "6bb49c3",
       "python": "3.12.10",
       "matplotlib": "3.10.8",
       "catalog_version": "3.5.0",
@@ -1140,11 +1141,11 @@
       "outputs": [
         {
           "path": "article/v3_paper/figures/fig5_reference_match_300dpi.png",
-          "sha256": "395f2443d5a4293169f0f5323aa63eec9a7361efe5685f683d8e3b277caec0d3"
+          "sha256": "9e03bea50805968eb5a492b519786ff7468b2c03032f85d3273e2e9acc16e795"
         },
         {
           "path": "article/v3_paper/figures/fig5_reference_match_300dpi.svg",
-          "sha256": "90ade88fba2bad415929907ff0604267336c0940ff7433b7e7d8e8df54964838"
+          "sha256": "2e9cd6fdff53d0492f32dc28c11b320fa033c4a72e0dd7eae6ce1c0cb0214b89"
         }
       ],
       "checks": [
@@ -1297,7 +1298,7 @@
           "ok": true
         },
         {
-          "check": "NO2: из них не далее 25 км от пика подъядра",
+          "check": "NO2: из них не далее 25 км от пика сектора",
           "value": 10,
           "control": 10,
           "ok": true

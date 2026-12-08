@@ -40,8 +40,13 @@ ZAPSIB = ROOT / "supplement" / "data" / "zapsib_boundary.geojson"
 LAYERS = ROOT / "data" / "map_layers"
 OUT_DIR = ROOT / "article" / "v3_paper" / "figures"
 PROVENANCE = OUT_DIR / "figures_provenance.json"
-# редакция статьи, к которой относятся рисунки (решение 2026-12-04: результаты только по равнине)
-ARTICLE = "article/v3_paper/review/manuscript_v3_plain_2026-12-04.md"
+# редакция статьи, к которой относятся рисунки: текстовая копия итогового файла автора (результаты
+# только по равнине, решение 2026-12-04)
+ARTICLE = "article/v3_paper/review/manuscript_v3_final_2026-12-07.md"
+# номер рисунка в статье; имена файлов и ключ figure сохраняют рабочую нумерацию (схема fig1 в
+# статью не вошла)
+PAPER_FIGURE = {"fig2_sources_map": 1, "fig3_seasonal_cycle": 2, "fig4_episodes_map": 3,
+                "fig5_reference_match": 4}
 # числа по полям внутри равнины: отчёт `src/py/v3/plain_only_v350.py`
 PLAIN_JSON = ROOT / "docs" / "v3" / "catalog_v350" / "plain_only_v350.json"
 # принадлежность полей равнине по правилу статьи (доля площади): отчёт `src/py/v3/plain_membership_v350.py`
@@ -304,12 +309,13 @@ def write_provenance(key: str, *, caption_no: int, script: Path, command: str, i
         doc = json.loads(PROVENANCE.read_text(encoding="utf-8"))
     doc.setdefault("catalog_version", CATALOG_VERSION)
     doc["article"] = ARTICLE
-    doc.setdefault("captions", "article/v3_paper/review/build_v3_docx.py, FIG_CAPTIONS")
+    doc["captions"] = "подписи рисунков в тексте редакции (поле article); номер рисунка в статье: paper_figure"
     doc["hash_basis"] = HASH_BASIS
     doc.setdefault("figures", {})
     not_in_head: list[str] = []
     entry: dict[str, Any] = {
         "figure": caption_no,
+        "paper_figure": PAPER_FIGURE.get(key),
         "script": rel(script),
         "script_sha256": stored_sha256(script, not_in_head),
         "common_module_sha256": stored_sha256(Path(__file__), not_in_head),

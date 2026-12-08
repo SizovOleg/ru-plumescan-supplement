@@ -2,21 +2,21 @@
 
 [Русская версия](README.ru.md) · [Data dictionary](../DATA_DICTIONARY.en.md) · [Methodology](../../METHODS.en.md)
 
-Table 1 of the paper and supplementary Tables S1-S9 in machine-readable form (the former Tables 2 and 3 of the paper moved to the supplement as S7 and S8; the results of the paper refer to the plain clusters only, and the catalogue composition over the whole computation domain moved to Table S9) (CSV, UTF-8, comma separator, decimal point). All tables except S6 are built by the script [`code/py/supplement/build_tables_v3.py`](../../code/py/supplement/build_tables_v3.py) from the files in `data/catalog/`, `data/episodes/` and `data/checks/`; the plain clusters of Table 1 are selected by the membership table `data/checks/plain_membership_v350.csv`, while the `inside_*` columns of Tables S3, S5 and S8 count clusters by the catalogue property `position` (centroid inside the plain), on which the thresholds were selected; the sha256 of the inputs and outputs are recorded in [`tables_provenance.json`](tables_provenance.json). A rerun of the script produces the same bytes. Percentages (`*_pct`) are rounded to 0.1; the 95% intervals (`ci95_lo_pct`, `ci95_hi_pct`) are Poisson intervals: the Garwood interval on the number of negative clusters for the ratio of negative to positive clusters, and the exact interval for episodes.
+Table 1 of the paper and supplementary Tables S1-S9 in machine-readable form (CSV, UTF-8, comma separator, decimal point). The results of the paper refer to the plain clusters (Table 1), and the catalogue composition over the whole computation domain is given in Table S9. Of the supplementary tables, the paper text cites Table S1; Tables S2-S9 give the full data behind numbers of the paper (sections "Results" and "Catalogue validation"). All tables except S6 are built by the script [`code/py/supplement/build_tables_v3.py`](../../code/py/supplement/build_tables_v3.py) from the files in `data/catalog/`, `data/episodes/` and `data/checks/`; the plain clusters of Table 1 are selected by the membership table `data/checks/plain_membership_v350.csv`, while the `inside_*` columns of Tables S3, S5 and S8 count clusters by the catalogue property `position` (centroid inside the plain), on which the thresholds were selected; the sha256 of the inputs and outputs are recorded in [`tables_provenance.json`](tables_provenance.json). A rerun of the script produces the same bytes. Percentages (`*_pct`) are rounded to 0.1; the 95% intervals (`ci95_lo_pct`, `ci95_hi_pct`) are Poisson intervals: the Garwood interval on the number of negative clusters for the ratio of negative to positive clusters, and the exact interval for episodes.
 
-## Where the tables are used in the paper
+## Tables and sections of the paper
 
-| File | Place in the paper | Data source |
+| File | Relation to the paper | Data source |
 |---|---|---|
-| [`table1_catalog_composition.csv`](table1_catalog_composition.csv) | Table 1 of the paper ("Results", composition of the plain clusters: columns `*_inside_region`) and supplementary Table S9 (composition over the whole computation domain: columns `*_computation_domain`; "Study area, data and methods") | `catalog/sources_*.geojson`, records with `level = field`; `checks/plain_membership_v350.csv` |
-| [`tableS1_external_catalogues.csv`](tableS1_external_catalogues.csv) | "Validation", external catalogues: source-by-source results, including the eight SO₂ sources not found but with a 1-3 cell group; chance level of matches in `checks/reference_chance_v350.json` | `checks/reference_comparison.json` |
-| [`tableS2_synthetic_signal.csv`](tableS2_synthetic_signal.csv) | "Validation", synthetic signal: the full table by amplitude and site | `checks/synthetic_v2_*_2021-2022.json` |
-| [`tableS3_sensitivity_threshold.csv`](tableS3_sensitivity_threshold.csv) | "Validation", sensitivity: shift of the identification threshold and minimum cell count | `checks/sensitivity_v350.json` |
-| [`tableS4_confidence_level_buffer.csv`](tableS4_confidence_level_buffer.csv) | "Validation", sensitivity: confidence level t in the buffer | `checks/sensitivity_v350.json` |
-| [`tableS5_so2_seam_shortening.csv`](tableS5_so2_seam_shortening.csv) | "Validation", SO₂ catalogues for 2019-2024 and 2020-2025 | `checks/shortening_control_so2.json`, `checks/sensitivity_v350.json` |
-| [`tableS6_s_vs_mad.csv`](tableS6_s_vs_mad.csv) | "Validation", replacing S with the classical median absolute deviation | sample of four months per gas (not part of the package) |
-| [`tableS7_episode_threshold.csv`](tableS7_episode_threshold.csv) | supplement, episode Z sweep (Validation section: "the Z sweep is given in the supplement, Table S7"; Table 2 before the revision of 2026-12-03) | the `config.z_sweep` and `config.acceptance` members of `episodes/episodes_*.geojson` |
-| [`tableS8_null_control.csv`](tableS8_null_control.csv) | supplement, null control (Validation section: "the full sweep over thresholds is given in the supplement, Table S8"; Table 3 before the revision of 2026-12-03) | `checks/null_control_*_2019-2025.json` |
+| [`table1_catalog_composition.csv`](table1_catalog_composition.csv) | Table 1 of the paper ("Results", composition of the plain clusters: columns `*_inside_region`) and supplementary Table S9 (composition over the whole computation domain: columns `*_computation_domain`) | `catalog/sources_*.geojson`, records with `level = field`; `checks/plain_membership_v350.csv` |
+| [`tableS1_external_catalogues.csv`](tableS1_external_catalogues.csv) | Table S1, cited in "Catalogue validation" (external catalogues, Fig. 4): source-by-source results, including the eight SO₂ sources not found but with a 1-3 cell group; chance level of matches in `checks/reference_chance_v350.json` | `checks/reference_comparison.json` |
+| [`tableS2_synthetic_signal.csv`](tableS2_synthetic_signal.csv) | relates to "Catalogue validation", synthetic signal: the full table by amplitude and site | `checks/synthetic_v2_*_2021-2022.json` |
+| [`tableS3_sensitivity_threshold.csv`](tableS3_sensitivity_threshold.csv) | relates to "Catalogue validation", sensitivity: shift of the identification threshold and minimum cell count | `checks/sensitivity_v350.json` |
+| [`tableS4_confidence_level_buffer.csv`](tableS4_confidence_level_buffer.csv) | relates to "Catalogue validation", sensitivity: confidence level t in the buffer | `checks/sensitivity_v350.json` |
+| [`tableS5_so2_seam_shortening.csv`](tableS5_so2_seam_shortening.csv) | relates to "Catalogue validation", SO₂ catalogues for 2019-2024 and 2020-2025 | `checks/shortening_control_so2.json`, `checks/sensitivity_v350.json` |
+| [`tableS6_s_vs_mad.csv`](tableS6_s_vs_mad.csv) | relates to "Catalogue validation", replacing S with the classical median absolute deviation | sample of four months per gas (not part of the package) |
+| [`tableS7_episode_threshold.csv`](tableS7_episode_threshold.csv) | relates to "Catalogue validation", episode Z sweep | the `config.z_sweep` and `config.acceptance` members of `episodes/episodes_*.geojson` |
+| [`tableS8_null_control.csv`](tableS8_null_control.csv) | relates to "Catalogue validation", full null control sweep over thresholds | `checks/null_control_*_2019-2025.json` |
 
 The input check of the external catalogues (Beirle et al.: 1139 file rows against 1139 declared; Fioletov et al.: 780 against 759, +2.8%) is recorded in `checks/reference_comparison.json`, block `gases.{NO2,SO2}.reference.verification`, together with the address and sha256 of the downloaded file.
 
@@ -24,7 +24,7 @@ The input check of the external catalogues (Beirle et al.: 1139 file rows agains
 
 ## Tables 1 and S9. Catalogue composition
 
-The first column `Показатель` ("indicator") holds the row code; then two columns per gas: `NO2_inside_region` and `SO2_inside_region` (the plain clusters) and `NO2_computation_domain` and `SO2_computation_domain` (the whole computation domain: plain, buffer and external reference). Clusters only (no subcores). The `*_inside_region` columns give Table 1 of the paper (the paper omits the source-type rows with no plain clusters): they hold the clusters with at least one third of their area inside the plain with the Ob Bay water area (`class_article = plain` in `checks/plain_membership_v350.csv`; [METHODS, section 1.1](../../METHODS.en.md)). The column name matches the code of the property `position`, but the selection follows the membership table. The `*_computation_domain` columns give supplementary Table S9; their rows `fields_buffer` and `fields_external_reference` are counted by the property `position` (centroid). The verification script checks every cell.
+The first column `Показатель` ("indicator") holds the row code; then two columns per gas: `NO2_inside_region` and `SO2_inside_region` (the plain clusters) and `NO2_computation_domain` and `SO2_computation_domain` (the whole computation domain: plain, buffer and external reference). Clusters only (no sectors). The `*_inside_region` columns give Table 1 of the paper (the paper omits the source-type rows with no plain clusters): they hold the clusters with at least one third of their area inside the plain with the Ob Bay and Taz Bay water area (`class_article = plain` in `checks/plain_membership_v350.csv`; [METHODS, section 1.1](../../METHODS.en.md)). The column name matches the code of the property `position`, but the selection follows the membership table. The `*_computation_domain` columns give supplementary Table S9; their rows `fields_buffer` and `fields_external_reference` are counted by the property `position` (centroid). The verification script checks every cell.
 
 | `Показатель` | Meaning |
 |---|---|
@@ -37,7 +37,7 @@ The first column `Показатель` ("indicator") holds the row code; then t
 
 ## Table S1. Comparison with external catalogues
 
-One row per external catalogue source in the computation domain: 38 sources from Beirle et al. (2023, NOx) and 24 sources from Fioletov et al. (2023, SO₂). Criterion: [METHODS, section 9](../../METHODS.en.md).
+One row per external catalogue source in the computation domain: 38 sources from Beirle et al. (2023, NOx) and 24 sources from Fioletov et al. (2023, 2026; SO₂). Criterion: [METHODS, section 9](../../METHODS.en.md).
 
 | Column | Meaning |
 |---|---|
@@ -48,11 +48,11 @@ One row per external catalogue source in the computation domain: 38 sources from
 | `emission_kg_s` | NOx emission from Beirle et al., kg/s; empty for SO₂ |
 | `emission_quartile` | emission class (quartile over the domain sources) with its bounds, kt/yr |
 | `position` | source position: `inside_region`, `buffer`, `external_reference` |
-| `status` | `found` or `near_threshold` (not found, with a 1-3 cell group below the minimum cluster size within 15 km; "near threshold" before the revision) |
+| `status` | `found` or `near_threshold` (not found, with a 1-3 cell group below the minimum cluster size within 15 km) |
 | `inside_polygon`, `inside_field_id` | the source point lies inside a cluster polygon, and that cluster's `id` |
 | `nearest_field_id`, `nearest_by`, `dist_centroid_or_peak_km` | nearest cluster, what the distance was measured to (`centroid` or `peak`), distance, km |
 | `match_25km`, `match_50km` | found at the 25 km radius (main) and at the 50 km radius (control) |
-| `match_25km_with_subcores`, `inside_subcore_id`, `nearest_subcore_id`, `nearest_subcore_dist_km` | the same with subcores taken into account |
+| `match_25km_with_subcores`, `inside_subcore_id`, `nearest_subcore_id`, `nearest_subcore_dist_km` | the same with sectors taken into account |
 | `window15km_wmax_max` | for sources with status `near_threshold`: the largest wmax within 15 km of the source |
 | `window15km_largest_component_cells` | the largest connected group of cells with wmax not below z_min in that window |
 | `window15km_cells_above_zmin` | number of such cells in the window |
@@ -136,7 +136,7 @@ One row per gas. A sample of four months per gas (`sample_months`), exact local 
 
 The sample behind the table is not part of the package; computation script: [`code/py/v3/s_vs_mad_sample.py`](../../code/py/v3/s_vs_mad_sample.py), table assembly: `build_tables_v3.py --s-vs-mad <sample file>`.
 
-## Table S7. Threshold Z selection for episodes (Table 2 before the paper revision of 2026-12-03)
+## Table S7. Threshold Z selection for episodes
 
 One row per gas and Z value.
 
@@ -151,9 +151,9 @@ One row per gas and Z value.
 | `records`, `records_in_quota` | records ("cluster, overpass" pairs) in total and in the interference-free sample |
 | `tier` | the episode tier set by this Z: `reliable+candidate` (the tiers coincide), `reliable`, `candidate`; empty for the other Z values |
 
-## Table S8. Null control (Table 3 before the paper revision of 2026-12-03)
+## Table S8. Null control
 
-One row per gas and threshold z_min. Counting unit: clusters of four cells or more before the watershed, including small clusters, without subcores.
+One row per gas and threshold z_min. Counting unit: clusters of four cells or more before the watershed, including small clusters, without sectors.
 
 | Column | Meaning |
 |---|---|

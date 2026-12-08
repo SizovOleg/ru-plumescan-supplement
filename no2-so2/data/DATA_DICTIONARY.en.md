@@ -11,16 +11,16 @@ The dictionary describes the catalogue (`catalog/`), the monthly series (`series
 - In CSV, a missing value is an empty cell; booleans are written as `true`/`false` (catalogue) or `True`/`False` (series and episodes, as the pipeline wrote them). Lists and dictionaries in the catalogue CSV are written as JSON strings.
 - Months without observations remain as series rows with `observed = False` and empty enhancement values; they are not filled with zeros.
 
-**Names in the paper and codes in the files.** The paper revision of 2026-12-03 renamed several categories; the codes in the files did not change:
+**Names in the paper and codes in the files.** The codes in the data files and the names used in the paper and in the package documents:
 
 | Code in the files | Where | Name in the paper |
 |---|---|---|
 | `tier = catalogue` / `candidate` | catalogue | main cluster (8+ cells) / small cluster (4-7 cells) |
-| `level = field` / `subcore` | catalogue, series | cluster / subcore (not counted as a cluster) |
-| `in_quota = True` | episodes | in the interference-free sample (free of nearby fires and absorbing aerosol; "main sample" before the revision) |
+| `level = field` / `subcore` | catalogue, series | cluster / sector (not counted as a cluster) |
+| `in_quota = True` | episodes | in the interference-free sample (free of nearby fires and absorbing aerosol) |
 | `acceptance_tier = reliable` / `candidate` | episodes | "reliable" tier / "candidates" tier (screening list for review) |
 | `source_tier = catalogue` / `candidate` | episodes | size of the record's cluster: main / small |
-| `status = near_threshold` | `checks/reference_comparison.json`, Table S1 | 1-3 cell group below the 4-cell minimum cluster size ("near threshold" before the revision) |
+| `status = near_threshold` | `checks/reference_comparison.json`, Table S1 | 1-3 cell group below the 4-cell minimum cluster size |
 | a row of `monthly_{gas}_2019-2025.csv` | series | monthly cluster record |
 
 In the episode files the column `tier` gives the record type (`source` or `external_reference`), not the cluster size.
@@ -31,15 +31,15 @@ In the episode files the column `tier` gives the record type (`source` or `exter
 
 The GeoJSON holds the record polygons (`features`), the full build configuration (member `config`: thresholds, confidence, flag and attribution rules, registry and boundary hashes, `catalog_hash` history) and the null control summary (member `null_check` with the sha256 of the report); the SO₂ file also has the member `product_break` (change of the L2 product version). The CSV holds the same properties without geometry, one row per record, and is built by the script `code/py/supplement/export_catalog_v3.py`.
 
-**Records and the paper's numbers.** The catalogue stores clusters (`level = field`) and subcores (`level = subcore`). NO₂: 243 clusters and 30 subcores, 273 records in total; SO₂: 297 clusters and 11 subcores, 308 in total. The paper's numbers (243 and 297 clusters over the whole computation domain, of which 151 and 111 are on the plain) refer to clusters only; the results of the paper are given for the plain clusters selected by the membership table `checks/plain_membership_v350.csv` (section 4.1). The application layers and the monthly series hold all 273 and 308 records, so filter the records by `level = field` to compare with the paper.
+**Records and the paper's numbers.** The catalogue stores clusters (`level = field`) and sectors (`level = subcore`). NO₂: 243 clusters and 30 sectors, 273 records in total; SO₂: 297 clusters and 11 sectors, 308 in total. The paper's numbers (243 and 297 clusters over the whole computation domain, of which 151 and 111 are on the plain) refer to clusters only; the results of the paper are given for the plain clusters selected by the membership table `checks/plain_membership_v350.csv` (section 4.1). The application layers and the monthly series hold all 273 and 308 records, so filter the records by `level = field` to compare with the paper.
 
 ### 1.1. Identification and position
 
 | Property | Type | Description |
 |---|---|---|
-| `id` | string | record identifier: `NO2-F001` for a cluster, `NO2-F001-S01` for a subcore; clusters are numbered in decreasing order of cell count |
-| `level` | string | `field` (cluster) or `subcore` |
-| `parent` | string | for a subcore: `id` of its cluster; empty for a cluster |
+| `id` | string | record identifier: `NO2-F001` for a cluster, `NO2-F001-S01` for a sector; clusters are numbered in decreasing order of cell count |
+| `level` | string | `field` (cluster) or `subcore` (sector) |
+| `parent` | string | for a sector: `id` of its cluster; empty for a cluster |
 | `gas` | string | `NO2` or `SO2` |
 | `period` | string | `2019-2025` |
 | `position` | string | centroid position: `inside_region` (the plain), `buffer` (300 km buffer), `external_reference` (Norilsk industrial district); the plain clusters of the paper are selected not by this property but by the membership table (section 4.1) |
@@ -59,7 +59,7 @@ The quantities in this block come from the persistence raster ([METHODS, section
 | `z_med_mean` | number | mean over cells of the median monthly z over the period |
 | `n_obs_mean` | number | mean over cells of the number of years with sufficient coverage (at least three observed months) |
 | `clean_share` | number | share of record cells in the clean cell mask of the background |
-| `n_subcores` | integer | for a cluster: number of cores after the watershed; 1 if the cluster was not split (no subcores), and with 2 or more each core is written as a subcore; empty for a subcore |
+| `n_subcores` | integer | for a cluster: number of cores after the watershed; 1 if the cluster was not split (no sectors), and with 2 or more each core is written as a sector; empty for a sector |
 
 ### 1.3. Cluster size and confidence
 
@@ -93,12 +93,12 @@ The quantities in this block come from the persistence raster ([METHODS, section
 | `source_type` | string | source type: `energy`, `metallurgy`, `refining`, `flare` (flaring site), `gas_field` (gas production field), `coal` (coal mining), `city`, `mixed` (two or more industrial types), `unattributed` |
 | `source_type_ru` | string | the same in Russian |
 | `object_name` | string | record name: a city from the name dictionary within 25 km of the peak, otherwise the strongest facility, otherwise the built-up area, otherwise coordinates; for clusters attributed by adjacency, with the suffix " (смежное поле)" ("adjacent cluster") |
-| `objects` | list | registry facilities assigned to the record: `{"name", "type", "registry"}`; `registry` gives the registry part: `project_source_points` (methane line points), `gppd` (Global Power Plant Database), `manual_2026-09-06` and `manual_2026-10-07` (facilities added by hand); a cluster inherits the facilities of its subcores |
+| `objects` | list | registry facilities assigned to the record: `{"name", "type", "registry"}`; `registry` gives the registry part: `project_source_points` (methane line points), `gppd` (Global Power Plant Database), `manual_2026-09-06` and `manual_2026-10-07` (facilities added by hand); a cluster inherits the facilities of its sectors |
 | `cities` | list | names of the built-up areas intersecting the polygon; an unnamed built-up area is written as "застройка 85.61E 55.27N" ("built-up area" with coordinates) |
 | `attribution_basis` | string | basis: `inside_polygon`, `within_15km_of_peak`, `adjacent_field`, `urban_overlap`, `none` ([METHODS, section 8.1](../METHODS.en.md)) |
 | `attribution_radius_km` | number | facility search radius from the peak, 15 km |
 | `attributed_via` | string | for the `adjacent_field` basis: `id` of the neighbouring cluster that supplied the facilities and type; otherwise empty |
-| `subcore_types` | list | for a cluster with subcores: subcore types other than unattributed; otherwise empty |
+| `subcore_types` | list | for a cluster with sectors: sector types other than unattributed; otherwise empty |
 
 ### 1.6. Surface and atmospheric covariates, flags
 
@@ -141,7 +141,7 @@ The properties `elev_mean_m`, `terrain_std_m` and `terrain_std_ring_m` are deriv
 
 ## 2. Monthly series: `series/monthly_{gas}_2019-2025.csv`
 
-One row per "catalogue record, month" pair: 273 × 84 = 22 932 rows for NO₂ and 308 × 84 = 25 872 for SO₂ (clusters and subcores). Computation: [METHODS, section 7](../METHODS.en.md).
+One row per "catalogue record, month" pair: 273 × 84 = 22 932 rows for NO₂ and 308 × 84 = 25 872 for SO₂ (clusters and sectors). Computation: [METHODS, section 7](../METHODS.en.md).
 
 | Column | Type | Description |
 |---|---|---|
@@ -252,7 +252,7 @@ The reports are published byte for byte as the pipeline wrote them; their sha256
 |---|---|---|
 | `null_control_{gas}_2019-2025.json` | null control: z_min sweep, ratios for clusters with the centroid inside the plain and in the buffer, with intervals | Table S8 |
 | `null_control_{gas}_2019-2025_check.json` | final check of the adopted threshold (the sha256 of the NO₂ file is recorded in the catalogue header) | |
-| `reference_comparison.json` | comparison with Beirle et al. (2023) and Fioletov et al. (2023): domain sources, statuses, distances, 15 km window | Table S1 |
+| `reference_comparison.json` | comparison with Beirle et al. (2023) and Fioletov et al. (2023, 2026): domain sources, statuses, distances, 15 km window | Table S1 |
 | `synthetic_v2_{gas}_2021-2022.json` | synthetic signal by site and amplitude | Table S2 |
 | `sensitivity_v350.json` | sensitivity package: threshold z_min and minimum cell count, level t | Tables S3, S4 |
 | `shortening_control_so2.json` | SO₂ catalogues for 2019-2024 and 2020-2025 | Table S5 |
@@ -270,7 +270,7 @@ The reports are published byte for byte as the pipeline wrote them; their sha256
 
 ### 4.1. Membership table: `checks/plain_membership_v350.csv`
 
-One row per catalogue cluster (without subcores), NO₂ first, then SO₂. Rule: a cluster belongs to the plain if at least one third of its polygon area (EPSG:6931) lies inside the plain together with the Ob Bay water area ([METHODS, section 1.1](../METHODS.en.md)). The catalogue and its property `position` are unchanged.
+One row per catalogue cluster (without sectors), NO₂ first, then SO₂. Rule: a cluster belongs to the plain if at least one third of its polygon area (EPSG:6931) lies inside the plain together with the Ob Bay and Taz Bay water area ([METHODS, section 1.1](../METHODS.en.md)). The catalogue and its property `position` are unchanged.
 
 | Column | Type | Description |
 |---|---|---|

@@ -1,7 +1,7 @@
 """Рис. 2 третьей статьи (в статье рис. 1): устойчивые источники NO₂ и SO₂ каталога 3.5.0 внутри
 Западно-Сибирской равнины; поля 300-километрового буфера и внешнего эталона показаны приглушённо как
-окружение (подпись FIG_CAPTIONS[2] в `article/v3_paper/review/build_v3_docx.py`; первое упоминание в
-разделе «Состав каталога и атрибуция» редакции «только по равнине» 2026-12-04, вместе с табл. 1).
+окружение (подпись и первое упоминание: итоговая редакция
+`article/v3_paper/review/manuscript_v3_final_2026-12-07.md`, абзац «Состав каталога», вместе с табл. 1).
 
 Две карты, а) NO₂ и б) SO₂, в одной рамке и проекции. Поле показано полигоном; поле мельче 20 км по
 обеим осям (на полосе журнала меньше половины миллиметра) дополнительно отмечено кружком в центроиде
@@ -168,10 +168,10 @@ def fields_word(n: int) -> str:
     return f"{n} полей"
 
 
-def panel_title(ax: plt.Axes, n_inside: int, gas: str, letter: str) -> None:
-    """Буква панели, газ и число полей равнины."""
-    ax.text(0.025, 0.975, f"{letter}) {C.GAS_RU[gas]}: {fields_word(n_inside)} равнины",
-            transform=ax.transAxes, ha="left", va="top", fontsize=8.2, fontweight="bold", color=C.C_TEXT,
+def panel_title(ax: plt.Axes, letter: str) -> None:
+    """Только буква панели без подписи (расшифровка в подрисуночной подписи)."""
+    ax.text(0.025, 0.975, f"{letter})",
+            transform=ax.transAxes, ha="left", va="top", fontsize=9.5, fontweight="bold", color=C.C_TEXT,
             zorder=13, path_effects=[pe.withStroke(linewidth=2.2, foreground="white")])
 
 
@@ -194,7 +194,7 @@ def main() -> int:
     bay_ll = C.bay_water()
     map_w_mm = 83.0
     map_h_mm = map_w_mm * (frame[3] - frame[2]) / (frame[1] - frame[0])
-    left_mm, gap_mm, bottom_mm, top_mm = 5.0, 2.0, 27.0, 1.0
+    left_mm, gap_mm, bottom_mm, top_mm = 5.0, 2.0, 22.5, 1.0
     fig_w = left_mm + 2 * map_w_mm + gap_mm
     fig_h = bottom_mm + map_h_mm + top_mm
     fig = plt.figure(figsize=(fig_w * C.MM, fig_h * C.MM), dpi=300)
@@ -211,7 +211,7 @@ def main() -> int:
         draw_surroundings(ax, f_out)
         draw_fields(ax, f_in)
         labels_done[gas] = draw_labels(ax, f, gas, checks)
-        panel_title(ax, len(f_in), gas, "аб"[i])
+        panel_title(ax, "аб"[i])
         n = panel_counts(f_in)
         counts[gas] = n
         n_around[gas] = len(f_out)
@@ -239,30 +239,26 @@ def main() -> int:
         checks.eq(f"{gas}: полей равнины с классом каталога «внешний эталон»",
                   int((f_in["position"] == "external_reference").sum()), 0)
 
-    # общая легенда: знаки полей равнины с числами в порядке NO₂, SO₂, окружение и линии подложки
-    def pair(key: str) -> str:
-        return f"{counts['NO2'][key]} и {counts['SO2'][key]}"
+    # общая легенда: только пояснения условных знаков (без дублирования чисел)
     h = [
         Line2D([], [], marker="o", ls="none", ms=4.2, mfc=C_MAIN, mec=C_MAIN, mew=0.6,
-               label=f"основные поля (от 8 ячеек), уверенные: {pair('main_conf')}"),
+               label="основные поля, уверенные"),
         Line2D([], [], marker="o", ls="none", ms=4.2, mfc="white", mec=C_MAIN, mew=0.8,
-               label=f"основные поля, вероятные: {pair('main_prob')}"),
+               label="основные поля, вероятные"),
         Line2D([], [], marker="o", ls="none", ms=3.4, mfc=C_SMALL, mec=C_SMALL, mew=0.6,
-               label=f"малые поля (4-7 ячеек), уверенные: {pair('small_conf')}"),
+               label="малые поля, уверенные"),
         Line2D([], [], marker="o", ls="none", ms=3.4, mfc="white", mec=C_SMALL, mew=0.8,
-               label=f"малые поля, вероятные: {pair('small_prob')}"),
+               label="малые поля, вероятные"),
         Patch(facecolor=C.C_SURROUND, edgecolor=C.C_SURROUND_EDGE, linewidth=0.4,
-              label=f"поля буфера и внешнего эталона: {n_around['NO2']} и {n_around['SO2']}"),
+              label="поля буфера и внешнего эталона"),
         Line2D([], [], color=C.C_PLAIN, lw=0.9, label="граница Западно-Сибирской равнины"),
-        Line2D([], [], color=C.C_PLAIN, lw=0.9, ls=C.BAY_LS, label="акватория Обской губы (отнесена к равнине)"),
-        Line2D([], [], color=C.C_AREA_EDGE, lw=0.7, ls=(0, (4, 2)), label="граница области расчёта (буфер 300 км)"),
-        Line2D([], [], color=C.C_ADMIN, lw=0.6, label="границы субъектов (GAUL 2015)"),
+        Line2D([], [], color=C.C_PLAIN, lw=0.9, ls=C.BAY_LS, label="акватория Обской губы"),
+        Line2D([], [], color=C.C_AREA_EDGE, lw=0.7, ls=(0, (4, 2)), label="граница области расчёта"),
+        Line2D([], [], color=C.C_ADMIN, lw=0.6, label="границы субъектов"),
         Line2D([], [], color=C.C_RIVER, lw=0.8, label="крупные реки"),
     ]
-    fig.legend(handles=h, loc="lower center", bbox_to_anchor=(0.5 + left_mm / fig_w / 2, 0.0), ncol=2,
-               fontsize=6.8, frameon=False, handlelength=2.2, columnspacing=1.6, labelspacing=0.35,
-               title="цветом показаны поля равнины; числа полей приведены в порядке NO₂ и SO₂",
-               title_fontsize=6.6)
+    fig.legend(handles=h, loc="lower center", bbox_to_anchor=(0.5 + left_mm / fig_w / 2, 0.005), ncol=2,
+               fontsize=6.8, frameon=False, handlelength=2.2, columnspacing=2.2, labelspacing=0.35)
     print(f"  холст: {fig_w:.0f} x {fig_h:.1f} мм")
     outs = C.save(fig, STEM)
     plt.close(fig)

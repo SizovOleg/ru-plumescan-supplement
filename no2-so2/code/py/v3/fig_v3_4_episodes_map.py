@@ -1,7 +1,7 @@
 """Рис. 4 третьей статьи (в статье рис. 3): эпизоды крупных выбросов NO₂ и SO₂ по ярусам у полей
 внутри Западно-Сибирской равнины за 2019-2025 гг.; события у полей буфера показаны приглушённо как
-окружение (подпись FIG_CAPTIONS[4] в `article/v3_paper/review/build_v3_docx.py`; первое упоминание в
-абзаце «Эпизоды крупных выбросов» редакции «только по равнине» 2026-12-04).
+окружение (подпись и первое упоминание: итоговая редакция
+`article/v3_paper/review/manuscript_v3_final_2026-12-07.md`, абзац «Эпизоды крупных выбросов»).
 
 Две карты на той же подложке, что рис. 2 (локальные слои, без сети): а) NO₂, один ярус (Z=17);
 б) SO₂, ярус «надёжные» (Z=20) и только «кандидаты» (Z=12), Норильск отдельным знаком. Знак стоит в
@@ -150,7 +150,7 @@ def draw_norilsk(ax: plt.Axes, ext: pd.DataFrame) -> None:
 
 
 def panel_title(ax: plt.Axes, text: str) -> None:
-    ax.text(0.025, 0.975, text, transform=ax.transAxes, ha="left", va="top", fontsize=8.2,
+    ax.text(0.025, 0.975, text, transform=ax.transAxes, ha="left", va="top", fontsize=9.5,
             fontweight="bold", color=C.C_TEXT, zorder=13,
             path_effects=[pe.withStroke(linewidth=2.2, foreground="white")])
 
@@ -231,7 +231,7 @@ def main() -> int:
     bay_ll = C.bay_water()
     map_w_mm = 83.0
     map_h_mm = map_w_mm * (frame[3] - frame[2]) / (frame[1] - frame[0])
-    left_mm, gap_mm, bottom_mm, top_mm = 5.0, 2.0, 33.5, 1.0
+    left_mm, gap_mm, bottom_mm, top_mm = 5.0, 2.0, 26.8, 1.0
     fig_w = left_mm + 2 * map_w_mm + gap_mm
     fig_h = bottom_mm + map_h_mm + top_mm
     fig = plt.figure(figsize=(fig_w * C.MM, fig_h * C.MM), dpi=300)
@@ -247,12 +247,12 @@ def main() -> int:
         draw_buffer_events(ax, ev[~ev["inside"]])
         if gas == "NO2":
             draw_events(ax, ev_in, C_NO2, MS_EVENT, 7)
-            panel_title(ax, f"а) {C.GAS_RU[gas]}: {events_word(len(ev_in))} у полей равнины")
+            panel_title(ax, "а)")
         else:
             draw_events(ax, ev_in[~ev_in["reliable"]], C_CANDIDATE, MS_EVENT, 7)
             draw_events(ax, ev_in[ev_in["reliable"]], C_RELIABLE, MS_RELIABLE, 8)
             draw_norilsk(ax, ext)
-            panel_title(ax, f"б) {C.GAS_RU[gas]}: {events_word(len(ev_in))} у полей равнины")
+            panel_title(ax, "б)")
             C.draw_scalebar(ax, frame, 500)
     for gas in C.GASES:
         ctl = C.CONTROL[gas]
@@ -269,37 +269,32 @@ def main() -> int:
     n_ext_rel = int((ext["acceptance_tier"] == "reliable").sum())
     h = [
         Line2D([], [], marker="o", ls="none", ms=MS_EVENT + 0.6, mfc=C_NO2, mec=C_NO2, mew=0.5,
-               label=f"NO₂, Z=17: {events_word(len(ev_n))}, {int(ev_n['quota'].sum())} без помех"),
+               label="события NO₂"),
         Line2D([], [], marker="o", ls="none", ms=MS_RELIABLE + 0.6, mfc=C_RELIABLE, mec=C_RELIABLE, mew=0.5,
-               label=f"SO₂, ярус «надёжные», Z=20: {events_word(len(rel))}, {int(rel['quota'].sum())} без помех"),
+               label="события SO₂, ярус «надёжные»"),
         Line2D([], [], marker="o", ls="none", ms=MS_EVENT + 0.6, mfc=C_CANDIDATE, mec=C_CANDIDATE, mew=0.5,
-               label=f"SO₂, только «кандидаты», Z=12: {events_word(len(cand))}, {int(cand['quota'].sum())} без помех"),
+               label="события SO₂, ярус «кандидаты»"),
         Line2D([], [], marker="o", ls="none", ms=MS_EVENT + 0.6, mfc="white", mec="#555555", mew=0.8,
-               label="полый знак: вне выборки без помех\n(в том числе "
-                     f"{events_word(int(ev_s['quota_undefined'].sum()))} SO₂ без данных об индексе аэрозоля)"),
+               label="полый знак: вне выборки без помех"),
         Line2D([], [], marker="o", ls="none", ms=MS_BUFFER_EVENT + 0.8, mfc=C_BUFFER_EVENT,
                mec=C_BUFFER_EVENT_EDGE, mew=0.4,
-               label=f"события только у полей буфера: {n_buf[0]} NO₂ и {n_buf[1]} SO₂"),
+               label="события у полей буфера"),
         (Line2D([], [], marker="*", ls="none", ms=MS_STAR + 1, mfc=C_NORILSK, mec=C_NORILSK, mew=0.6),
          Line2D([], [], marker="*", ls="none", ms=MS_STAR + 1, mfc=C_NORILSK_CAND, mec=C_NORILSK_CAND, mew=0.6)),
         Patch(facecolor=C_FIELD, edgecolor=C_FIELD_EDGE, linewidth=0.4,
-              label=f"поля равнины: {n_fields['NO2']['inside']} NO₂ и {n_fields['SO2']['inside']} SO₂"),
+              label="поля равнины"),
         Patch(facecolor="none", edgecolor=C_FIELD_EDGE, linewidth=0.4,
-              label=f"поля буфера и внешнего эталона: {n_fields['NO2']['around']} NO₂ и "
-                    f"{n_fields['SO2']['around']} SO₂"),
+              label="поля буфера и внешнего эталона"),
         Line2D([], [], color=C.C_PLAIN, lw=0.9, label="граница Западно-Сибирской равнины"),
-        Line2D([], [], color=C.C_PLAIN, lw=0.9, ls=C.BAY_LS, label="акватория Обской губы (отнесена к равнине)"),
-        Line2D([], [], color=C.C_AREA_EDGE, lw=0.7, ls=(0, (4, 2)), label="граница области расчёта (буфер 300 км)"),
+        Line2D([], [], color=C.C_PLAIN, lw=0.9, ls=C.BAY_LS, label="акватория Обской губы"),
+        Line2D([], [], color=C.C_AREA_EDGE, lw=0.7, ls=(0, (4, 2)), label="граница области расчёта"),
     ]
     # звёзды Норильска одной строкой: тёмная «надёжные», светлая только «кандидаты»
     labels = [x.get_label() if not isinstance(x, tuple) else
-              "Норильск (внешний эталон), записи SO₂:" + chr(10) +
-              f"{n_ext_rel} «надёжные» и {len(ext) - n_ext_rel} только «кандидаты»" for x in h]
+              "Норильск («надёжные» / «кандидаты»)" for x in h]
     fig.legend(handles=h, labels=labels, handler_map={tuple: HandlerTuple(ndivide=None, pad=0.2)},
-               loc="lower center", bbox_to_anchor=(0.5 + left_mm / fig_w / 2, 0.0), ncol=2,
-               fontsize=6.6, frameon=False, handlelength=1.8, columnspacing=1.4, labelspacing=0.35,
-               title=f"цветом показаны события у полей равнины; ярус «кандидаты» SO₂ вместе с надёжными: "
-                     f"{events_word(len(ev_s))}, {int(ev_s['quota'].sum())} без помех", title_fontsize=6.6)
+               loc="lower center", bbox_to_anchor=(0.5 + left_mm / fig_w / 2, 0.005), ncol=2,
+               fontsize=6.8, frameon=False, handlelength=2.0, columnspacing=2.2, labelspacing=0.35)
     print(f"  холст: {fig_w:.0f} x {fig_h:.1f} мм")
     outs = C.save(fig, STEM)
     plt.close(fig)
